@@ -1597,6 +1597,12 @@
   },
   "senado_news": [
     {
+      "title": "Congreso rinde homenaje al Ejército del Perú y destaca la necesidad de su modernización",
+      "source": "Portal del Congreso",
+      "date": "04 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/congreso-rinde-homenaje-al-ejercito-del-peru-y-destaca-la-necesidad-de-su-modernizacion/"
+    },
+    {
       "title": "Aprueban dictamen que exige sistemas antisoborno e integridad en empresas de agua y saneamiento",
       "source": "Portal del Congreso",
       "date": "03 Dic 2026",
@@ -1616,6 +1622,12 @@
     }
   ],
   "diputados_news": [
+    {
+      "title": "Congreso rinde homenaje al Ejército del Perú y destaca la necesidad de su modernización",
+      "source": "Portal del Congreso",
+      "date": "04 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/congreso-rinde-homenaje-al-ejercito-del-peru-y-destaca-la-necesidad-de-su-modernizacion/"
+    },
     {
       "title": "Aprueban Ley de la Pequeña Minería y Minería Artesanal y establecen el cierre definitivo del REINFO al 31 de diciembre de 2026",
       "source": "Portal del Congreso",
@@ -1669,12 +1681,6 @@
       "source": "Portal del Congreso",
       "date": "03 Dic 2026",
       "url": "https://comunicaciones.congreso.gob.pe/noticias/pleno-de-diputados-dio-cuenta-de-la-mocion-1246-que-propone-interpelar-al-ministro-guillermo-shinno/"
-    },
-    {
-      "title": "Aprueban dictamen para agilizar el cobro de pensiones de alimentos acordadas en conciliación",
-      "source": "Portal del Congreso",
-      "date": "03 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/aprueban-dictamen-para-agilizar-el-cobro-de-pensiones-de-alimentos-acordadas-en-conciliacion/"
     }
   ],
   "events_override": {
@@ -3427,6 +3433,20 @@
         "grupo": "Ahora Nación",
         "autores": "(P)Arminta Valencia, Marleny Bibiana (Ahora Nación)",
         "expediente": "01309-2026-2031-CD",
+        "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1321 (Mociones de Saludo): EXPRESAR EL CORDIAL SALUDO INSTITUCIONAL DE LA CÁMARA DE DIPUTADOS DEL CONGRESO DE LA REPÚBLICA A LA POBLACIÓN DE LA CIU...",
+        "d": "04/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1321",
+        "pts": 3,
+        "sumilla": "EXPRESAR EL CORDIAL SALUDO INSTITUCIONAL DE LA CÁMARA DE DIPUTADOS DEL CONGRESO DE LA REPÚBLICA A LA POBLACIÓN DE LA CIUDAD DE CHUQUIBAMBA, CAPITAL DE LA PROVINCIA DE CONDESUYOS, DEPARTAMENTO DE AREQUIPA, CON MOTIVO DEL CUADRAGÉSIMO OCTAVO ANIVERSARIO DE SU INSTAURACIÓN CÍVICA, QUE SE CONMEMORA EL 7 DE DICIEMBRE DE 2026, Y HACER EXTENSIVO ESTE SALUDO A SUS AUTORIDADES, INSTITUCIONES, ORGANIZACIONES Y FAMILIAS.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Ahora Nación",
+        "autores": "(P)Arminta Valencia, Marleny Bibiana (Ahora Nación)",
+        "expediente": "01321-2026-2031-CD",
         "subtipo": "Mociones de Saludo"
       }
     ],
@@ -22677,6 +22697,34 @@
         "grupo": "Fuerza Popular",
         "autores": "(P)Paucara Paxi, Carmela (Fuerza Popular)",
         "expediente": "01260-2026-2031-CD",
+        "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1323 (Mociones de Saludo): EXPRESAR SU ESPECIAL SALUDO, RECONOCIMIENTO Y FELICITACIÓN A LA POLICÍA NACIONAL DEL PERÚ, CON MOTIVO DE CONMEMORARSE, E...",
+        "d": "04/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1323",
+        "pts": 3,
+        "sumilla": "EXPRESAR SU ESPECIAL SALUDO, RECONOCIMIENTO Y FELICITACIÓN A LA POLICÍA NACIONAL DEL PERÚ, CON MOTIVO DE CONMEMORARSE, EL 6 DE DICIEMBRE DE 2026, SU DÍA INSTITUCIONAL Y 38.º ANIVERSARIO DE CREACIÓN.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Fuerza Popular",
+        "autores": "(P)Paucara Paxi, Carmela (Fuerza Popular)",
+        "expediente": "01323-2026-2031-CD",
+        "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1322 (Mociones de Saludo): EXPRESAR SU CORDIAL SALUDO, FELICITACIÓN Y RECONOCIMIENTO AL CUERPO GENERAL DE BOMBEROS VOLUNTARIOS DEL PERÚ Y A SUS INT...",
+        "d": "04/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1322",
+        "pts": 3,
+        "sumilla": "EXPRESAR SU CORDIAL SALUDO, FELICITACIÓN Y RECONOCIMIENTO AL CUERPO GENERAL DE BOMBEROS VOLUNTARIOS DEL PERÚ Y A SUS INTEGRANTES, CON MOTIVO DE CONMEMORARSE, EL 5 DE DICIEMBRE DE 2026, EL DÍA DEL BOMBERO VOLUNTARIO DEL PERÚ Y 166° ANIVERSARIO DE LA FUNDACIÓN DE LA PRIMERA COMPAÑÍA DE BOMBEROS VOLUNTARIOS Y DE LA TRADICIÓN BOMBERIL PERUANA.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Fuerza Popular",
+        "autores": "(P)Paucara Paxi, Carmela (Fuerza Popular)",
+        "expediente": "01322-2026-2031-CD",
         "subtipo": "Mociones de Saludo"
       }
     ],
