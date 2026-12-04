@@ -1597,6 +1597,12 @@
   },
   "senado_news": [
     {
+      "title": "Aprueban dictamen que exige sistemas antisoborno e integridad en empresas de agua y saneamiento",
+      "source": "Portal del Congreso",
+      "date": "03 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/aprueban-dictamen-que-exige-sistemas-antisoborno-e-integridad-en-empresas-de-agua-y-saneamiento/"
+    },
+    {
       "title": "Dictamen que fortalece desarrollo de las municipalidades de centros poblados queda en cuarto intermedio",
       "source": "Portal del Congreso",
       "date": "03 Dic 2026",
@@ -1607,15 +1613,21 @@
       "source": "Portal del Congreso",
       "date": "03 Dic 2026",
       "url": "https://comunicaciones.congreso.gob.pe/noticias/pleno-aprueba-admision-de-la-mocion-que-propone-interpelar-a-ministro-de-energia-y-minas/"
-    },
-    {
-      "title": "Senador Alfonso López Chau organiza foro sobre el equilibrio democrático en el Congreso bicameral",
-      "source": "Portal del Congreso",
-      "date": "03 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/senador-alfonso-lopez-chau-organiza-foro-sobre-el-equilibrio-democratico-en-el-congreso-bicameral/"
     }
   ],
   "diputados_news": [
+    {
+      "title": "Aprueban Ley de la Pequeña Minería y Minería Artesanal y establecen el cierre definitivo del REINFO al 31 de diciembre de 2026",
+      "source": "Portal del Congreso",
+      "date": "04 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/aprueban-ley-de-la-pequena-mineria-y-mineria-artesanal-y-establecen-el-cierre-definitivo-del-reinfo-al-31-de-diciembre-de-2026/"
+    },
+    {
+      "title": "Pleno de Diputados archiva moción que proponía invitar al ministro de Vivienda",
+      "source": "Portal del Congreso",
+      "date": "04 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/pleno-de-diputados-archiva-mocion-que-proponia-invitar-al-ministro-de-vivienda/"
+    },
     {
       "title": "Aprueban dictamen que sanciona falsificación de la placa única nacional de rodaje",
       "source": "Portal del Congreso",
@@ -1663,12 +1675,6 @@
       "source": "Portal del Congreso",
       "date": "03 Dic 2026",
       "url": "https://comunicaciones.congreso.gob.pe/noticias/aprueban-dictamen-para-agilizar-el-cobro-de-pensiones-de-alimentos-acordadas-en-conciliacion/"
-    },
-    {
-      "title": "Crean ficha pública acumulativa para cada contrato del Estado a fin de fortalecer la transparencia",
-      "source": "Portal del Congreso",
-      "date": "03 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/crean-ficha-publica-acumulativa-para-cada-contrato-del-estado-a-fin-de-fortalecer-la-transparencia/"
     }
   ],
   "events_override": {
@@ -3380,6 +3386,48 @@
         "autores": "(P)Arminta Valencia, Marleny Bibiana (Ahora Nación)",
         "expediente": "01163-2026-2031-CD",
         "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1316 (Conformación de Comisiones Especiales): CONFORMAR LA COMISIÓN ESPECIAL DE ESTUDIO, SEGUIMIENTO Y FISCALIZACIÓN DE LAS OBRAS PÚBLICAS PARALIZADAS DE LOS GOBIERNO...",
+        "d": "04/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1316",
+        "pts": 3,
+        "sumilla": "CONFORMAR LA COMISIÓN ESPECIAL DE ESTUDIO, SEGUIMIENTO Y FISCALIZACIÓN DE LAS OBRAS PÚBLICAS PARALIZADAS DE LOS GOBIERNOS REGIONALES Y LOCALES DURANTE EL PERÍODO 2019-2026, AL AMPARO DEL ARTÍCULO 50 DEL REGLAMENTO DE LA CÁMARA DE DIPUTADOS.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Ahora Nación",
+        "autores": "(P)Arminta Valencia, Marleny Bibiana (Ahora Nación); Marcelo Salazar, José Miguel (Ahora Nación); Meneses Crispin, Ángel Renato (Ahora Nación); Camargo Porta, Raúl Jesús (Partido Cívico Obras); Prado Vallejos, Lila Marianela (Partido del Buen Gobierno)",
+        "expediente": "01316-2026-2031-CD",
+        "subtipo": "Conformación de Comisiones Especiales"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1311 (Mociones de Saludo): EXPRESAR SU CORDIAL SALUDO Y FELICITACIÓN A LA POLICÍA NACIONAL DEL PERÚ (PNP), CON MOTIVO DE CONMEMORARSE, EL 6 DE DICI...",
+        "d": "04/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1311",
+        "pts": 3,
+        "sumilla": "EXPRESAR SU CORDIAL SALUDO Y FELICITACIÓN A LA POLICÍA NACIONAL DEL PERÚ (PNP), CON MOTIVO DE CONMEMORARSE, EL 6 DE DICIEMBRE DE 2026, SU XXXVIII ANIVERSARIO DE CREACIÓN INSTITUCIONAL, RECONOCIENDO SU IMPORTANTE LABOR EN FAVOR DEL ORDEN INTERNO, LA SEGURIDAD CIUDADANA Y LA PROTECCIÓN DE LA POBLACIÓN.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Ahora Nación",
+        "autores": "(P)Arminta Valencia, Marleny Bibiana (Ahora Nación)",
+        "expediente": "01311-2026-2031-CD",
+        "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1309 (Mociones de Saludo): EXPRESAR SU CORDIAL SALUDO Y FELICITACIÓN A LA POLICÍA NACIONAL DEL PERÚ (PNP), CON MOTIVO DE CONMEMORARSE, EL 6 DE DICI...",
+        "d": "04/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1309",
+        "pts": 3,
+        "sumilla": "EXPRESAR SU CORDIAL SALUDO Y FELICITACIÓN A LA POLICÍA NACIONAL DEL PERÚ (PNP), CON MOTIVO DE CONMEMORARSE, EL 6 DE DICIEMBRE DE 2026, SU XXXVIII ANIVERSARIO DE CREACIÓN INSTITUCIONAL, RECONOCIENDO SU IMPORTANTE LABOR EN FAVOR DEL ORDEN INTERNO, LA SEGURIDAD CIUDADANA Y LA PROTECCIÓN DE LA POBLACIÓN.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Ahora Nación",
+        "autores": "(P)Arminta Valencia, Marleny Bibiana (Ahora Nación)",
+        "expediente": "01309-2026-2031-CD",
+        "subtipo": "Mociones de Saludo"
       }
     ],
     "Bernardino Jair Manrique Olivera": [
@@ -4076,6 +4124,20 @@
         "grupo": "Partido del Buen Gobierno",
         "autores": "(P)Fernandez Nina, Nery Rodolfo (Partido del Buen Gobierno); Meneses Crispin, Ángel Renato (Ahora Nación); Zunini Yerren, Ernesto Alonzo (Juntos por el Perú)",
         "expediente": "01307-2026-2031-CD",
+        "subtipo": "Conformación de Comisiones Especiales"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1316 (Conformación de Comisiones Especiales): CONFORMAR LA COMISIÓN ESPECIAL DE ESTUDIO, SEGUIMIENTO Y FISCALIZACIÓN DE LAS OBRAS PÚBLICAS PARALIZADAS DE LOS GOBIERNO...",
+        "d": "04/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1316",
+        "pts": 3,
+        "sumilla": "CONFORMAR LA COMISIÓN ESPECIAL DE ESTUDIO, SEGUIMIENTO Y FISCALIZACIÓN DE LAS OBRAS PÚBLICAS PARALIZADAS DE LOS GOBIERNOS REGIONALES Y LOCALES DURANTE EL PERÍODO 2019-2026, AL AMPARO DEL ARTÍCULO 50 DEL REGLAMENTO DE LA CÁMARA DE DIPUTADOS.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Ahora Nación",
+        "autores": "(P)Arminta Valencia, Marleny Bibiana (Ahora Nación); Marcelo Salazar, José Miguel (Ahora Nación); Meneses Crispin, Ángel Renato (Ahora Nación); Camargo Porta, Raúl Jesús (Partido Cívico Obras); Prado Vallejos, Lila Marianela (Partido del Buen Gobierno)",
+        "expediente": "01316-2026-2031-CD",
         "subtipo": "Conformación de Comisiones Especiales"
       }
     ],
@@ -5977,6 +6039,20 @@
         "autores": "(P)Camargo Porta, Raúl Jesús (Partido Cívico Obras)",
         "expediente": "01283-2026-2031-CD",
         "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1316 (Conformación de Comisiones Especiales): CONFORMAR LA COMISIÓN ESPECIAL DE ESTUDIO, SEGUIMIENTO Y FISCALIZACIÓN DE LAS OBRAS PÚBLICAS PARALIZADAS DE LOS GOBIERNO...",
+        "d": "04/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1316",
+        "pts": 3,
+        "sumilla": "CONFORMAR LA COMISIÓN ESPECIAL DE ESTUDIO, SEGUIMIENTO Y FISCALIZACIÓN DE LAS OBRAS PÚBLICAS PARALIZADAS DE LOS GOBIERNOS REGIONALES Y LOCALES DURANTE EL PERÍODO 2019-2026, AL AMPARO DEL ARTÍCULO 50 DEL REGLAMENTO DE LA CÁMARA DE DIPUTADOS.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Ahora Nación",
+        "autores": "(P)Arminta Valencia, Marleny Bibiana (Ahora Nación); Marcelo Salazar, José Miguel (Ahora Nación); Meneses Crispin, Ángel Renato (Ahora Nación); Camargo Porta, Raúl Jesús (Partido Cívico Obras); Prado Vallejos, Lila Marianela (Partido del Buen Gobierno)",
+        "expediente": "01316-2026-2031-CD",
+        "subtipo": "Conformación de Comisiones Especiales"
       }
     ],
     "Arturo César Eusebio Padilla": [
@@ -8922,6 +8998,20 @@
         "tipo": "Noticia Oficial",
         "url": "https://comunicaciones.congreso.gob.pe/noticias/aprueban-dictamen-que-aumenta-cuota-del-peru-en-el-fmi-para-fortalecer-respaldo-financiero-ante-emergencias/",
         "pts": 2
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1316 (Conformación de Comisiones Especiales): CONFORMAR LA COMISIÓN ESPECIAL DE ESTUDIO, SEGUIMIENTO Y FISCALIZACIÓN DE LAS OBRAS PÚBLICAS PARALIZADAS DE LOS GOBIERNO...",
+        "d": "04/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1316",
+        "pts": 3,
+        "sumilla": "CONFORMAR LA COMISIÓN ESPECIAL DE ESTUDIO, SEGUIMIENTO Y FISCALIZACIÓN DE LAS OBRAS PÚBLICAS PARALIZADAS DE LOS GOBIERNOS REGIONALES Y LOCALES DURANTE EL PERÍODO 2019-2026, AL AMPARO DEL ARTÍCULO 50 DEL REGLAMENTO DE LA CÁMARA DE DIPUTADOS.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Ahora Nación",
+        "autores": "(P)Arminta Valencia, Marleny Bibiana (Ahora Nación); Marcelo Salazar, José Miguel (Ahora Nación); Meneses Crispin, Ángel Renato (Ahora Nación); Camargo Porta, Raúl Jesús (Partido Cívico Obras); Prado Vallejos, Lila Marianela (Partido del Buen Gobierno)",
+        "expediente": "01316-2026-2031-CD",
+        "subtipo": "Conformación de Comisiones Especiales"
       }
     ],
     "José Mercedes Castillo Terrones": [
@@ -12036,6 +12126,48 @@
         "autores": "(P)Beteta Rubín, Karina Juliza (Fuerza Popular)",
         "expediente": "01300-2026-2031-CD",
         "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1315 (Mociones de Saludo): EXPRESAR SU MÁS CÁLIDO SALUDO Y FELICITACIÓN AL DISTRITO DE SAN PABLO DE PILLAO, PROVINCIA Y DEPARTAMENTO DE HUÁNUCO, AL...",
+        "d": "04/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1315",
+        "pts": 3,
+        "sumilla": "EXPRESAR SU MÁS CÁLIDO SALUDO Y FELICITACIÓN AL DISTRITO DE SAN PABLO DE PILLAO, PROVINCIA Y DEPARTAMENTO DE HUÁNUCO, AL CONMEMORARSE ESTE 07 DE DICIEMBRE DE 2026 EL 11° ANIVERSARIO DE SU CREACIÓN POLÍTICA, EXPRESANDO LOS MEJORES DESEOS PARA CONSOLIDAR SU RUMBO HACIA EL DESARROLLO ECONÓMICO, LA JUSTICIA SOCIAL Y LA PROSPERIDAD DE TODA SU POBLACIÓN.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Fuerza Popular",
+        "autores": "(P)Beteta Rubín, Karina Juliza (Fuerza Popular)",
+        "expediente": "01315-2026-2031-CD",
+        "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1314 (Mociones de Saludo): EXPRESAR SU AFECTUOSOSALUDO Y RECONOCIMIENTO AL DISTRITO DE CASTILLO GRANDE, UBICADO EN LA PROVINCIA DE LEONCIO PRADO, D...",
+        "d": "04/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1314",
+        "pts": 3,
+        "sumilla": "EXPRESAR SU AFECTUOSOSALUDO Y RECONOCIMIENTO AL DISTRITO DE CASTILLO GRANDE, UBICADO EN LA PROVINCIA DE LEONCIO PRADO, DEPARTAMENTO DE HUÁNUCO, CON MOTIVO DE CONMEMORARSE ESTE 07 DE DICIEMBRE DE 2026, SU 11° ANIVERSARIO DE CREACIÓN POLÍTICA, FORMULANDO LOS MEJORES DESEOS PARA QUE CONTINÚE CONSOLIDANDO SU RUMBO HACIA EL DESARROLLO ECONÓMICO, LA JUSTICIA SOCIAL Y LA PROSPERIDAD DE TODA SU POBLACIÓN.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Fuerza Popular",
+        "autores": "(P)Beteta Rubín, Karina Juliza (Fuerza Popular)",
+        "expediente": "01314-2026-2031-CD",
+        "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1310 (Mociones de Saludo): EXPRESAR SU AFECTUOSO SALUDO Y RECONOCIMIENTO AL DISTRITO DE PUCAYACU, UBICADO EN LA PROVINCIA DE LEONCIO PRADO, DEPARTA...",
+        "d": "04/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1310",
+        "pts": 3,
+        "sumilla": "EXPRESAR SU AFECTUOSO SALUDO Y RECONOCIMIENTO AL DISTRITO DE PUCAYACU, UBICADO EN LA PROVINCIA DE LEONCIO PRADO, DEPARTAMENTO DE HUÁNUCO, CON MOTIVO DE CONMEMORARSE ESTE 08 DE DICIEMBRE DE 2026 SU 11° ANIVERSARIO DE CREACIÓN POLÍTICA, FORMULANDO LOS MEJORES DESEOS PARA QUE CONTINUE CONSOLIDANDO SU RUMBO HACIA EL DESARROLLO ECONÓMICO, LA JUSTICIA SOCIAL Y LA PROSPERIDAD DE TODA SU POBLACIÓN.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Fuerza Popular",
+        "autores": "(P)Beteta Rubín, Karina Juliza (Fuerza Popular)",
+        "expediente": "01310-2026-2031-CD",
+        "subtipo": "Mociones de Saludo"
       }
     ],
     "Leo Miguel De Paz Lancho": [
@@ -14259,6 +14391,34 @@
         "grupo": "Juntos por el Perú",
         "autores": "(P)Varas Seguin, Daniel Jefferson (Juntos por el Perú)",
         "expediente": "01280-2026-2031-CD",
+        "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1313 (Mociones de Saludo): EXPRESAR SU CORDIAL SALUDO Y FELICITACIÓN AL DISTRITO DE CHIMBOTE, PROVINCIA DEL SANTA, REGIÓN ÁNCASH, CON MOTIVO DE CON...",
+        "d": "04/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1313",
+        "pts": 3,
+        "sumilla": "EXPRESAR SU CORDIAL SALUDO Y FELICITACIÓN AL DISTRITO DE CHIMBOTE, PROVINCIA DEL SANTA, REGIÓN ÁNCASH, CON MOTIVO DE CONMEMORARSE, EL 6 DE DICIEMBRE DE 2026, SU 120.º ANIVERSARIO DE CREACIÓN POLÍTICA, HACIENDO EXTENSIVO ESTE HOMENAJE A TODA LA POBLACIÓN CHIMBOTANA.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Juntos por el Perú",
+        "autores": "(P)Varas Seguin, Daniel Jefferson (Juntos por el Perú)",
+        "expediente": "01313-2026-2031-CD",
+        "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1312 (Mociones de Saludo): EXPRESAR SU CORDIAL SALUDO Y FELICITACIÓN A LA COMPAÑÍA DE BOMBEROS “SALVADORA CHIMBOTE N.º 33”, CON MOTIVO DE CONMEMORA...",
+        "d": "04/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1312",
+        "pts": 3,
+        "sumilla": "EXPRESAR SU CORDIAL SALUDO Y FELICITACIÓN A LA COMPAÑÍA DE BOMBEROS “SALVADORA CHIMBOTE N.º 33”, CON MOTIVO DE CONMEMORARSE, EL 5 DE DICIEMBRE DE 2026, EL DÍA DEL BOMBERO VOLUNTARIO PERUANO, HACIENDO EXTENSIVO ESTE HOMENAJE A TODOS SUS INTEGRANTES.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Juntos por el Perú",
+        "autores": "(P)Varas Seguin, Daniel Jefferson (Juntos por el Perú)",
+        "expediente": "01312-2026-2031-CD",
         "subtipo": "Mociones de Saludo"
       }
     ],
@@ -18564,6 +18724,20 @@
         "autores": "(P)Aranda Vásquez, Christian (Renovación Popular); (P)Yonz Nuñez, Mady Verónica (Renovación Popular); (P)Yalta Sotelo, Carlos Alberto (Renovación Popular); (P)Baella Malca, José Isidro (Renovación Popular); (P)Martínez Paitan, Paola Isabel (Renovación Popular); (P)Krklec Torres, Frank (Renovación Popular); (P)Segura Figueroa, Gustavo Alexander (Renovación Popular); (P)Chang Apuy, Félix See Hung (Renovación Popular); (P)Zeballos Aponte, Jorge Arturo (Renovación Popular); (P)Bravo Quispe, Aldo Antonio (Renovación Popular); (P)Rocha Gallegos, Roxana María (Renovación Popular); (P)Yarrow Lumbreras, Norma Martina (Renovación Popular); (P)Cipriani Thorne, Javier José María (Renovación Popular); (P)De Paz Lancho, Leo Miguel (Renovación Popular)",
         "expediente": "00837-2026-2031-CD",
         "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1318 (Mociones de Saludo): EXPRESAR SU MÁS CORDIAL Y AFECTUOSO SALUDO INSTITUCIONAL AL DISTRITO DE CARMEN DE LA LEGUA-REYNOSO, DE LA PROVINCIA CONS...",
+        "d": "04/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1318",
+        "pts": 3,
+        "sumilla": "EXPRESAR SU MÁS CORDIAL Y AFECTUOSO SALUDO INSTITUCIONAL AL DISTRITO DE CARMEN DE LA LEGUA-REYNOSO, DE LA PROVINCIA CONSTITUCIONAL DEL CALLAO, AL CONMEMORARSE ESTE 4 DE DICIEMBRE DE 2026 SU SEXAGÉSIMO SEGUNDO (62.º) ANIVERSARIO DE CREACIÓN POLÍTICA, FORMULANDO VOTOS POR SU CONTINUO PROGRESO, PAZ SOCIAL Y BIENESTAR DE SU POBLACIÓN.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Renovación Popular",
+        "autores": "(P)Yalta Sotelo, Carlos Alberto (Renovación Popular)",
+        "expediente": "01318-2026-2031-CD",
+        "subtipo": "Mociones de Saludo"
       }
     ],
     "José Isidro Baella Malca": [
@@ -24648,6 +24822,20 @@
         "autores": "(P)Espinoza Huillca, Edwin (Partido del Buen Gobierno); (P)Alayza Maccera, Rossana Herminia (Partido del Buen Gobierno); (P)Benítez Barrionuevo, Jessica (Partido del Buen Gobierno); (P)Castrejon Fernandez, Segundo Juan (Partido del Buen Gobierno); (P)Duarte Patiño de Pezet, Carmen Georgina (Partido del Buen Gobierno); (P)Fernandez Nina, Nery Rodolfo (Partido del Buen Gobierno); (P)Gonzales Polar, Édgar Dember (Partido del Buen Gobierno); (P)Llaque Linares, Nora María (Partido del Buen Gobierno); (P)Prado Vallejos, Lila Marianela (Partido del Buen Gobierno); (P)Aguirre Ramos, Marlon Alberto (Juntos por el Perú); (P)Ambrosio Domínguez, Yuli Liliana (Juntos por el Perú); (P)Avendaño Vilca, Giannina Iris (Juntos por el Perú); (P)Chipana Condori, Graciela (Juntos por el Perú); (P)Fernández González, Svieta Valia (Juntos por el Perú); (P)Flores Valdizan, Marco Antonio (Juntos por el Perú); (P)Guillén Valencia, Héctor (Juntos por el Perú); (P)Holguín Aguirre, James Arturo (Juntos por el Perú); (P)Isla Rojas, Azucena (Juntos por el Perú); (P)Jibaja Ramos, Luis Ángel (Juntos por el Perú); (P)Lavado Valdivia, Marino Teófilo (Juntos por el Perú); (P)Manay Pillaca, Alejandro José (Juntos por el Perú); (P)Palomino Casavilca, Catherin Norma (Juntos por el Perú); (P)Palomino Pacheco, Amalia Emilia (Juntos por el Perú); (P)Paredes Navarro, Yenifer Noelia (Juntos por el Perú); (P)Peña Córdova, Olver (Juntos por el Perú); (P)Pérez Alccahuaman, Jesús (Juntos por el Perú); (P)Pérez Mallqui, Julián Luis (Juntos por el Perú); (P)Poma Huamani, Haydee Celinda (Juntos por el Perú); (P)Soto Ferrari, Luz Mérida (Juntos por el Perú); (P)Tapullima Insapillo, Jacqueline Viviana (Juntos por el Perú); (P)Tito Rojas, César Hugo (Juntos por el Perú); (P)Varas Seguin, Daniel Jefferson (Juntos por el Perú); (P)Villanueva Calderón, Juan Amílcar (Juntos por el Perú); (P)Zunini Yerren, Ernesto Alonzo (Juntos por el Perú); (P)Condori Flores, Remigio (Juntos por el Perú); (P)Cabrera Nieto, Juan César (Partido Cívico Obras); (P)Camargo Porta, Raúl Jesús (Partido Cívico Obras); (P)López Letona, Heber (Partido Cívico Obras); (P)Masco Cáceres, Luis Aurelio (Partido Cívico Obras); (P)Piñán Mamani, Víctor Eduardo (Partido Cívico Obras); (P)Peralta Jorpa, Máximo (Partido Cívico Obras); (P)Colchado Huamani, Harvey Julio (Ahora Nación); (P)Holguín Loaiza, César Augusto (Ahora Nación); (P)Huilca Flores, Indira Isabel (Ahora Nación); (P)Meneses Crispin, Ángel Renato (Ahora Nación); (P)Muedas Balbiese, César Augusto (Ahora Nación); (P)Sonco Villanueva, Helard Bladimir (Ahora Nación)",
         "expediente": "01259-2026-2031-CD",
         "subtipo": "Censura al Consejo de Ministros o a Ministros"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1316 (Conformación de Comisiones Especiales): CONFORMAR LA COMISIÓN ESPECIAL DE ESTUDIO, SEGUIMIENTO Y FISCALIZACIÓN DE LAS OBRAS PÚBLICAS PARALIZADAS DE LOS GOBIERNO...",
+        "d": "04/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1316",
+        "pts": 3,
+        "sumilla": "CONFORMAR LA COMISIÓN ESPECIAL DE ESTUDIO, SEGUIMIENTO Y FISCALIZACIÓN DE LAS OBRAS PÚBLICAS PARALIZADAS DE LOS GOBIERNOS REGIONALES Y LOCALES DURANTE EL PERÍODO 2019-2026, AL AMPARO DEL ARTÍCULO 50 DEL REGLAMENTO DE LA CÁMARA DE DIPUTADOS.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Ahora Nación",
+        "autores": "(P)Arminta Valencia, Marleny Bibiana (Ahora Nación); Marcelo Salazar, José Miguel (Ahora Nación); Meneses Crispin, Ángel Renato (Ahora Nación); Camargo Porta, Raúl Jesús (Partido Cívico Obras); Prado Vallejos, Lila Marianela (Partido del Buen Gobierno)",
+        "expediente": "01316-2026-2031-CD",
+        "subtipo": "Conformación de Comisiones Especiales"
       }
     ],
     "Nora Bonifaz Carmona": [
@@ -27527,6 +27715,20 @@
         "grupo": "Fuerza Popular",
         "autores": "(P)Obando Morgan, Auristela Ana (Fuerza Popular)",
         "expediente": "01244-2026-2031-CD",
+        "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1320 (Mociones de Saludo): EXPRESAR SU MÁS CORDIAL SALUDO Y FELICITACIÓN AL CUERPO GENERAL DE BOMBEROS VOLUNTARIOS DE PERÚ CON MOTIVO DEL DÍA DEL B...",
+        "d": "04/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1320",
+        "pts": 3,
+        "sumilla": "EXPRESAR SU MÁS CORDIAL SALUDO Y FELICITACIÓN AL CUERPO GENERAL DE BOMBEROS VOLUNTARIOS DE PERÚ CON MOTIVO DEL DÍA DEL BOMBERO VOLUNTARIO DEL PERÚ Y DE LOS 166 AÑOS DEL INICIO DEL VOLUNTARIADO BOMBERIL EN EL PAÍS, QUE SE CONMEMORA EL SÁBADO 5 DE DICIEMBRE DE 2026.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Fuerza Popular",
+        "autores": "(P)Obando Morgan, Auristela Ana (Fuerza Popular)",
+        "expediente": "01320-2026-2031-CD",
         "subtipo": "Mociones de Saludo"
       }
     ],
