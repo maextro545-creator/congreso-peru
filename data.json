@@ -1597,6 +1597,18 @@
   },
   "senado_news": [
     {
+      "title": "Destacan aportes de los estudios socioeconómicos del economista Richard Webb",
+      "source": "Portal del Congreso",
+      "date": "04 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/destacan-aportes-de-los-estudios-socioeconomicos-del-economista-richard-webb/"
+    },
+    {
+      "title": "Presidente del TC expone sobre proyecto que modifica el DL 1373, referido a la extinción de dominio",
+      "source": "Portal del Congreso",
+      "date": "04 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/presidente-del-tc-expone-sobre-proyecto-que-modifica-el-dl-1373-referido-a-la-extincion-de-dominio/"
+    },
+    {
       "title": "Congreso rinde homenaje al Ejército del Perú y destaca la necesidad de su modernización",
       "source": "Portal del Congreso",
       "date": "04 Dic 2026",
@@ -1613,15 +1625,21 @@
       "source": "Portal del Congreso",
       "date": "03 Dic 2026",
       "url": "https://comunicaciones.congreso.gob.pe/noticias/dictamen-que-fortalece-desarrollo-de-las-municipalidades-de-centros-poblados-queda-en-cuarto-intermedio/"
-    },
-    {
-      "title": "Pleno aprueba admisión de la moción que propone interpelar a ministro de Energía y Minas",
-      "source": "Portal del Congreso",
-      "date": "03 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/pleno-aprueba-admision-de-la-mocion-que-propone-interpelar-a-ministro-de-energia-y-minas/"
     }
   ],
   "diputados_news": [
+    {
+      "title": "Destacan aportes de los estudios socioeconómicos del economista Richard Webb",
+      "source": "Portal del Congreso",
+      "date": "04 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/destacan-aportes-de-los-estudios-socioeconomicos-del-economista-richard-webb/"
+    },
+    {
+      "title": "Admiten interpelación al ministro de Energía y Minas por adenda con Cálidda y presunta afectación de glaciares en Chumbivilcas",
+      "source": "Portal del Congreso",
+      "date": "04 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/admiten-interpelacion-al-ministro-de-energia-y-minas-por-adenda-con-calidda-y-presunta-afectacion-de-glaciares-en-chumbivilcas/"
+    },
     {
       "title": "Congreso rinde homenaje al Ejército del Perú y destaca la necesidad de su modernización",
       "source": "Portal del Congreso",
@@ -1663,24 +1681,6 @@
       "source": "Portal del Congreso",
       "date": "03 Dic 2026",
       "url": "https://comunicaciones.congreso.gob.pe/noticias/dictamen-que-fortalece-desarrollo-de-las-municipalidades-de-centros-poblados-queda-en-cuarto-intermedio/"
-    },
-    {
-      "title": "Aprueban sancionar con penas de cárcel la producción o posesión de material destinado a la extorsión",
-      "source": "Portal del Congreso",
-      "date": "03 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/aprueban-sancionar-con-penas-de-carcel-la-produccion-o-posesion-de-material-destinado-a-la-extorsion/"
-    },
-    {
-      "title": "Pleno aprueba admisión de la moción que propone interpelar a ministro de Energía y Minas",
-      "source": "Portal del Congreso",
-      "date": "03 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/pleno-aprueba-admision-de-la-mocion-que-propone-interpelar-a-ministro-de-energia-y-minas/"
-    },
-    {
-      "title": "Pleno de Diputados dio cuenta de la moción 1246 que propone interpelar al ministro Guillermo Shinno",
-      "source": "Portal del Congreso",
-      "date": "03 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/pleno-de-diputados-dio-cuenta-de-la-mocion-1246-que-propone-interpelar-al-ministro-guillermo-shinno/"
     }
   ],
   "events_override": {
@@ -23838,6 +23838,34 @@
         "autores": "(P)Quezada Castro, Geanmarco Antonio (Fuerza Popular)",
         "expediente": "01188-2026-2031-CD",
         "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1325 (Mociones de Saludo): EXPRESAR SU MÁS CÁLIDO Y PATRIÓTICO SALUDO A LA CIUDAD DE TRUJILLO, PROVINCIA DE TRUJILLO, DEPARTAMENTO DE LA LIBERTAD, ...",
+        "d": "04/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1325",
+        "pts": 3,
+        "sumilla": "EXPRESAR SU MÁS CÁLIDO Y PATRIÓTICO SALUDO A LA CIUDAD DE TRUJILLO, PROVINCIA DE TRUJILLO, DEPARTAMENTO DE LA LIBERTAD, AL CONMEMORARSE ESTE 29 DE DICIEMBRE DE 2026 EL 206° ANIVERSARIO DE LA PROCLAMACIÓN DE SU INDEPENDENCIA, FORMULANDO VOTOS POR SU CONTINUO DESARROLLO, PAZ SOCIAL Y BIENESTAR DE TODOS SUS HABITANTES.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Fuerza Popular",
+        "autores": "(P)Quezada Castro, Geanmarco Antonio (Fuerza Popular)",
+        "expediente": "01325-2026-2031-CD",
+        "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1324 (Mociones de Saludo): EXPRESAR EL MÁS CORDIAL SALUDO, HOMENAJE Y FELICITACIÓN CON OCASIÓN DE CELEBRARSE EL 15 DE DICIEMBRE LA FESTIVIDAD CENTR...",
+        "d": "04/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1324",
+        "pts": 3,
+        "sumilla": "EXPRESAR EL MÁS CORDIAL SALUDO, HOMENAJE Y FELICITACIÓN CON OCASIÓN DE CELEBRARSE EL 15 DE DICIEMBRE LA FESTIVIDAD CENTRAL DE LA INMACULADA VIRGEN DE LA PUERTA DE OTUZCO, HACIENDO EXTENSIVO ESTE SALUDO A TODA LA POBLACIÓN DE LA PROVINCIA DE OTUZCO Y DE LA REGIÓN LA LIBERTAD.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Fuerza Popular",
+        "autores": "(P)Quezada Castro, Geanmarco Antonio (Fuerza Popular)",
+        "expediente": "01324-2026-2031-CD",
+        "subtipo": "Mociones de Saludo"
       }
     ],
     "Jessica Lizbeth Navas Sánchez": [
@@ -24473,6 +24501,14 @@
         "d": "23/11/2026",
         "tipo": "Noticia Oficial",
         "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-justicia-del-senado-reune-a-expertos-para-evaluar-alcances-de-reforma-sobre-extincion-de-dominio/",
+        "pts": 2
+      },
+      {
+        "t": "📰",
+        "a": "Mención en noticia oficial: Presidente del TC expone sobre proyecto que modifica el DL 1373, referido a la extinción de dominio",
+        "d": "04/12/2026",
+        "tipo": "Noticia Oficial",
+        "url": "https://comunicaciones.congreso.gob.pe/noticias/presidente-del-tc-expone-sobre-proyecto-que-modifica-el-dl-1373-referido-a-la-extincion-de-dominio/",
         "pts": 2
       }
     ],
@@ -31159,6 +31195,104 @@
         "grupo": "Fuerza Popular",
         "autores": "(P)Chacón Trujillo, Nilza Merly (Fuerza Popular)",
         "expediente": "00252-2026-2031-S",
+        "subtipo": "MOCIÓN DE SALUDO"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 318 (MOCIÓN DE SALUDO): EXPRESAR SU SALUDO INSTITUCIONAL Y ESPECIAL FELICITACIÓN A LA PROVINCIA DE ASUNCIÓN, REGIÓN ÁNCASH, CON MOTIVO DE CONMEM...",
+        "d": "04/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/S/2026/318",
+        "pts": 3,
+        "sumilla": "EXPRESAR SU SALUDO INSTITUCIONAL Y ESPECIAL FELICITACIÓN A LA PROVINCIA DE ASUNCIÓN, REGIÓN ÁNCASH, CON MOTIVO DE CONMEMORARSE SU 43.° ANIVERSARIO DE CREACIÓN POLÍTICA, ESTE 30 DE DICIEMBRE DE 2026, RECONOCIENDO SU IMPORTANTE TRAYECTORIA HISTÓRICA, RIQUEZA NATURAL, CULTURAL Y ARTESANAL, ASÍ COMO SU VALIOSO APORTE AL DESARROLLO DE NUESTRA REGIÓN",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Fuerza Popular",
+        "autores": "(P)Chacón Trujillo, Nilza Merly (Fuerza Popular)",
+        "expediente": "00318-2026-2031-S",
+        "subtipo": "MOCIÓN DE SALUDO"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 317 (MOCIÓN DE SALUDO): EXPRESAR SU SALUDO INSTITUCIONAL Y ESPECIAL FELICITACIÓN A LA PROVINCIA DE CARHUAZ, REGIÓN ÁNCASH, CON MOTIVO DE CONMEMO...",
+        "d": "04/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/S/2026/317",
+        "pts": 3,
+        "sumilla": "EXPRESAR SU SALUDO INSTITUCIONAL Y ESPECIAL FELICITACIÓN A LA PROVINCIA DE CARHUAZ, REGIÓN ÁNCASH, CON MOTIVO DE CONMEMORARSE SU 92.° ANIVERSARIO DE CREACIÓN POLÍTICA, ESTE 14 DE DICIEMBRE DE 2026, RECONOCIENDO SU IMPORTANTE TRAYECTORIA HISTÓRICA, RIQUEZA NATURAL Y CULTURAL, ASÍ COMO SU VALIOSO APORTE AL DESARROLLO DE NUESTRA REGIÓN",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Fuerza Popular",
+        "autores": "(P)Chacón Trujillo, Nilza Merly (Fuerza Popular)",
+        "expediente": "00317-2026-2031-S",
+        "subtipo": "MOCIÓN DE SALUDO"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 316 (MOCIÓN DE SALUDO): EXPRESAR SU SALUDO INSTITUCIONAL Y ESPECIAL FELICITACIÓN AL DISTRITO DE ANRA, PROVINCIA DE HUARI, REGIÓN ÁNCASH, CON MOT...",
+        "d": "04/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/S/2026/316",
+        "pts": 3,
+        "sumilla": "EXPRESAR SU SALUDO INSTITUCIONAL Y ESPECIAL FELICITACIÓN AL DISTRITO DE ANRA, PROVINCIA DE HUARI, REGIÓN ÁNCASH, CON MOTIVO DE CONMEMORARSE SU 44.° ANIVERSARIO DE CREACIÓN POLÍTICA, ESTE 24 DE DICIEMBRE DE 2026, RECONOCIENDO SU IMPORTANTE TRAYECTORIA HISTÓRICA, RIQUEZA NATURAL Y CULTURAL, ASÍ COMO SU VALIOSO APORTE AL DESARROLLO DE LA REGIÓN",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Fuerza Popular",
+        "autores": "(P)Chacón Trujillo, Nilza Merly (Fuerza Popular)",
+        "expediente": "00316-2026-2031-S",
+        "subtipo": "MOCIÓN DE SALUDO"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 315 (MOCIÓN DE SALUDO): EXPRESAR SU SALUDO INSTITUCIONAL Y ESPECIAL FELICITACIÓN AL DISTRITO DE CHIMBOTE, PROVINCIA DEL SANTA, REGIÓN ÁNCASH, CO...",
+        "d": "04/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/S/2026/315",
+        "pts": 3,
+        "sumilla": "EXPRESAR SU SALUDO INSTITUCIONAL Y ESPECIAL FELICITACIÓN AL DISTRITO DE CHIMBOTE, PROVINCIA DEL SANTA, REGIÓN ÁNCASH, CON MOTIVO DE CONMEMORARSE SU 120.° ANIVERSARIO DE CREACIÓN POLÍTICA, ESTE 6 DE DICIEMBRE DE 2026, RECONOCIENDO SU IMPORTANTE TRAYECTORIA HISTÓRICA, RIQUEZA NATURAL Y CULTURAL, ASÍ COMO SU VALIOSO APORTE AL DESARROLLO DE LA REGIÓN Y DEL PAÍS",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Fuerza Popular",
+        "autores": "(P)Chacón Trujillo, Nilza Merly (Fuerza Popular)",
+        "expediente": "00315-2026-2031-S",
+        "subtipo": "MOCIÓN DE SALUDO"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 314 (MOCIÓN DE SALUDO): EXPRESAR SU SALUDO INSTITUCIONAL Y ESPECIAL FELICITACIÓN AL DISTRITO DE COISHCO, PROVINCIA DEL SANTA, REGIÓN ÁNCASH, CON...",
+        "d": "04/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/S/2026/314",
+        "pts": 3,
+        "sumilla": "EXPRESAR SU SALUDO INSTITUCIONAL Y ESPECIAL FELICITACIÓN AL DISTRITO DE COISHCO, PROVINCIA DEL SANTA, REGIÓN ÁNCASH, CON MOTIVO DE CONMEMORARSE SU 38.° ANIVERSARIO DE CREACIÓN POLÍTICA, ESTE 13 DE DICIEMBRE DE 2026, RECONOCIENDO SU IMPORTANTE TRAYECTORIA HISTÓRICA, RIQUEZA NATURAL Y CULTURAL, ASÍ COMO SU VALIOSO APORTE AL DESARROLLO DE LA REGIÓN",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Fuerza Popular",
+        "autores": "(P)Chacón Trujillo, Nilza Merly (Fuerza Popular)",
+        "expediente": "00314-2026-2031-S",
+        "subtipo": "MOCIÓN DE SALUDO"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 313 (MOCIÓN DE SALUDO): EXPRESAR SU SALUDO INSTITUCIONAL Y ESPECIAL FELICITACIÓN AL DISTRITO DE CONCHUCOS, PROVINCIA DE PALLASCA, REGIÓN ÁNCASH,...",
+        "d": "04/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/S/2026/313",
+        "pts": 3,
+        "sumilla": "EXPRESAR SU SALUDO INSTITUCIONAL Y ESPECIAL FELICITACIÓN AL DISTRITO DE CONCHUCOS, PROVINCIA DE PALLASCA, REGIÓN ÁNCASH, CON MOTIVO DE CONMEMORARSE SU 108.° ANIVERSARIO DE CREACIÓN POLÍTICA, ESTE 16 DE DICIEMBRE DE 2026, RECONOCIENDO SU IMPORTANTE TRAYECTORIA HISTÓRICA, RIQUEZA NATURAL Y CULTURAL, ASÍ COMO SU VALIOSO APORTE AL DESARROLLO DE LA REGIÓN",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Fuerza Popular",
+        "autores": "(P)Chacón Trujillo, Nilza Merly (Fuerza Popular)",
+        "expediente": "00313-2026-2031-S",
+        "subtipo": "MOCIÓN DE SALUDO"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 312 (MOCIÓN DE SALUDO): EXPRESAR SU SALUDO INSTITUCIONAL Y ESPECIAL FELICITACIÓN A LA PROVINCIA DE HUARMEY, REGIÓN ÁNCASH, CON MOTIVO DE CONMEMO...",
+        "d": "04/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/S/2026/312",
+        "pts": 3,
+        "sumilla": "EXPRESAR SU SALUDO INSTITUCIONAL Y ESPECIAL FELICITACIÓN A LA PROVINCIA DE HUARMEY, REGIÓN ÁNCASH, CON MOTIVO DE CONMEMORARSE SU 42.° ANIVERSARIO DE CREACIÓN POLÍTICA, ESTE 20 DE DICIEMBRE DE 2026, RECONOCIENDO SU IMPORTANTE TRAYECTORIA HISTÓRICA, RIQUEZA NATURAL Y CULTURAL, ASÍ COMO SU VALIOSO APORTE AL DESARROLLO DE NUESTRA REGIÓN",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Fuerza Popular",
+        "autores": "(P)Chacón Trujillo, Nilza Merly (Fuerza Popular)",
+        "expediente": "00312-2026-2031-S",
         "subtipo": "MOCIÓN DE SALUDO"
       }
     ],
