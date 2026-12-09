@@ -1597,6 +1597,18 @@
   },
   "senado_news": [
     {
+      "title": "Comisión de Inclusión Social presenta balance de gestión con siete dictámenes aprobados y 13 acciones de fiscalización",
+      "source": "Portal del Congreso",
+      "date": "07 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-inclusion-social-presenta-balance-de-gestion-con-siete-dictamenes-aprobados-y-13-acciones-de-fiscalizacion/"
+    },
+    {
+      "title": "Aprueban optimizar eficacia de la detención preliminar judicial en delitos graves de sicariato y extorsión",
+      "source": "Portal del Congreso",
+      "date": "07 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/aprueban-optimizar-eficacia-de-la-detencion-preliminar-judicial-en-delitos-graves-de-sicariato-y-extorsion/"
+    },
+    {
       "title": "Comisión de Economía recibe a Julio Velarde para exponer indicadores macroeconómicos del país",
       "source": "Portal del Congreso",
       "date": "07 Dic 2026",
@@ -1613,27 +1625,27 @@
       "source": "Portal del Congreso",
       "date": "07 Dic 2026",
       "url": "https://comunicaciones.congreso.gob.pe/noticias/aprueban-dictamen-que-fortalece-la-continuidad-de-la-atencion-oncologica/"
-    },
-    {
-      "title": "Comisión de Economía aprueba tres dictámenes para impulsar el desarrollo de la infraestructura del país",
-      "source": "Portal del Congreso",
-      "date": "07 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-economia-aprueba-tres-dictamenes-para-impulsar-el-desarrollo-de-la-infraestructura-del-pais/"
-    },
-    {
-      "title": "Aprueban dictamen que deroga la modalidad del despacho presidencial remoto",
-      "source": "Portal del Congreso",
-      "date": "07 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/aprueban-dictamen-que-deroga-la-modalidad-del-despacho-presidencial-remoto/"
-    },
-    {
-      "title": "Aprueban dictámenes sobre seguridad ciudadana y respuesta ante El Niño",
-      "source": "Portal del Congreso",
-      "date": "07 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/aprueban-dictamenes-sobre-seguridad-ciudadana-y-respuesta-ante-el-nino/"
     }
   ],
   "diputados_news": [
+    {
+      "title": "Pleno aprueba promover la compra de pescado nacional por el Estado",
+      "source": "Portal del Congreso",
+      "date": "09 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/pleno-aprueba-promover-la-compra-de-pescado-nacional-por-el-estado/"
+    },
+    {
+      "title": "Aprueban dictamen que flexibiliza reglas fiscales para atender emergencias por el fenómeno El Niño 2026-2027",
+      "source": "Portal del Congreso",
+      "date": "09 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/aprueban-dictamen-que-flexibiliza-reglas-fiscales-para-atender-emergencias-por-el-fenomeno-el-nino-2026-2027/"
+    },
+    {
+      "title": "Aprueban que trabajadores municipales de bajos ingresos puedan postular a programas de vivienda",
+      "source": "Portal del Congreso",
+      "date": "09 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/aprueban-que-trabajadores-municipales-de-bajos-ingresos-puedan-postular-a-programas-de-vivienda/"
+    },
     {
       "title": "Comisión de Inclusión Social presenta balance de gestión con siete dictámenes aprobados y 13 acciones de fiscalización",
       "source": "Portal del Congreso",
@@ -1675,24 +1687,6 @@
       "source": "Portal del Congreso",
       "date": "07 Dic 2026",
       "url": "https://comunicaciones.congreso.gob.pe/noticias/aprueban-dictamen-que-fortalece-la-continuidad-de-la-atencion-oncologica/"
-    },
-    {
-      "title": "Comisión de Economía aprueba tres dictámenes para impulsar el desarrollo de la infraestructura del país",
-      "source": "Portal del Congreso",
-      "date": "07 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-economia-aprueba-tres-dictamenes-para-impulsar-el-desarrollo-de-la-infraestructura-del-pais/"
-    },
-    {
-      "title": "Aprueban dictamen que deroga la modalidad del despacho presidencial remoto",
-      "source": "Portal del Congreso",
-      "date": "07 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/aprueban-dictamen-que-deroga-la-modalidad-del-despacho-presidencial-remoto/"
-    },
-    {
-      "title": "Aprueban dictámenes sobre seguridad ciudadana y respuesta ante El Niño",
-      "source": "Portal del Congreso",
-      "date": "07 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/aprueban-dictamenes-sobre-seguridad-ciudadana-y-respuesta-ante-el-nino/"
     }
   ],
   "events_override": {
@@ -5411,6 +5405,20 @@
         "autores": "(P)Alvarón De la Cruz, Édgar Adrián (Partido Cívico Obras)",
         "expediente": "01095-2026-2031-CD",
         "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1350 (Pedidos de Declaración de necesidad pública o interes nacional): DECLARAR DE INTERÉS NACIONAL Y NECESIDAD PÚBLICA LA CAPITAL NACIONAL DEL MEMBRILLO ECOLÓGICO AL DISTRITO DE SINSICAP, PR...",
+        "d": "09/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1350",
+        "pts": 3,
+        "sumilla": "DECLARAR DE INTERÉS NACIONAL Y NECESIDAD PÚBLICA LA CAPITAL NACIONAL DEL MEMBRILLO ECOLÓGICO AL DISTRITO DE SINSICAP, PROVINCIA DE OTUZCO - LA LIBERTAD Y SOLICITAR LA EJECUCIÓN DE ACCIONES PARA SU DESARROLLO PRODUCTIVO, AGROINDUSTRIAL Y TURÍSTICO, EN RECONOCIMIENTO A SU TRADICIÓN PRODUCTIVA, A LA CALIDAD DE SU FRUTO, CONTRIBUYENDOAL FORTALECIMIENTO DE LA AGRICULTURA FAMILIAR, LA GENERACIÓN DE VALOR AGREGADO Y EL DESARROLLO ECONÓMICO SOSTENIBLE DE LA REGIÓN, GENERANDO UN APORTE A LA IDENTIDAD AGRÍCOLA DEL PAÍS.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Partido Cívico Obras",
+        "autores": "(P)Valqui Calderón, Demetrio Flavio (Partido Cívico Obras); Alvarón De la Cruz, Édgar Adrián (Partido Cívico Obras); Cabrera Nieto, Juan César (Partido Cívico Obras); Camargo Porta, Raúl Jesús (Partido Cívico Obras); Eusebio Padilla, Arturo César (Partido Cívico Obras)",
+        "expediente": "01350-2026-2031-CD",
+        "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
       }
     ],
     "Juan César Cabrera Nieto": [
@@ -5636,6 +5644,20 @@
         "autores": "(P)Espinoza Huillca, Edwin (Partido del Buen Gobierno); (P)Alayza Maccera, Rossana Herminia (Partido del Buen Gobierno); (P)Benítez Barrionuevo, Jessica (Partido del Buen Gobierno); (P)Castrejon Fernandez, Segundo Juan (Partido del Buen Gobierno); (P)Duarte Patiño de Pezet, Carmen Georgina (Partido del Buen Gobierno); (P)Fernandez Nina, Nery Rodolfo (Partido del Buen Gobierno); (P)Gonzales Polar, Édgar Dember (Partido del Buen Gobierno); (P)Llaque Linares, Nora María (Partido del Buen Gobierno); (P)Prado Vallejos, Lila Marianela (Partido del Buen Gobierno); (P)Aguirre Ramos, Marlon Alberto (Juntos por el Perú); (P)Ambrosio Domínguez, Yuli Liliana (Juntos por el Perú); (P)Avendaño Vilca, Giannina Iris (Juntos por el Perú); (P)Chipana Condori, Graciela (Juntos por el Perú); (P)Fernández González, Svieta Valia (Juntos por el Perú); (P)Flores Valdizan, Marco Antonio (Juntos por el Perú); (P)Guillén Valencia, Héctor (Juntos por el Perú); (P)Holguín Aguirre, James Arturo (Juntos por el Perú); (P)Isla Rojas, Azucena (Juntos por el Perú); (P)Jibaja Ramos, Luis Ángel (Juntos por el Perú); (P)Lavado Valdivia, Marino Teófilo (Juntos por el Perú); (P)Manay Pillaca, Alejandro José (Juntos por el Perú); (P)Palomino Casavilca, Catherin Norma (Juntos por el Perú); (P)Palomino Pacheco, Amalia Emilia (Juntos por el Perú); (P)Paredes Navarro, Yenifer Noelia (Juntos por el Perú); (P)Peña Córdova, Olver (Juntos por el Perú); (P)Pérez Alccahuaman, Jesús (Juntos por el Perú); (P)Pérez Mallqui, Julián Luis (Juntos por el Perú); (P)Poma Huamani, Haydee Celinda (Juntos por el Perú); (P)Soto Ferrari, Luz Mérida (Juntos por el Perú); (P)Tapullima Insapillo, Jacqueline Viviana (Juntos por el Perú); (P)Tito Rojas, César Hugo (Juntos por el Perú); (P)Varas Seguin, Daniel Jefferson (Juntos por el Perú); (P)Villanueva Calderón, Juan Amílcar (Juntos por el Perú); (P)Zunini Yerren, Ernesto Alonzo (Juntos por el Perú); (P)Condori Flores, Remigio (Juntos por el Perú); (P)Cabrera Nieto, Juan César (Partido Cívico Obras); (P)Camargo Porta, Raúl Jesús (Partido Cívico Obras); (P)López Letona, Heber (Partido Cívico Obras); (P)Masco Cáceres, Luis Aurelio (Partido Cívico Obras); (P)Piñán Mamani, Víctor Eduardo (Partido Cívico Obras); (P)Peralta Jorpa, Máximo (Partido Cívico Obras); (P)Colchado Huamani, Harvey Julio (Ahora Nación); (P)Holguín Loaiza, César Augusto (Ahora Nación); (P)Huilca Flores, Indira Isabel (Ahora Nación); (P)Meneses Crispin, Ángel Renato (Ahora Nación); (P)Muedas Balbiese, César Augusto (Ahora Nación); (P)Sonco Villanueva, Helard Bladimir (Ahora Nación)",
         "expediente": "01259-2026-2031-CD",
         "subtipo": "Censura al Consejo de Ministros o a Ministros"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1350 (Pedidos de Declaración de necesidad pública o interes nacional): DECLARAR DE INTERÉS NACIONAL Y NECESIDAD PÚBLICA LA CAPITAL NACIONAL DEL MEMBRILLO ECOLÓGICO AL DISTRITO DE SINSICAP, PR...",
+        "d": "09/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1350",
+        "pts": 3,
+        "sumilla": "DECLARAR DE INTERÉS NACIONAL Y NECESIDAD PÚBLICA LA CAPITAL NACIONAL DEL MEMBRILLO ECOLÓGICO AL DISTRITO DE SINSICAP, PROVINCIA DE OTUZCO - LA LIBERTAD Y SOLICITAR LA EJECUCIÓN DE ACCIONES PARA SU DESARROLLO PRODUCTIVO, AGROINDUSTRIAL Y TURÍSTICO, EN RECONOCIMIENTO A SU TRADICIÓN PRODUCTIVA, A LA CALIDAD DE SU FRUTO, CONTRIBUYENDOAL FORTALECIMIENTO DE LA AGRICULTURA FAMILIAR, LA GENERACIÓN DE VALOR AGREGADO Y EL DESARROLLO ECONÓMICO SOSTENIBLE DE LA REGIÓN, GENERANDO UN APORTE A LA IDENTIDAD AGRÍCOLA DEL PAÍS.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Partido Cívico Obras",
+        "autores": "(P)Valqui Calderón, Demetrio Flavio (Partido Cívico Obras); Alvarón De la Cruz, Édgar Adrián (Partido Cívico Obras); Cabrera Nieto, Juan César (Partido Cívico Obras); Camargo Porta, Raúl Jesús (Partido Cívico Obras); Eusebio Padilla, Arturo César (Partido Cívico Obras)",
+        "expediente": "01350-2026-2031-CD",
+        "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
       }
     ],
     "Raúl Jesús Camargo Porta": [
@@ -6085,6 +6107,20 @@
         "autores": "(P)Arminta Valencia, Marleny Bibiana (Ahora Nación); Marcelo Salazar, José Miguel (Ahora Nación); Meneses Crispin, Ángel Renato (Ahora Nación); Camargo Porta, Raúl Jesús (Partido Cívico Obras); Prado Vallejos, Lila Marianela (Partido del Buen Gobierno)",
         "expediente": "01316-2026-2031-CD",
         "subtipo": "Conformación de Comisiones Especiales"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1350 (Pedidos de Declaración de necesidad pública o interes nacional): DECLARAR DE INTERÉS NACIONAL Y NECESIDAD PÚBLICA LA CAPITAL NACIONAL DEL MEMBRILLO ECOLÓGICO AL DISTRITO DE SINSICAP, PR...",
+        "d": "09/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1350",
+        "pts": 3,
+        "sumilla": "DECLARAR DE INTERÉS NACIONAL Y NECESIDAD PÚBLICA LA CAPITAL NACIONAL DEL MEMBRILLO ECOLÓGICO AL DISTRITO DE SINSICAP, PROVINCIA DE OTUZCO - LA LIBERTAD Y SOLICITAR LA EJECUCIÓN DE ACCIONES PARA SU DESARROLLO PRODUCTIVO, AGROINDUSTRIAL Y TURÍSTICO, EN RECONOCIMIENTO A SU TRADICIÓN PRODUCTIVA, A LA CALIDAD DE SU FRUTO, CONTRIBUYENDOAL FORTALECIMIENTO DE LA AGRICULTURA FAMILIAR, LA GENERACIÓN DE VALOR AGREGADO Y EL DESARROLLO ECONÓMICO SOSTENIBLE DE LA REGIÓN, GENERANDO UN APORTE A LA IDENTIDAD AGRÍCOLA DEL PAÍS.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Partido Cívico Obras",
+        "autores": "(P)Valqui Calderón, Demetrio Flavio (Partido Cívico Obras); Alvarón De la Cruz, Édgar Adrián (Partido Cívico Obras); Cabrera Nieto, Juan César (Partido Cívico Obras); Camargo Porta, Raúl Jesús (Partido Cívico Obras); Eusebio Padilla, Arturo César (Partido Cívico Obras)",
+        "expediente": "01350-2026-2031-CD",
+        "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
       }
     ],
     "Arturo César Eusebio Padilla": [
@@ -6240,6 +6276,20 @@
         "autores": "(P)Masco Cáceres, Luis Aurelio (Partido Cívico Obras); (P)Albañil Carmona, Henry Antonio (Partido Cívico Obras); (P)Alvarón De la Cruz, Édgar Adrián (Partido Cívico Obras); (P)Cabrera Nieto, Juan César (Partido Cívico Obras); (P)Camargo Porta, Raúl Jesús (Partido Cívico Obras); (P)Eusebio Padilla, Arturo César (Partido Cívico Obras); (P)Hancco Hancco, Dina Irene (Partido Cívico Obras); (P)López Letona, Heber (Partido Cívico Obras); (P)Piñán Mamani, Víctor Eduardo (Partido Cívico Obras); (P)Samanez Gonzales Vigil, Jeenny Cristina (Partido Cívico Obras); (P)Valqui Calderón, Demetrio Flavio (Partido Cívico Obras); (P)Medina Stein, Andrea Dayna (Partido Cívico Obras); (P)Peralta Jorpa, Máximo (Partido Cívico Obras); (P)Huaman Cornejo, Miguel Félix (Partido del Buen Gobierno); (P)Gonzales Polar, Édgar Dember (Partido del Buen Gobierno); (P)Sonco Villanueva, Helard Bladimir (Ahora Nación); (P)Marcelo Salazar, José Miguel (Ahora Nación); (P)Meneses Crispin, Ángel Renato (Ahora Nación); (P)Huilca Flores, Indira Isabel (Ahora Nación); (P)Muedas Balbiese, César Augusto (Ahora Nación); (P)Manrique Olivera, Bernardino Jair (Ahora Nación); (P)Holguín Loaiza, César Augusto (Ahora Nación); (P)Palomino Pacheco, Amalia Emilia (Juntos por el Perú); (P)Flores Valdizan, Marco Antonio (Juntos por el Perú); (P)Lavado Valdivia, Marino Teófilo (Juntos por el Perú); (P)Condori Flores, Remigio (Juntos por el Perú); (P)Poma Huamani, Haydee Celinda (Juntos por el Perú); (P)Chipana Condori, Graciela (Juntos por el Perú)",
         "expediente": "01070-2026-2031-CD",
         "subtipo": "Pedidos de Interpelación al Consejo de Ministros o Ministros"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1350 (Pedidos de Declaración de necesidad pública o interes nacional): DECLARAR DE INTERÉS NACIONAL Y NECESIDAD PÚBLICA LA CAPITAL NACIONAL DEL MEMBRILLO ECOLÓGICO AL DISTRITO DE SINSICAP, PR...",
+        "d": "09/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1350",
+        "pts": 3,
+        "sumilla": "DECLARAR DE INTERÉS NACIONAL Y NECESIDAD PÚBLICA LA CAPITAL NACIONAL DEL MEMBRILLO ECOLÓGICO AL DISTRITO DE SINSICAP, PROVINCIA DE OTUZCO - LA LIBERTAD Y SOLICITAR LA EJECUCIÓN DE ACCIONES PARA SU DESARROLLO PRODUCTIVO, AGROINDUSTRIAL Y TURÍSTICO, EN RECONOCIMIENTO A SU TRADICIÓN PRODUCTIVA, A LA CALIDAD DE SU FRUTO, CONTRIBUYENDOAL FORTALECIMIENTO DE LA AGRICULTURA FAMILIAR, LA GENERACIÓN DE VALOR AGREGADO Y EL DESARROLLO ECONÓMICO SOSTENIBLE DE LA REGIÓN, GENERANDO UN APORTE A LA IDENTIDAD AGRÍCOLA DEL PAÍS.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Partido Cívico Obras",
+        "autores": "(P)Valqui Calderón, Demetrio Flavio (Partido Cívico Obras); Alvarón De la Cruz, Édgar Adrián (Partido Cívico Obras); Cabrera Nieto, Juan César (Partido Cívico Obras); Camargo Porta, Raúl Jesús (Partido Cívico Obras); Eusebio Padilla, Arturo César (Partido Cívico Obras)",
+        "expediente": "01350-2026-2031-CD",
+        "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
       }
     ],
     "Dina Irene Hancco Hancco": [
@@ -8221,6 +8271,20 @@
         "autores": "(P)Valqui Calderón, Demetrio Flavio (Partido Cívico Obras)",
         "expediente": "01199-2026-2031-CD",
         "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1350 (Pedidos de Declaración de necesidad pública o interes nacional): DECLARAR DE INTERÉS NACIONAL Y NECESIDAD PÚBLICA LA CAPITAL NACIONAL DEL MEMBRILLO ECOLÓGICO AL DISTRITO DE SINSICAP, PR...",
+        "d": "09/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1350",
+        "pts": 3,
+        "sumilla": "DECLARAR DE INTERÉS NACIONAL Y NECESIDAD PÚBLICA LA CAPITAL NACIONAL DEL MEMBRILLO ECOLÓGICO AL DISTRITO DE SINSICAP, PROVINCIA DE OTUZCO - LA LIBERTAD Y SOLICITAR LA EJECUCIÓN DE ACCIONES PARA SU DESARROLLO PRODUCTIVO, AGROINDUSTRIAL Y TURÍSTICO, EN RECONOCIMIENTO A SU TRADICIÓN PRODUCTIVA, A LA CALIDAD DE SU FRUTO, CONTRIBUYENDOAL FORTALECIMIENTO DE LA AGRICULTURA FAMILIAR, LA GENERACIÓN DE VALOR AGREGADO Y EL DESARROLLO ECONÓMICO SOSTENIBLE DE LA REGIÓN, GENERANDO UN APORTE A LA IDENTIDAD AGRÍCOLA DEL PAÍS.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Partido Cívico Obras",
+        "autores": "(P)Valqui Calderón, Demetrio Flavio (Partido Cívico Obras); Alvarón De la Cruz, Édgar Adrián (Partido Cívico Obras); Cabrera Nieto, Juan César (Partido Cívico Obras); Camargo Porta, Raúl Jesús (Partido Cívico Obras); Eusebio Padilla, Arturo César (Partido Cívico Obras)",
+        "expediente": "01350-2026-2031-CD",
+        "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
       }
     ],
     "Indira Isabel Huilca Flores": [
@@ -17408,6 +17472,20 @@
         "autores": "(P)Espinoza Huillca, Edwin (Partido del Buen Gobierno); (P)Alayza Maccera, Rossana Herminia (Partido del Buen Gobierno); (P)Benítez Barrionuevo, Jessica (Partido del Buen Gobierno); (P)Castrejon Fernandez, Segundo Juan (Partido del Buen Gobierno); (P)Duarte Patiño de Pezet, Carmen Georgina (Partido del Buen Gobierno); (P)Fernandez Nina, Nery Rodolfo (Partido del Buen Gobierno); (P)Gonzales Polar, Édgar Dember (Partido del Buen Gobierno); (P)Llaque Linares, Nora María (Partido del Buen Gobierno); (P)Prado Vallejos, Lila Marianela (Partido del Buen Gobierno); (P)Aguirre Ramos, Marlon Alberto (Juntos por el Perú); (P)Ambrosio Domínguez, Yuli Liliana (Juntos por el Perú); (P)Avendaño Vilca, Giannina Iris (Juntos por el Perú); (P)Chipana Condori, Graciela (Juntos por el Perú); (P)Fernández González, Svieta Valia (Juntos por el Perú); (P)Flores Valdizan, Marco Antonio (Juntos por el Perú); (P)Guillén Valencia, Héctor (Juntos por el Perú); (P)Holguín Aguirre, James Arturo (Juntos por el Perú); (P)Isla Rojas, Azucena (Juntos por el Perú); (P)Jibaja Ramos, Luis Ángel (Juntos por el Perú); (P)Lavado Valdivia, Marino Teófilo (Juntos por el Perú); (P)Manay Pillaca, Alejandro José (Juntos por el Perú); (P)Palomino Casavilca, Catherin Norma (Juntos por el Perú); (P)Palomino Pacheco, Amalia Emilia (Juntos por el Perú); (P)Paredes Navarro, Yenifer Noelia (Juntos por el Perú); (P)Peña Córdova, Olver (Juntos por el Perú); (P)Pérez Alccahuaman, Jesús (Juntos por el Perú); (P)Pérez Mallqui, Julián Luis (Juntos por el Perú); (P)Poma Huamani, Haydee Celinda (Juntos por el Perú); (P)Soto Ferrari, Luz Mérida (Juntos por el Perú); (P)Tapullima Insapillo, Jacqueline Viviana (Juntos por el Perú); (P)Tito Rojas, César Hugo (Juntos por el Perú); (P)Varas Seguin, Daniel Jefferson (Juntos por el Perú); (P)Villanueva Calderón, Juan Amílcar (Juntos por el Perú); (P)Zunini Yerren, Ernesto Alonzo (Juntos por el Perú); (P)Condori Flores, Remigio (Juntos por el Perú); (P)Cabrera Nieto, Juan César (Partido Cívico Obras); (P)Camargo Porta, Raúl Jesús (Partido Cívico Obras); (P)López Letona, Heber (Partido Cívico Obras); (P)Masco Cáceres, Luis Aurelio (Partido Cívico Obras); (P)Piñán Mamani, Víctor Eduardo (Partido Cívico Obras); (P)Peralta Jorpa, Máximo (Partido Cívico Obras); (P)Colchado Huamani, Harvey Julio (Ahora Nación); (P)Holguín Loaiza, César Augusto (Ahora Nación); (P)Huilca Flores, Indira Isabel (Ahora Nación); (P)Meneses Crispin, Ángel Renato (Ahora Nación); (P)Muedas Balbiese, César Augusto (Ahora Nación); (P)Sonco Villanueva, Helard Bladimir (Ahora Nación)",
         "expediente": "01259-2026-2031-CD",
         "subtipo": "Censura al Consejo de Ministros o a Ministros"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1351 (Mociones de Saludo): EXPRESAR SU ESPECIAL SALUDO Y FELICITACIÓN AL CIRCULO DE CRONISTAS PARLAMENTARIOS DEL PERÚ POR CONMEMORARSE EL 46° ANIVE...",
+        "d": "09/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1351",
+        "pts": 3,
+        "sumilla": "EXPRESAR SU ESPECIAL SALUDO Y FELICITACIÓN AL CIRCULO DE CRONISTAS PARLAMENTARIOS DEL PERÚ POR CONMEMORARSE EL 46° ANIVERSARIO INSTITUCIONAL, EL 20 DE DICIEMBRE, DESTACANDO SU LABOR Y EL ROL QUE CUMPLE EN LA TRANSPARENCIA Y DEMOCRACIA POLÍTICA PERUANA PORQUE ACTÚA COMO ENLACE ENTRE EL CONGRESO DE LA REPÚBLICA Y LA CIUDADANÍA.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Partido del Buen Gobierno",
+        "autores": "(P)Llaque Linares, Nora María (Partido del Buen Gobierno)",
+        "expediente": "01351-2026-2031-CD",
+        "subtipo": "Mociones de Saludo"
       }
     ],
     "Milagros Karina Santana Vera": [
@@ -18523,6 +18601,20 @@
         "grupo": "Juntos por el Perú",
         "autores": "(P)Sulca Castillo, Pilar (Juntos por el Perú)",
         "expediente": "01224-2026-2031-CD",
+        "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1346 (Mociones de Saludo): RENDIR HOMENAJE A TODOS LOS HÉROES DE ESTA JORNADA HISTÓRICA PARA EL PUEBLO AYACUCHANO, CUYA VALENTÍA Y PUNDONOR PERMITI...",
+        "d": "09/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1346",
+        "pts": 3,
+        "sumilla": "RENDIR HOMENAJE A TODOS LOS HÉROES DE ESTA JORNADA HISTÓRICA PARA EL PUEBLO AYACUCHANO, CUYA VALENTÍA Y PUNDONOR PERMITIÓ LOGRAR LA LIBERTAD AMERICANA, EXPRESAR UN SALUDO CORDIAL A QUINUA, HUAMANGA Y TODA LA REGIÓN AYACUCHO, AL CONMEMORARSE LOS 202 ANIVERSARIO DE LA BATALLA DE AYACUCHO, RECONOCIENDO SU TRASCENDENCIA EN LA HISTORIA DEL PERÚ Y AMÉRICA.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Juntos por el Perú",
+        "autores": "(P)Sulca Castillo, Pilar (Juntos por el Perú)",
+        "expediente": "01346-2026-2031-CD",
         "subtipo": "Mociones de Saludo"
       }
     ],
@@ -25724,6 +25816,20 @@
         "autores": "(P)Andrade Salguero de Alvarez, Gladys Griselda (Fuerza Popular)",
         "expediente": "00853-2026-2031-CD",
         "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1352 (Mociones de Saludo): EXPRESAR EL MÁS CÁLIDO, AFECTUOSO Y EFUSIVO SALUDO A LAS AUTORIDADES Y A TODA LA POBLACIÓN DEL DISTRITO DE CHANCAY, PROV...",
+        "d": "09/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1352",
+        "pts": 3,
+        "sumilla": "EXPRESAR EL MÁS CÁLIDO, AFECTUOSO Y EFUSIVO SALUDO A LAS AUTORIDADES Y A TODA LA POBLACIÓN DEL DISTRITO DE CHANCAY, PROVINCIA DE HUARAL, DEPARTAMENTO DE LIMA, AL CONMEMORARSE, EL 14 DE DICIEMBRE DE 2026, SU 464.º ANIVERSARIO DE FUNDACIÓN ESPAÑOLA COMO VILLA DE ARNEDO.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Fuerza Popular",
+        "autores": "(P)Andrade Salguero de Alvarez, Gladys Griselda (Fuerza Popular)",
+        "expediente": "01352-2026-2031-CD",
+        "subtipo": "Mociones de Saludo"
       }
     ],
     "Gustavo Alexander Segura Figueroa": [
@@ -30636,6 +30742,20 @@
         "autores": "(P)Yataco Torrealva, José Ricardo (Partido Cívico Obras)",
         "expediente": "01327-2026-2031-CD",
         "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1345 (Mociones de Saludo): EXPRESAR MI MÁS FIRME SALUDO, RECONOCIMIENTO Y COMPROMISO INSTITUCIONAL AL CONMEMORARSE EL 10 DE DICIEMBRE EL DÍA DE LOS...",
+        "d": "09/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1345",
+        "pts": 3,
+        "sumilla": "EXPRESAR MI MÁS FIRME SALUDO, RECONOCIMIENTO Y COMPROMISO INSTITUCIONAL AL CONMEMORARSE EL 10 DE DICIEMBRE EL DÍA DE LOS DERECHOS HUMANOS, CON OCASIÓN DEL 78.º ANIVERSARIO DE LA DECLARACIÓN UNIVERSAL DE LOS DERECHOS HUMANOS, REAFIRMANDO LA VIGENCIA DE SUS PRINCIPIOS COMO GUÍA DE NUESTRA LABOR LEGISLATIVA Y DE FISCALIZACIÓN.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Partido Cívico Obras",
+        "autores": "(P)Yataco Torrealva, José Ricardo (Partido Cívico Obras)",
+        "expediente": "01345-2026-2031-CD",
+        "subtipo": "Mociones de Saludo"
       }
     ],
     "Ana Bertha Patiño Urco": [
@@ -30956,6 +31076,20 @@
         "autores": "(P)Ticlla Rafael, Segundo Senovio (Fuerza Popular)",
         "expediente": "00784-2026-2031-CD",
         "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1347 (Mociones de Saludo): EXPRESAR EL MÁS CORDIAL Y EFUSIVO SALUDO Y FELICITACIÓN A LA HISTÓRICA PROVINCIA DE SAN PABLO, DEPARTAMENTO DE CAJAMARCA...",
+        "d": "09/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1347",
+        "pts": 3,
+        "sumilla": "EXPRESAR EL MÁS CORDIAL Y EFUSIVO SALUDO Y FELICITACIÓN A LA HISTÓRICA PROVINCIA DE SAN PABLO, DEPARTAMENTO DE CAJAMARCA, CON MOTIVO DE CONMEMORARSE SU 45.º ANIVERSARIO DE CREACIÓN POLÍTICA, EL PRÓXIMO 11 DE DICIEMBRE DE 2026, DESTACANDO LA TRASCENDENCIA HISTÓRICA POR SU LEGADO PATRIÓTICO VINCULADO A LA BATALLA DE SAN PABLO DEL 13 DE JULIO DE 1882, QUE CONSTITUYE UN SÍMBOLO DE VALENTÍA, PATRIOTISMO Y DEFENSA DE LA SOBERANÍA NACIONAL.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Fuerza Popular",
+        "autores": "(P)Ticlla Rafael, Segundo Senovio (Fuerza Popular)",
+        "expediente": "01347-2026-2031-CD",
+        "subtipo": "Mociones de Saludo"
       }
     ],
     "Aldo Antonio Bravo Quispe": [
@@ -31150,6 +31284,20 @@
         "autores": "(P)Ramos Rosales, María Candelaria (Fuerza Popular); Chacón De Vettori, Cecilia Isabel (Fuerza Popular)",
         "expediente": "00671-2026-2031-CD",
         "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1349 (Mociones de Saludo): EXPRESAR UN CORDIAL SALUDO NSTITUCIONAL AL PUEBLO DE LA CIUDAD DE TUMBES, A SUS AUTORIDADES, A LAS HERMANDADES, A LAS AL...",
+        "d": "09/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1349",
+        "pts": 3,
+        "sumilla": "EXPRESAR UN CORDIAL SALUDO NSTITUCIONAL AL PUEBLO DE LA CIUDAD DE TUMBES, A SUS AUTORIDADES, A LAS HERMANDADES, A LAS ALFERADOS, A LOS FIELES Y DEVOTOS Y A LA POBLACIÓN EN GENERAL, CON MOTIVO DE LA FESTIVIDAD EN HONOR A LA SANTÍSIMA VIRGEN DE LA INMACULADA CONCEPCIÓN, PATRONA DE TUMBES, QUE SE CELEBRARÁ EL 8 DE DICIEMBRE DE 2026, COMO EXPRESIÓN DE FE, TRADICIÓN E IDENTIDAD CULTURAL DEL PUEBLO TUMBESINO.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Fuerza Popular",
+        "autores": "(P)Ramos Rosales, María Candelaria (Fuerza Popular)",
+        "expediente": "01349-2026-2031-CD",
+        "subtipo": "Mociones de Saludo"
       }
     ],
     "Walter Francisco Gago Rodríguez": [
