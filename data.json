@@ -1597,10 +1597,40 @@
   },
   "senado_news": [
     {
-      "title": "Cámara de Diputados prioriza la lucha contra el crimen y aprueba 34 propuestas legislativas",
+      "title": "Presidente del Congreso: “La bicameralidad ya está dando frutos en favor de todo el Perú”",
       "source": "Portal del Congreso",
-      "date": "11 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/camara-de-diputados-prioriza-la-lucha-contra-el-crimen-y-aprueba-34-propuestas-legislativas/"
+      "date": "12 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/presidente-del-congreso-la-bicameralidad-ya-esta-dando-frutos-en-favor-de-todo-el-peru/"
+    },
+    {
+      "title": "Senado aprueba dictamen que agiliza y precisa colaboración de gobiernos regionales y locales con la PNP",
+      "source": "Portal del Congreso",
+      "date": "12 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/senado-aprueba-dictamen-que-agiliza-y-precisa-colaboracion-de-gobiernos-regionales-y-locales-con-la-pnp/"
+    },
+    {
+      "title": "Senado aprueba ley de la pequeña minería y minería artesanal que pone punto final al Reinfo",
+      "source": "Portal del Congreso",
+      "date": "12 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/senado-aprueba-ley-de-la-pequena-mineria-y-mineria-artesanal-que-pone-punto-final-al-reinfo/"
+    },
+    {
+      "title": "Autorizan ingreso de personal militar de los EE.UU. para actividades de entrenamiento con FF.AA. y PNP",
+      "source": "Portal del Congreso",
+      "date": "12 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/autorizan-ingreso-de-personal-militar-de-los-ee-uu-para-actividades-de-entrenamiento-con-ff-aa-y-pnp/"
+    },
+    {
+      "title": "Senado autorizó prórroga de estados de emergencia en Lima y en cinco regiones",
+      "source": "Portal del Congreso",
+      "date": "12 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/senado-autorizo-prorroga-de-estados-de-emergencia-en-lima-y-en-cinco-regiones/"
+    },
+    {
+      "title": "Aprueban dictamen de índole fiscal para enfrentar el fenómeno El Niño",
+      "source": "Portal del Congreso",
+      "date": "12 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/aprueban-dictamen-de-indole-fiscal-para-enfrentar-el-fenomeno-el-nino/"
     },
     {
       "title": "Presidente del Congreso reconoció a ganadores del programa nacional “El Perú Sí Lee” de Pasco",
@@ -1613,39 +1643,15 @@
       "source": "Portal del Congreso",
       "date": "11 Dic 2026",
       "url": "https://comunicaciones.congreso.gob.pe/noticias/aprueban-dictamen-para-fortalecer-la-capacidad-de-respuesta-ante-el-fenomeno-el-nino/"
-    },
-    {
-      "title": "Pleno del Congreso delega facultades legislativas a la Comisión Permanente durante el receso parlamentario",
-      "source": "Portal del Congreso",
-      "date": "11 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/pleno-del-congreso-delega-facultades-legislativas-a-la-comision-permanente-durante-el-receso-parlamentario/"
-    },
-    {
-      "title": "Presidente del Congreso, Miguel Torres, clausuró Jornada de Capacitación SECIGRA Derecho 2026",
-      "source": "Portal del Congreso",
-      "date": "11 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/presidente-del-congreso-miguel-torres-clausuro-jornada-de-capacitacion-secigra-derecho-2026/"
-    },
-    {
-      "title": "Ministro de Energía y Minas responde ante el Pleno por impacto tarifario del gas natural y cuestionamientos a proyectos mineros",
-      "source": "Portal del Congreso",
-      "date": "11 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/ministro-de-energia-y-minas-responde-ante-el-pleno-por-impacto-tarifario-del-gas-natural-y-cuestionamientos-a-proyectos-mineros/"
-    },
-    {
-      "title": "Comisión de Justicia acuerda postergar, hasta próxima legislatura, modificaciones a ley de extinción de dominio",
-      "source": "Portal del Congreso",
-      "date": "11 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-justicia-acuerda-postergar-hasta-proxima-legislatura-modificaciones-a-ley-de-extincion-de-dominio/"
-    },
-    {
-      "title": "Miguel Ángel Torres lleva mensaje de solidaridad y esperanza a niños del Puericultorio Pérez Araníbar",
-      "source": "Portal del Congreso",
-      "date": "11 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/miguel-angel-torres-lleva-mensaje-de-solidaridad-y-esperanza-a-ninos-del-puericultorio-perez-aranibar/"
     }
   ],
   "diputados_news": [
+    {
+      "title": "Aprueban dictamen de índole fiscal para enfrentar el fenómeno El Niño",
+      "source": "Portal del Congreso",
+      "date": "12 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/aprueban-dictamen-de-indole-fiscal-para-enfrentar-el-fenomeno-el-nino/"
+    },
     {
       "title": "Reto Otero: “Cerramos el primer periodo de sesiones con consensos y resultados para el país”",
       "source": "Portal del Congreso",
@@ -1669,24 +1675,6 @@
       "source": "Portal del Congreso",
       "date": "11 Dic 2026",
       "url": "https://comunicaciones.congreso.gob.pe/noticias/aprueban-dictamen-para-fortalecer-la-capacidad-de-respuesta-ante-el-fenomeno-el-nino/"
-    },
-    {
-      "title": "Pleno del Congreso delega facultades legislativas a la Comisión Permanente durante el receso parlamentario",
-      "source": "Portal del Congreso",
-      "date": "11 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/pleno-del-congreso-delega-facultades-legislativas-a-la-comision-permanente-durante-el-receso-parlamentario/"
-    },
-    {
-      "title": "Diputados fijan posición a favor y en contra de la interpelación al ministro de Energía y Minas",
-      "source": "Portal del Congreso",
-      "date": "11 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/diputados-fijan-posicion-a-favor-y-en-contra-de-la-interpelacion-al-ministro-de-energia-y-minas/"
-    },
-    {
-      "title": "Ministro de Energía y Minas responde ante el Pleno por impacto tarifario del gas natural y cuestionamientos a proyectos mineros",
-      "source": "Portal del Congreso",
-      "date": "11 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/ministro-de-energia-y-minas-responde-ante-el-pleno-por-impacto-tarifario-del-gas-natural-y-cuestionamientos-a-proyectos-mineros/"
     }
   ],
   "events_override": {
@@ -2971,6 +2959,14 @@
         "d": "11/12/2026",
         "tipo": "Noticia Oficial",
         "url": "https://comunicaciones.congreso.gob.pe/noticias/miguel-angel-torres-lleva-mensaje-de-solidaridad-y-esperanza-a-ninos-del-puericultorio-perez-aranibar/",
+        "pts": 2
+      },
+      {
+        "t": "📰",
+        "a": "Mención en noticia oficial: Presidente del Congreso: “La bicameralidad ya está dando frutos en favor de todo el Perú”",
+        "d": "12/12/2026",
+        "tipo": "Noticia Oficial",
+        "url": "https://comunicaciones.congreso.gob.pe/noticias/presidente-del-congreso-la-bicameralidad-ya-esta-dando-frutos-en-favor-de-todo-el-peru/",
         "pts": 2
       }
     ],
