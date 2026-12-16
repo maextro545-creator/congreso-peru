@@ -1597,6 +1597,18 @@
   },
   "senado_news": [
     {
+      "title": "Ahora Nación recogió demandas ciudadanas y fiscalizó servicios de salud en Lambayeque, Lima y Puno",
+      "source": "Portal del Congreso",
+      "date": "16 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/ahora-nacion-recogio-demandas-ciudadanas-y-fiscalizo-servicios-de-salud-en-lambayeque-lima-y-puno/"
+    },
+    {
+      "title": "Presidente del Congreso encabeza ceremonia “Mujeres de Vanguardia” por el Día Internacional de la Mujer Emprendedora",
+      "source": "Portal del Congreso",
+      "date": "16 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/presidente-del-congreso-encabeza-ceremonia-mujeres-de-vanguardia-por-el-dia-internacional-de-la-mujer-emprendedora/"
+    },
+    {
       "title": "Senadores del Partido del Buen Gobierno atienden demandas educativas y ambientales en Lima, Madre de Dios y Tacna",
       "source": "Portal del Congreso",
       "date": "16 Dic 2026",
@@ -1619,15 +1631,15 @@
       "source": "Portal del Congreso",
       "date": "16 Dic 2026",
       "url": "https://comunicaciones.congreso.gob.pe/noticias/anuncian-mesa-tecnica-regional-permanente-para-impulsar-la-titulacion-de-predios-en-huanuco/"
-    },
-    {
-      "title": "Senadores de Renovación Popular inician su semana de representación con labores de fiscalización",
-      "source": "Portal del Congreso",
-      "date": "15 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/senadores-de-renovacion-popular-inician-su-semana-de-representacion-con-labores-de-fiscalizacion/"
     }
   ],
   "diputados_news": [
+    {
+      "title": "Ahora Nación recogió demandas ciudadanas y fiscalizó servicios de salud en Lambayeque, Lima y Puno",
+      "source": "Portal del Congreso",
+      "date": "16 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/ahora-nacion-recogio-demandas-ciudadanas-y-fiscalizo-servicios-de-salud-en-lambayeque-lima-y-puno/"
+    },
     {
       "title": "Diputados del Partido del Buen Gobierno impulsan mesas de diálogo y fiscalización en regiones",
       "source": "Portal del Congreso",
@@ -1657,12 +1669,6 @@
       "source": "Portal del Congreso",
       "date": "16 Dic 2026",
       "url": "https://comunicaciones.congreso.gob.pe/noticias/diputados-de-juntos-por-el-peru-fiscalizan-obras-y-demandan-atencion-urgente-a-necesidades-de-la-poblacion/"
-    },
-    {
-      "title": "Reto Otero destaca aprobación de propuesta que facilita la compra de maquinaria para afrontar el fenómeno El Niño",
-      "source": "Portal del Congreso",
-      "date": "15 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/reto-otero-destaca-aprobacion-de-propuesta-que-facilita-la-compra-de-maquinaria-para-afrontar-el-fenomeno-el-nino/"
     }
   ],
   "events_override": {
@@ -3001,6 +3007,14 @@
         "d": "14/12/2026",
         "tipo": "Noticia Oficial",
         "url": "https://comunicaciones.congreso.gob.pe/noticias/firman-autografa-de-ley-para-el-fortalecimiento-de-la-colaboracion-de-los-gobiernos-regionales-y-locales-con-la-pnp/",
+        "pts": 2
+      },
+      {
+        "t": "📰",
+        "a": "Mención en noticia oficial: Presidente del Congreso encabeza ceremonia “Mujeres de Vanguardia” por el Día Internacional de la Mujer Emprendedora",
+        "d": "16/12/2026",
+        "tipo": "Noticia Oficial",
+        "url": "https://comunicaciones.congreso.gob.pe/noticias/presidente-del-congreso-encabeza-ceremonia-mujeres-de-vanguardia-por-el-dia-internacional-de-la-mujer-emprendedora/",
         "pts": 2
       }
     ],
@@ -32428,6 +32442,20 @@
         "autores": "(P)Yataco Torrealva, José Ricardo (Partido Cívico Obras)",
         "expediente": "01439-2026-2031-CD",
         "subtipo": "OTRAS"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1445 (Mociones de Saludo): EXPRESAR SU MÁS CÁLIDO SALUDO, FELICITACIÓN Y RECONOCIMIENTO INSTITUCIONAL AL CONSEJO REGIONAL III – LIMA METROPOLITANA ...",
+        "d": "16/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1445",
+        "pts": 3,
+        "sumilla": "EXPRESAR SU MÁS CÁLIDO SALUDO, FELICITACIÓN Y RECONOCIMIENTO INSTITUCIONAL AL CONSEJO REGIONAL III – LIMA METROPOLITANA DEL COLEGIO DE ENFERMEROS DEL PERÚ, CON MOTIVO DE CONMEMORARSE EL 19 DE DICIEMBRE DE 2026 SU 47.º ANIVERSARIO DE CREACIÓN INSTITUCIONAL, DESTACANDO LA ABNEGADA LABOR ASISTENCIAL, DOCENTE, INVESTIGADORA Y COMUNITARIA DE SUS AGREMIADOS EN FAVOR DE LA SALUD PÚBLICA DEL PAÍS.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Partido Cívico Obras",
+        "autores": "(P)Yataco Torrealva, José Ricardo (Partido Cívico Obras)",
+        "expediente": "01445-2026-2031-CD",
+        "subtipo": "Mociones de Saludo"
       }
     ],
     "Ana Bertha Patiño Urco": [
