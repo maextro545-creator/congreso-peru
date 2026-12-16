@@ -1597,66 +1597,72 @@
   },
   "senado_news": [
     {
+      "title": "Senadores del Partido del Buen Gobierno atienden demandas educativas y ambientales en Lima, Madre de Dios y Tacna",
+      "source": "Portal del Congreso",
+      "date": "16 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/senadores-del-partido-del-buen-gobierno-atienden-demandas-educativas-y-ambientales-en-lima-madre-de-dios-y-tacna/"
+    },
+    {
+      "title": "Senadores de Obras fiscalizan prevención en ríos, atención a poblaciones vulnerables y voluntariado",
+      "source": "Portal del Congreso",
+      "date": "16 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/senadores-de-obras-fiscalizan-prevencion-en-rios-atencion-a-poblaciones-vulnerables-y-voluntariado/"
+    },
+    {
+      "title": "Senadores de Juntos por el Perú priorizan fiscalización de obras paralizadas en semana de representación",
+      "source": "Portal del Congreso",
+      "date": "16 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/senadores-de-juntos-por-el-peru-priorizan-fiscalizacion-de-obras-paralizadas-en-semana-de-representacion/"
+    },
+    {
+      "title": "Anuncian mesa técnica regional permanente para impulsar la titulación de predios en Huánuco",
+      "source": "Portal del Congreso",
+      "date": "16 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/anuncian-mesa-tecnica-regional-permanente-para-impulsar-la-titulacion-de-predios-en-huanuco/"
+    },
+    {
       "title": "Senadores de Renovación Popular inician su semana de representación con labores de fiscalización",
       "source": "Portal del Congreso",
       "date": "15 Dic 2026",
       "url": "https://comunicaciones.congreso.gob.pe/noticias/senadores-de-renovacion-popular-inician-su-semana-de-representacion-con-labores-de-fiscalizacion/"
-    },
-    {
-      "title": "Senadores de Ahora Nación promueven la cultura y gestionan soluciones para atender demandas ciudadanas",
-      "source": "Portal del Congreso",
-      "date": "15 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/senadores-de-ahora-nacion-promueven-la-cultura-y-gestionan-soluciones-para-atender-demandas-ciudadanas/"
-    },
-    {
-      "title": "Presidente del Senado visita el Instituto Peruano de Economía para conocer propuestas sobre reforma laboral y descentralización",
-      "source": "Portal del Congreso",
-      "date": "15 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/presidente-del-senado-visita-el-instituto-peruano-de-economia-para-conocer-propuestas-sobre-reforma-laboral-y-descentralizacion/"
-    },
-    {
-      "title": "Senadores de Juntos por el Perú constatan paralización de obras en el interior del país",
-      "source": "Portal del Congreso",
-      "date": "15 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/senadores-de-juntos-por-el-peru-constatan-paralizacion-de-obras-en-el-interior-del-pais/"
-    },
-    {
-      "title": "Senadores de Fuerza Popular recogen demandas regionales sobre seguridad, salud e infraestructura",
-      "source": "Portal del Congreso",
-      "date": "15 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/senadores-de-fuerza-popular-recogen-demandas-regionales-sobre-seguridad-salud-e-infraestructura/"
     }
   ],
   "diputados_news": [
+    {
+      "title": "Diputados del Partido del Buen Gobierno impulsan mesas de diálogo y fiscalización en regiones",
+      "source": "Portal del Congreso",
+      "date": "16 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/diputados-del-partido-del-buen-gobierno-impulsan-mesas-de-dialogo-y-fiscalizacion-en-regiones/"
+    },
+    {
+      "title": "Diputados de FP despliegan acciones para atender demandas ciudadanas",
+      "source": "Portal del Congreso",
+      "date": "16 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/diputados-de-fp-despliegan-acciones-para-atender-demandas-ciudadanas/"
+    },
+    {
+      "title": "Anuncian mesa técnica regional permanente para impulsar la titulación de predios en Huánuco",
+      "source": "Portal del Congreso",
+      "date": "16 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/anuncian-mesa-tecnica-regional-permanente-para-impulsar-la-titulacion-de-predios-en-huanuco/"
+    },
+    {
+      "title": "Diputados de Renovación Popular abordan la prevención ante el fenómeno El Niño y las demandas de agua potable y salud",
+      "source": "Portal del Congreso",
+      "date": "16 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/diputados-de-renovacion-popular-abordan-la-prevencion-ante-el-fenomeno-el-nino-y-las-demandas-de-agua-potable-y-salud/"
+    },
+    {
+      "title": "Diputados de Juntos Por el Perú fiscalizan obras y demandan atención urgente a necesidades de la población",
+      "source": "Portal del Congreso",
+      "date": "16 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/diputados-de-juntos-por-el-peru-fiscalizan-obras-y-demandan-atencion-urgente-a-necesidades-de-la-poblacion/"
+    },
     {
       "title": "Reto Otero destaca aprobación de propuesta que facilita la compra de maquinaria para afrontar el fenómeno El Niño",
       "source": "Portal del Congreso",
       "date": "15 Dic 2026",
       "url": "https://comunicaciones.congreso.gob.pe/noticias/reto-otero-destaca-aprobacion-de-propuesta-que-facilita-la-compra-de-maquinaria-para-afrontar-el-fenomeno-el-nino/"
-    },
-    {
-      "title": "Diputados del Partido del Buen Gobierno despliegan intensa agenda de fiscalización y gestión",
-      "source": "Portal del Congreso",
-      "date": "15 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/diputados-del-partido-del-buen-gobierno-despliegan-intensa-agenda-de-fiscalizacion-y-gestion/"
-    },
-    {
-      "title": "Diputados de Ahora Nación recogieron demandas ciudadanas y desarrollaron actividades de representación en Apurímac, Ayacucho y Puno",
-      "source": "Portal del Congreso",
-      "date": "15 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/diputados-de-ahora-nacion-recogieron-demandas-ciudadanas-y-desarrollaron-actividades-de-representacion-en-apurimac-ayacucho-y-puno/"
-    },
-    {
-      "title": "Reto Otero impulsa el fortalecimiento del Cenepred para reducir el riesgo de desastres y proteger a la población",
-      "source": "Portal del Congreso",
-      "date": "15 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/reto-otero-impulsa-el-fortalecimiento-del-cenepred-para-reducir-el-riesgo-de-desastres-y-proteger-a-la-poblacion/"
-    },
-    {
-      "title": "Diputados de Renovación Popular promueven espacios de diálogo y articulación durante la Semana de Representación",
-      "source": "Portal del Congreso",
-      "date": "15 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/diputados-de-renovacion-popular-promueven-espacios-de-dialogo-y-articulacion-durante-la-semana-de-representacion/"
     }
   ],
   "events_override": {
