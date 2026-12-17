@@ -1597,6 +1597,12 @@
   },
   "senado_news": [
     {
+      "title": "Semana de representación: Huánuco y Amazonas fueron las regiones visitadas por senadores de Renovación Popular",
+      "source": "Portal del Congreso",
+      "date": "16 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/semana-de-representacion-huanuco-y-amazonas-fueron-las-regiones-visitadas-por-senadores-de-renovacion-popular/"
+    },
+    {
       "title": "Ahora Nación recogió demandas ciudadanas y fiscalizó servicios de salud en Lambayeque, Lima y Puno",
       "source": "Portal del Congreso",
       "date": "16 Dic 2026",
@@ -1663,12 +1669,6 @@
       "source": "Portal del Congreso",
       "date": "16 Dic 2026",
       "url": "https://comunicaciones.congreso.gob.pe/noticias/diputados-de-renovacion-popular-abordan-la-prevencion-ante-el-fenomeno-el-nino-y-las-demandas-de-agua-potable-y-salud/"
-    },
-    {
-      "title": "Diputados de Juntos Por el Perú fiscalizan obras y demandan atención urgente a necesidades de la población",
-      "source": "Portal del Congreso",
-      "date": "16 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/diputados-de-juntos-por-el-peru-fiscalizan-obras-y-demandan-atencion-urgente-a-necesidades-de-la-poblacion/"
     }
   ],
   "events_override": {
@@ -29502,6 +29502,14 @@
         "autores": "(P)Mancha Pineda, Estanislao Edgar (Renovación Popular)",
         "expediente": "00338-2026-2031-S",
         "subtipo": "MOCIÓN DE SALUDO"
+      },
+      {
+        "t": "📰",
+        "a": "Mención en noticia oficial: Semana de representación: Huánuco y Amazonas fueron las regiones visitadas por senadores de Renovación Popular",
+        "d": "16/12/2026",
+        "tipo": "Noticia Oficial",
+        "url": "https://comunicaciones.congreso.gob.pe/noticias/semana-de-representacion-huanuco-y-amazonas-fueron-las-regiones-visitadas-por-senadores-de-renovacion-popular/",
+        "pts": 2
       }
     ],
     "Víctor Manuel Noriega Reátegui": [
@@ -31112,6 +31120,14 @@
         "autores": "(P)Muñante Barrios, Alejandro (Renovación Popular)",
         "expediente": "00182-2026-2031-S",
         "subtipo": "MOCIÓN DE SALUDO"
+      },
+      {
+        "t": "📰",
+        "a": "Mención en noticia oficial: Semana de representación: Huánuco y Amazonas fueron las regiones visitadas por senadores de Renovación Popular",
+        "d": "16/12/2026",
+        "tipo": "Noticia Oficial",
+        "url": "https://comunicaciones.congreso.gob.pe/noticias/semana-de-representacion-huanuco-y-amazonas-fueron-las-regiones-visitadas-por-senadores-de-renovacion-popular/",
+        "pts": 2
       }
     ],
     "Rafael Aldo Celiz Castillo": [
