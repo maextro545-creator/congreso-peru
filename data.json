@@ -1597,37 +1597,61 @@
   },
   "senado_news": [
     {
+      "title": "Senadores de Ahora Nación piden fortalecer los servicios de salud y advierten riesgo de contaminación de agua y alimentos",
+      "source": "Portal del Congreso",
+      "date": "17 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/senadores-de-ahora-nacion-piden-fortalecer-los-servicios-de-salud-y-advierten-riesgo-de-contaminacion-de-agua-y-alimentos/"
+    },
+    {
+      "title": "Senadores del Partido del Buen Gobierno impulsan mejoras en salud, reconocen labor educativa y promueven liderazgo femenino",
+      "source": "Portal del Congreso",
+      "date": "17 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/senadores-del-partido-del-buen-gobierno-impulsan-mejoras-en-salud-reconocen-labor-educativa-y-promueven-liderazgo-femenino/"
+    },
+    {
+      "title": "Senadores de JPP continúan en diálogo con la sociedad civil durante la semana de representación",
+      "source": "Portal del Congreso",
+      "date": "17 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/senadores-de-jpp-continuan-en-dialogo-con-la-sociedad-civil-durante-la-semana-de-representacion/"
+    },
+    {
       "title": "Senadores de FP articulan esfuerzos con autoridades electas y representantes de mototaxistas y sectores productivos",
       "source": "Portal del Congreso",
       "date": "17 Dic 2026",
       "url": "https://comunicaciones.congreso.gob.pe/noticias/senadores-de-fp-articular-esfuerzos-con-autoridades-electaw-y-representantes-de-mototaxistas-y-sectores-productivos/"
     },
     {
-      "title": "Semana de representación: Huánuco y Amazonas fueron las regiones visitadas por senadores de Renovación Popular",
+      "title": "Jóvenes de todo el país asumen el reto de representar al Perú desde el Parlamento Joven 2026",
       "source": "Portal del Congreso",
-      "date": "16 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/semana-de-representacion-huanuco-y-amazonas-fueron-las-regiones-visitadas-por-senadores-de-renovacion-popular/"
-    },
-    {
-      "title": "Ahora Nación recogió demandas ciudadanas y fiscalizó servicios de salud en Lambayeque, Lima y Puno",
-      "source": "Portal del Congreso",
-      "date": "16 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/ahora-nacion-recogio-demandas-ciudadanas-y-fiscalizo-servicios-de-salud-en-lambayeque-lima-y-puno/"
-    },
-    {
-      "title": "Presidente del Congreso encabeza ceremonia “Mujeres de Vanguardia” por el Día Internacional de la Mujer Emprendedora",
-      "source": "Portal del Congreso",
-      "date": "16 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/presidente-del-congreso-encabeza-ceremonia-mujeres-de-vanguardia-por-el-dia-internacional-de-la-mujer-emprendedora/"
-    },
-    {
-      "title": "Senadores del Partido del Buen Gobierno atienden demandas educativas y ambientales en Lima, Madre de Dios y Tacna",
-      "source": "Portal del Congreso",
-      "date": "16 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/senadores-del-partido-del-buen-gobierno-atienden-demandas-educativas-y-ambientales-en-lima-madre-de-dios-y-tacna/"
+      "date": "17 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/jovenes-de-todo-el-pais-asumen-el-reto-de-representar-al-peru-desde-el-parlamento-joven-2026/"
     }
   ],
   "diputados_news": [
+    {
+      "title": "Diputados del del Partido de Buen Gobierno intensifica fiscalización en salud, educación y prevención ante El Niño costero",
+      "source": "Portal del Congreso",
+      "date": "17 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/diputados-del-del-partido-de-buen-gobierno-intensifica-fiscalizacion-en-salud-educacion-y-prevencion-ante-el-nino-costero/"
+    },
+    {
+      "title": "Diputados de FP recogen demandas ciudadanas e impulsan iniciativas para el desarrollo de las regiones",
+      "source": "Portal del Congreso",
+      "date": "17 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/diputados-de-fp-recogen-demandas-ciudadanas-e-impulsan-iniciativas-para-el-desarrollo-de-las-regiones/"
+    },
+    {
+      "title": "Reto Otero y embajadora de México abren nueva etapa de cooperación parlamentaria entre ambos países",
+      "source": "Portal del Congreso",
+      "date": "17 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/reto-otero-y-embajadora-de-mexico-abren-nueva-etapa-de-cooperacion-parlamentaria-entre-ambos-paises/"
+    },
+    {
+      "title": "Diputados de Renovación Popular fiscalizan obras y recogen demandas durante la Semana de Representación",
+      "source": "Portal del Congreso",
+      "date": "17 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/diputados-de-renovacion-popular-fiscalizan-obras-y-recogen-demandas-durante-la-semana-de-representacion/"
+    },
     {
       "title": "Jóvenes de todo el país asumen el reto de representar al Perú desde el Parlamento Joven 2026",
       "source": "Portal del Congreso",
@@ -1639,30 +1663,6 @@
       "source": "Portal del Congreso",
       "date": "17 Dic 2026",
       "url": "https://comunicaciones.congreso.gob.pe/noticias/reto-otero-a-los-jovenes-el-peru-necesita-politicos-que-piensen-en-el-bien-comun/"
-    },
-    {
-      "title": "Comisión de Ética prevé votar este viernes el informe final del caso del diputado Heber López",
-      "source": "Portal del Congreso",
-      "date": "17 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-etica-preve-votar-este-viernes-el-informe-final-del-caso-del-diputado-heber-lopez/"
-    },
-    {
-      "title": "Ahora Nación recogió demandas ciudadanas y fiscalizó servicios de salud en Lambayeque, Lima y Puno",
-      "source": "Portal del Congreso",
-      "date": "16 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/ahora-nacion-recogio-demandas-ciudadanas-y-fiscalizo-servicios-de-salud-en-lambayeque-lima-y-puno/"
-    },
-    {
-      "title": "Diputados del Partido del Buen Gobierno impulsan mesas de diálogo y fiscalización en regiones",
-      "source": "Portal del Congreso",
-      "date": "16 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/diputados-del-partido-del-buen-gobierno-impulsan-mesas-de-dialogo-y-fiscalizacion-en-regiones/"
-    },
-    {
-      "title": "Diputados de FP despliegan acciones para atender demandas ciudadanas",
-      "source": "Portal del Congreso",
-      "date": "16 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/diputados-de-fp-despliegan-acciones-para-atender-demandas-ciudadanas/"
     }
   ],
   "events_override": {
@@ -2193,6 +2193,14 @@
         "d": "17/12/2026",
         "tipo": "Noticia Oficial",
         "url": "https://comunicaciones.congreso.gob.pe/noticias/reto-otero-a-los-jovenes-el-peru-necesita-politicos-que-piensen-en-el-bien-comun/",
+        "pts": 2
+      },
+      {
+        "t": "📰",
+        "a": "Mención en noticia oficial: Reto Otero y embajadora de México abren nueva etapa de cooperación parlamentaria entre ambos países",
+        "d": "17/12/2026",
+        "tipo": "Noticia Oficial",
+        "url": "https://comunicaciones.congreso.gob.pe/noticias/reto-otero-y-embajadora-de-mexico-abren-nueva-etapa-de-cooperacion-parlamentaria-entre-ambos-paises/",
         "pts": 2
       }
     ],
@@ -12794,6 +12802,20 @@
         "autores": "(P)Rocha Gallegos, Roxana María (Renovación Popular)",
         "expediente": "01340-2026-2031-CD",
         "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1448 (Pedidos de Declaración de necesidad pública o interes nacional): DECLARAR DE INTERÉS NACIONAL LA AMPLIACIÓN DE INFRAESTRUCTURA Y EQUIPAMIENTO PARA LOS SERVICIOS ALTAMENTE ESPECIALIZADOS...",
+        "d": "17/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1448",
+        "pts": 3,
+        "sumilla": "DECLARAR DE INTERÉS NACIONAL LA AMPLIACIÓN DE INFRAESTRUCTURA Y EQUIPAMIENTO PARA LOS SERVICIOS ALTAMENTE ESPECIALIZADOS DEL PROYECTADO DEL INSTITUTO NACIONAL MATERNO PERINATAL, EN EL INMUEBLE DEL ANTIGUO HOSPITAL SAN BARTOLOMÉ, UBICADO EN EL JIRÓN SANTA ROSA N° 940, CERCADO DE LIMA, CON LA FINALIDAD DE FORTALECER LA ATENCIÓN INTEGRAL DE LA SALUD DE LA MUJER Y LA ATENCIÓN MATERNA Y NEONATAL DE ALTA COMPLEJIDAD, EN BENEFICIO DE PACIENTES DE TODO EL PAÍS.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Renovación Popular",
+        "autores": "(P)Rocha Gallegos, Roxana María (Renovación Popular)",
+        "expediente": "01448-2026-2031-CD",
+        "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
       }
     ],
     "Karina Juliza Beteta Rubín": [
