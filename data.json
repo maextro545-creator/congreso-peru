@@ -1597,6 +1597,12 @@
   },
   "senado_news": [
     {
+      "title": "Senadores de FP articulan esfuerzos con autoridades electas y representantes de mototaxistas y sectores productivos",
+      "source": "Portal del Congreso",
+      "date": "17 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/senadores-de-fp-articular-esfuerzos-con-autoridades-electaw-y-representantes-de-mototaxistas-y-sectores-productivos/"
+    },
+    {
       "title": "Semana de representación: Huánuco y Amazonas fueron las regiones visitadas por senadores de Renovación Popular",
       "source": "Portal del Congreso",
       "date": "16 Dic 2026",
@@ -1619,27 +1625,27 @@
       "source": "Portal del Congreso",
       "date": "16 Dic 2026",
       "url": "https://comunicaciones.congreso.gob.pe/noticias/senadores-del-partido-del-buen-gobierno-atienden-demandas-educativas-y-ambientales-en-lima-madre-de-dios-y-tacna/"
-    },
-    {
-      "title": "Senadores de Obras fiscalizan prevención en ríos, atención a poblaciones vulnerables y voluntariado",
-      "source": "Portal del Congreso",
-      "date": "16 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/senadores-de-obras-fiscalizan-prevencion-en-rios-atencion-a-poblaciones-vulnerables-y-voluntariado/"
-    },
-    {
-      "title": "Senadores de Juntos por el Perú priorizan fiscalización de obras paralizadas en semana de representación",
-      "source": "Portal del Congreso",
-      "date": "16 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/senadores-de-juntos-por-el-peru-priorizan-fiscalizacion-de-obras-paralizadas-en-semana-de-representacion/"
-    },
-    {
-      "title": "Anuncian mesa técnica regional permanente para impulsar la titulación de predios en Huánuco",
-      "source": "Portal del Congreso",
-      "date": "16 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/anuncian-mesa-tecnica-regional-permanente-para-impulsar-la-titulacion-de-predios-en-huanuco/"
     }
   ],
   "diputados_news": [
+    {
+      "title": "Jóvenes de todo el país asumen el reto de representar al Perú desde el Parlamento Joven 2026",
+      "source": "Portal del Congreso",
+      "date": "17 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/jovenes-de-todo-el-pais-asumen-el-reto-de-representar-al-peru-desde-el-parlamento-joven-2026/"
+    },
+    {
+      "title": "Reto Otero a los jóvenes: «El Perú necesita políticos que piensen en el bien común»",
+      "source": "Portal del Congreso",
+      "date": "17 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/reto-otero-a-los-jovenes-el-peru-necesita-politicos-que-piensen-en-el-bien-comun/"
+    },
+    {
+      "title": "Comisión de Ética prevé votar este viernes el informe final del caso del diputado Heber López",
+      "source": "Portal del Congreso",
+      "date": "17 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-etica-preve-votar-este-viernes-el-informe-final-del-caso-del-diputado-heber-lopez/"
+    },
     {
       "title": "Ahora Nación recogió demandas ciudadanas y fiscalizó servicios de salud en Lambayeque, Lima y Puno",
       "source": "Portal del Congreso",
@@ -1657,18 +1663,6 @@
       "source": "Portal del Congreso",
       "date": "16 Dic 2026",
       "url": "https://comunicaciones.congreso.gob.pe/noticias/diputados-de-fp-despliegan-acciones-para-atender-demandas-ciudadanas/"
-    },
-    {
-      "title": "Anuncian mesa técnica regional permanente para impulsar la titulación de predios en Huánuco",
-      "source": "Portal del Congreso",
-      "date": "16 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/anuncian-mesa-tecnica-regional-permanente-para-impulsar-la-titulacion-de-predios-en-huanuco/"
-    },
-    {
-      "title": "Diputados de Renovación Popular abordan la prevención ante el fenómeno El Niño y las demandas de agua potable y salud",
-      "source": "Portal del Congreso",
-      "date": "16 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/diputados-de-renovacion-popular-abordan-la-prevencion-ante-el-fenomeno-el-nino-y-las-demandas-de-agua-potable-y-salud/"
     }
   ],
   "events_override": {
@@ -2191,6 +2185,14 @@
         "d": "15/12/2026",
         "tipo": "Noticia Oficial",
         "url": "https://comunicaciones.congreso.gob.pe/noticias/reto-otero-impulsa-el-fortalecimiento-del-cenepred-para-reducir-el-riesgo-de-desastres-y-proteger-a-la-poblacion/",
+        "pts": 2
+      },
+      {
+        "t": "📰",
+        "a": "Mención en noticia oficial: Reto Otero a los jóvenes: «El Perú necesita políticos que piensen en el bien común»",
+        "d": "17/12/2026",
+        "tipo": "Noticia Oficial",
+        "url": "https://comunicaciones.congreso.gob.pe/noticias/reto-otero-a-los-jovenes-el-peru-necesita-politicos-que-piensen-en-el-bien-comun/",
         "pts": 2
       }
     ],
@@ -7196,6 +7198,14 @@
         "autores": "(P)Espinoza Huillca, Edwin (Partido del Buen Gobierno); (P)Alayza Maccera, Rossana Herminia (Partido del Buen Gobierno); (P)Benítez Barrionuevo, Jessica (Partido del Buen Gobierno); (P)Castrejon Fernandez, Segundo Juan (Partido del Buen Gobierno); (P)Duarte Patiño de Pezet, Carmen Georgina (Partido del Buen Gobierno); (P)Fernandez Nina, Nery Rodolfo (Partido del Buen Gobierno); (P)Gonzales Polar, Édgar Dember (Partido del Buen Gobierno); (P)Llaque Linares, Nora María (Partido del Buen Gobierno); (P)Prado Vallejos, Lila Marianela (Partido del Buen Gobierno); (P)Aguirre Ramos, Marlon Alberto (Juntos por el Perú); (P)Ambrosio Domínguez, Yuli Liliana (Juntos por el Perú); (P)Avendaño Vilca, Giannina Iris (Juntos por el Perú); (P)Chipana Condori, Graciela (Juntos por el Perú); (P)Fernández González, Svieta Valia (Juntos por el Perú); (P)Flores Valdizan, Marco Antonio (Juntos por el Perú); (P)Guillén Valencia, Héctor (Juntos por el Perú); (P)Holguín Aguirre, James Arturo (Juntos por el Perú); (P)Isla Rojas, Azucena (Juntos por el Perú); (P)Jibaja Ramos, Luis Ángel (Juntos por el Perú); (P)Lavado Valdivia, Marino Teófilo (Juntos por el Perú); (P)Manay Pillaca, Alejandro José (Juntos por el Perú); (P)Palomino Casavilca, Catherin Norma (Juntos por el Perú); (P)Palomino Pacheco, Amalia Emilia (Juntos por el Perú); (P)Paredes Navarro, Yenifer Noelia (Juntos por el Perú); (P)Peña Córdova, Olver (Juntos por el Perú); (P)Pérez Alccahuaman, Jesús (Juntos por el Perú); (P)Pérez Mallqui, Julián Luis (Juntos por el Perú); (P)Poma Huamani, Haydee Celinda (Juntos por el Perú); (P)Soto Ferrari, Luz Mérida (Juntos por el Perú); (P)Tapullima Insapillo, Jacqueline Viviana (Juntos por el Perú); (P)Tito Rojas, César Hugo (Juntos por el Perú); (P)Varas Seguin, Daniel Jefferson (Juntos por el Perú); (P)Villanueva Calderón, Juan Amílcar (Juntos por el Perú); (P)Zunini Yerren, Ernesto Alonzo (Juntos por el Perú); (P)Condori Flores, Remigio (Juntos por el Perú); (P)Cabrera Nieto, Juan César (Partido Cívico Obras); (P)Camargo Porta, Raúl Jesús (Partido Cívico Obras); (P)López Letona, Heber (Partido Cívico Obras); (P)Masco Cáceres, Luis Aurelio (Partido Cívico Obras); (P)Piñán Mamani, Víctor Eduardo (Partido Cívico Obras); (P)Peralta Jorpa, Máximo (Partido Cívico Obras); (P)Colchado Huamani, Harvey Julio (Ahora Nación); (P)Holguín Loaiza, César Augusto (Ahora Nación); (P)Huilca Flores, Indira Isabel (Ahora Nación); (P)Meneses Crispin, Ángel Renato (Ahora Nación); (P)Muedas Balbiese, César Augusto (Ahora Nación); (P)Sonco Villanueva, Helard Bladimir (Ahora Nación)",
         "expediente": "01259-2026-2031-CD",
         "subtipo": "Censura al Consejo de Ministros o a Ministros"
+      },
+      {
+        "t": "📰",
+        "a": "Mención en noticia oficial: Comisión de Ética prevé votar este viernes el informe final del caso del diputado Heber López",
+        "d": "17/12/2026",
+        "tipo": "Noticia Oficial",
+        "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-etica-preve-votar-este-viernes-el-informe-final-del-caso-del-diputado-heber-lopez/",
+        "pts": 2
       }
     ],
     "Luis Aurelio Masco Cáceres": [
@@ -23836,6 +23846,20 @@
         "autores": "(P)Hirache Pizarro, Gloria Charito (Partido del Buen Gobierno)",
         "expediente": "01394-2026-2031-CD",
         "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1447 (Mociones de Saludo): EXPRESAR EL SALUDO INSTITUCIONAL Y LA FELICITACIÓN DE LA CÁMARA DE DIPUTADOS DEL CONGRESO DE LA REPÚBLICA A RENATO FABRI...",
+        "d": "17/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1447",
+        "pts": 3,
+        "sumilla": "EXPRESAR EL SALUDO INSTITUCIONAL Y LA FELICITACIÓN DE LA CÁMARA DE DIPUTADOS DEL CONGRESO DE LA REPÚBLICA A RENATO FABRICIO ORTIZ CÁCERES, INTEGRANTE DEL CLUB CARPAYITOS DE AREQUIPA, POR HABER OBTENIDO EL PRIMER LUGAR Y LA MEDALLA DE ORO EN LA PRUEBA DE 50 METROS PECHO, CATEGORÍA MASCULINA DE 15 A 17 AÑOS, DEL CAMPEONATO NACIONAL DE CATEGORÍA EN PISCINA LARGA (PL) 2026, REALIZADO EN LIMA, CON UN TIEMPO FINAL DE 30.53 SEGUNDOS.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Partido del Buen Gobierno",
+        "autores": "(P)Hirache Pizarro, Gloria Charito (Partido del Buen Gobierno)",
+        "expediente": "01447-2026-2031-CD",
+        "subtipo": "Mociones de Saludo"
       }
     ],
     "Carmela Paucara Paxi": [
@@ -31503,6 +31527,20 @@
         "grupo": "Fuerza Popular",
         "autores": "(P)Infantes Castañeda, Mery Eliana (Fuerza Popular)",
         "expediente": "01065-2026-2031-CD",
+        "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1446 (Mociones de Saludo): EXPRESAR SU MÁS CORDIAL SALUDO Y FELICITACIÓN AL COLEGIO QUÍMICO FARMACÉUTICO DEL PERÚ, CON MOTIVO DE CONMEMORARSE EL 62...",
+        "d": "17/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1446",
+        "pts": 3,
+        "sumilla": "EXPRESAR SU MÁS CORDIAL SALUDO Y FELICITACIÓN AL COLEGIO QUÍMICO FARMACÉUTICO DEL PERÚ, CON MOTIVO DE CONMEMORARSE EL 62.º ANIVERSARIO DE SU CREACIÓN INSTITUCIONAL, EL 18 DE DICIEMBRE DE 2026, RECONOCIENDO SU TRAYECTORIA, COMPROMISO Y CONTRIBUCIÓN AL DESARROLLO DE LA PROFESIÓN Y AL FORTALECIMIENTO DE LA SALUD PÚBLICA NACIONAL;",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Fuerza Popular",
+        "autores": "(P)Infantes Castañeda, Mery Eliana (Fuerza Popular)",
+        "expediente": "01446-2026-2031-CD",
         "subtipo": "Mociones de Saludo"
       }
     ],
