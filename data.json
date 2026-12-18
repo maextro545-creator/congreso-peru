@@ -1597,72 +1597,66 @@
   },
   "senado_news": [
     {
-      "title": "Senadores de Juntos por el Perú continuaron con la atención de las demandas de pobladores en diversos puntos del país",
+      "title": "Senadores de Ahora Nación cierran semana de representación con labor fiscalizadora en cuatro regiones",
       "source": "Portal del Congreso",
       "date": "18 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/senadores-de-juntos-por-el-peru-continuaron-con-la-atencion-de-las-demandas-de-pobladores-en-diversos-puntos-del-pais/"
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/senadores-de-ahora-nacion-cierran-semana-de-representacion-con-labor-fiscalizadora-en-cuatro-regiones/"
     },
     {
-      "title": "Presidente del Congreso espera que se dé a la población un mensaje claro y de firmeza por caso de Heber López",
+      "title": "Senadores del Partido del Buen Gobierno atienden demandas sobre minería, turismo y salud en regiones",
       "source": "Portal del Congreso",
       "date": "18 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/presidente-del-congreso-espera-que-se-de-a-la-poblacion-un-mensaje-claro-y-de-firmeza-por-caso-de-heber-lopez/"
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/senadores-del-partido-del-buen-gobierno-atienden-demandas-sobre-mineria-turismo-y-salud-en-regiones/"
     },
     {
-      "title": "Miguel Torres reafirma compromiso del Congreso con el fortalecimiento de la salud pública",
+      "title": "Senadores de FP enfocados en priorizar acciones contra el fenómeno El Niño y el dengue",
       "source": "Portal del Congreso",
-      "date": "17 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/miguel-torres-reafirma-compromiso-del-congreso-con-el-fortalecimiento-de-la-salud-publica/"
+      "date": "18 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/senadores-de-fp-enfocados-en-priorizar-acciones-contra-el-fenomeno-el-nino-y-el-dengue/"
     },
     {
-      "title": "Comisión de Inteligencia del Senado organiza conferencia especializada sobre lavado de activos y financiamiento del terrorismo en el ámbito internacional",
+      "title": "Presidente del Congreso reafirmó su compromiso con las mypes tras reunirse con dirigentes del Triángulo de Grau",
       "source": "Portal del Congreso",
-      "date": "17 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-inteligencia-del-senado-organiza-conferencia-especializada-sobre-lavado-de-activos-y-financiamiento-del-terrorismo-en-el-ambito-internacional/"
-    },
-    {
-      "title": "Senadores de Renovación Popular atendieron demandas de peruanos en el exterior, Huánuco y La Molina",
-      "source": "Portal del Congreso",
-      "date": "17 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/senadores-de-renovacion-popular-atendieron-demandas-de-peruanos-en-el-exterior-huanuco-y-la-molina/"
-    },
-    {
-      "title": "Senadores de Obras realizan diálogo social y acciones de fiscalización",
-      "source": "Portal del Congreso",
-      "date": "17 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/senadores-de-obras-realizan-dialogo-social-y-acciones-de-fiscalizacion/"
-    },
-    {
-      "title": "Senadores de Ahora Nación piden fortalecer los servicios de salud y advierten riesgo de contaminación de agua y alimentos",
-      "source": "Portal del Congreso",
-      "date": "17 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/senadores-de-ahora-nacion-piden-fortalecer-los-servicios-de-salud-y-advierten-riesgo-de-contaminacion-de-agua-y-alimentos/"
+      "date": "18 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/presidente-del-congreso-reafirmo-su-compromiso-con-las-mypes-tras-reunirse-con-dirigentes-del-triangulo-de-grau/"
     }
   ],
   "diputados_news": [
+    {
+      "title": "Comisión de Infraestructura invitará al ministro de Transportes a evaluar la Vía Expresa Santa Rosa",
+      "source": "Portal del Congreso",
+      "date": "18 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-infraestructura-invitara-al-ministro-de-transportes-a-evaluar-la-via-expresa-santa-rosa/"
+    },
+    {
+      "title": "Diputados de RP culminan semana de representación con acciones de fiscalización y atención a demandas ciudadanas",
+      "source": "Portal del Congreso",
+      "date": "18 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/diputados-de-rp-culminan-semana-de-representacion-con-acciones-de-fiscalizacion-y-atencion-a-demandas-ciudadanas/"
+    },
+    {
+      "title": "Diputados de FP llevan acciones de fiscalización y gestión a diversas regiones",
+      "source": "Portal del Congreso",
+      "date": "18 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/diputados-de-fp-llevan-acciones-de-fiscalizacion-y-gestion-a-diversas-regiones/"
+    },
+    {
+      "title": "Diputados de Juntos por el Perú impulsan atención de emergencias y recogen demandas de la población en regiones",
+      "source": "Portal del Congreso",
+      "date": "18 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/diputados-de-juntos-por-el-peru-impulsan-atencion-de-emergencias-y-recogen-demandas-de-la-poblacion-en-regiones/"
+    },
+    {
+      "title": "Comisión de Ética aprueba informe final que recomienda suspender por 120 días al diputado Heber López Letona",
+      "source": "Portal del Congreso",
+      "date": "18 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-etica-aprueba-informe-final-que-recomienda-suspender-por-120-dias-al-diputado-heber-lopez-letona/"
+    },
     {
       "title": "Presidente Oscar Reto planteó a la PCM sumar tecnología privada para fortalecer al Senamhi y afrontar El Niño",
       "source": "Portal del Congreso",
       "date": "18 Dic 2026",
       "url": "https://comunicaciones.congreso.gob.pe/noticias/presidente-oscar-reto-planteo-a-la-pcm-sumar-tecnologia-privada-para-fortalecer-al-senamhi-y-afrontar-el-nino/"
-    },
-    {
-      "title": "Presidente del Congreso espera que se dé a la población un mensaje claro y de firmeza por caso de Heber López",
-      "source": "Portal del Congreso",
-      "date": "18 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/presidente-del-congreso-espera-que-se-de-a-la-poblacion-un-mensaje-claro-y-de-firmeza-por-caso-de-heber-lopez/"
-    },
-    {
-      "title": "Transportistas de carga pesada exponen demandas ante autoridades en mesa de trabajo convocada por diputada Auristela Obando",
-      "source": "Portal del Congreso",
-      "date": "17 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/transportistas-de-carga-pesada-exponen-demandas-ante-autoridades-en-mesa-de-trabajo-convocada-por-diputada-auristela-obando/"
-    },
-    {
-      "title": "Diputados del Partido de Buen Gobierno intensifica fiscalización en salud, educación y prevención ante El Niño costero",
-      "source": "Portal del Congreso",
-      "date": "17 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/diputados-del-partido-de-buen-gobierno-intensifica-fiscalizacion-en-salud-educacion-y-prevencion-ante-el-nino-costero/"
     }
   ],
   "events_override": {
@@ -7273,6 +7267,14 @@
         "d": "18/12/2026",
         "tipo": "Noticia Oficial",
         "url": "https://comunicaciones.congreso.gob.pe/noticias/presidente-del-congreso-espera-que-se-de-a-la-poblacion-un-mensaje-claro-y-de-firmeza-por-caso-de-heber-lopez/",
+        "pts": 2
+      },
+      {
+        "t": "📰",
+        "a": "Mención en noticia oficial: Comisión de Ética aprueba informe final que recomienda suspender por 120 días al diputado Heber López Letona",
+        "d": "18/12/2026",
+        "tipo": "Noticia Oficial",
+        "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-etica-aprueba-informe-final-que-recomienda-suspender-por-120-dias-al-diputado-heber-lopez-letona/",
         "pts": 2
       }
     ],
@@ -28832,6 +28834,20 @@
         "tipo": "Noticia Oficial",
         "url": "https://comunicaciones.congreso.gob.pe/noticias/grupo-de-trabajo-aprueba-plan-para-fortalecer-la-prevencion-y-reduccion-de-la-anemia-en-loreto/",
         "pts": 2
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1459 (Mociones de Saludo): EXPRESAR SU MÁS CÁLIDO SALUDO, RECONOCIMIENTO Y FELICITACIÓN AL COLEGIO QUÍMICO FARMACÉUTICO DEL PERÚ, CON OCASIÓN DE SU...",
+        "d": "18/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1459",
+        "pts": 3,
+        "sumilla": "EXPRESAR SU MÁS CÁLIDO SALUDO, RECONOCIMIENTO Y FELICITACIÓN AL COLEGIO QUÍMICO FARMACÉUTICO DEL PERÚ, CON OCASIÓN DE SU 62° ANIVERSARIO DE CREACIÓN, CONMEMORADO EL 18 DE DICIEMBREDE 2026; DESTACANDO SU INVALUABLE TRAYECTORIA DE SERVICIO A LA COMUNIDAD, EN EL FORTALECIMIENTO DE LA PROFESIÓN DEL QUÍMICO FARMACÉUTICO Y DE PROTECCIÓN DE LA SALUD DE LA POBLACIÓN DEL PAÍS.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Fuerza Popular",
+        "autores": "(P)Yuffra Lugo, Ana Luisa (Fuerza Popular)",
+        "expediente": "01459-2026-2031-CD",
+        "subtipo": "Mociones de Saludo"
       }
     ],
     "Luis Arturo Alegría García": [
@@ -28994,6 +29010,14 @@
         "autores": "(P)Quispe Candia, Luis Eliseo (Partido del Buen Gobierno)",
         "expediente": "01339-2026-2031-CD",
         "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📰",
+        "a": "Mención en noticia oficial: Comisión de Infraestructura invitará al ministro de Transportes a evaluar la Vía Expresa Santa Rosa",
+        "d": "18/12/2026",
+        "tipo": "Noticia Oficial",
+        "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-infraestructura-invitara-al-ministro-de-transportes-a-evaluar-la-via-expresa-santa-rosa/",
+        "pts": 2
       }
     ],
     "Diethell Columbus Murata": [
@@ -32725,6 +32749,20 @@
         "grupo": "Partido Cívico Obras",
         "autores": "(P)Yataco Torrealva, José Ricardo (Partido Cívico Obras)",
         "expediente": "01445-2026-2031-CD",
+        "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1460 (Mociones de Saludo): EXPRESAR SU MÁS CÁLIDO SALUDO, FELICITACIÓN Y RECONOCIMIENTO INSTITUCIONAL AL CÍRCULO DE CRONISTAS PARLAMENTARIOS DEL PE...",
+        "d": "18/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1460",
+        "pts": 3,
+        "sumilla": "EXPRESAR SU MÁS CÁLIDO SALUDO, FELICITACIÓN Y RECONOCIMIENTO INSTITUCIONAL AL CÍRCULO DE CRONISTAS PARLAMENTARIOS DEL PERÚ (CCPP), CON MOTIVO DE CONMEMORARSE EL PRÓXIMO 20 DE DICIEMBRE DE 2026 SU 46° ANIVERSARIO DE FUNDACIÓN, DESTACANDO SU INCANSABLE LABOR EN DEFENSA DE LA LIBERTAD DE PRENSA, LA TRANSPARENCIA LEGISLATIVA Y LA DEMOCRACIA EN EL PAÍS.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Partido Cívico Obras",
+        "autores": "(P)Yataco Torrealva, José Ricardo (Partido Cívico Obras)",
+        "expediente": "01460-2026-2031-CD",
         "subtipo": "Mociones de Saludo"
       }
     ],
