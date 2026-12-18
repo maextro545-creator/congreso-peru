@@ -1597,6 +1597,30 @@
   },
   "senado_news": [
     {
+      "title": "Miguel Torres reafirma compromiso del Congreso con el fortalecimiento de la salud pública",
+      "source": "Portal del Congreso",
+      "date": "17 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/miguel-torres-reafirma-compromiso-del-congreso-con-el-fortalecimiento-de-la-salud-publica/"
+    },
+    {
+      "title": "Comisión de Inteligencia del Senado organiza conferencia especializada sobre lavado de activos y financiamiento del terrorismo en el ámbito internacional",
+      "source": "Portal del Congreso",
+      "date": "17 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-inteligencia-del-senado-organiza-conferencia-especializada-sobre-lavado-de-activos-y-financiamiento-del-terrorismo-en-el-ambito-internacional/"
+    },
+    {
+      "title": "Senadores de Renovación Popular atendieron demandas de peruanos en el exterior, Huánuco y La Molina",
+      "source": "Portal del Congreso",
+      "date": "17 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/senadores-de-renovacion-popular-atendieron-demandas-de-peruanos-en-el-exterior-huanuco-y-la-molina/"
+    },
+    {
+      "title": "Senadores de Obras realizan diálogo social y acciones de fiscalización",
+      "source": "Portal del Congreso",
+      "date": "17 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/senadores-de-obras-realizan-dialogo-social-y-acciones-de-fiscalizacion/"
+    },
+    {
       "title": "Senadores de Ahora Nación piden fortalecer los servicios de salud y advierten riesgo de contaminación de agua y alimentos",
       "source": "Portal del Congreso",
       "date": "17 Dic 2026",
@@ -1613,56 +1637,26 @@
       "source": "Portal del Congreso",
       "date": "17 Dic 2026",
       "url": "https://comunicaciones.congreso.gob.pe/noticias/senadores-de-jpp-continuan-en-dialogo-con-la-sociedad-civil-durante-la-semana-de-representacion/"
-    },
-    {
-      "title": "Senadores de FP articulan esfuerzos con autoridades electas y representantes de mototaxistas y sectores productivos",
-      "source": "Portal del Congreso",
-      "date": "17 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/senadores-de-fp-articular-esfuerzos-con-autoridades-electaw-y-representantes-de-mototaxistas-y-sectores-productivos/"
-    },
-    {
-      "title": "Jóvenes de todo el país asumen el reto de representar al Perú desde el Parlamento Joven 2026",
-      "source": "Portal del Congreso",
-      "date": "17 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/jovenes-de-todo-el-pais-asumen-el-reto-de-representar-al-peru-desde-el-parlamento-joven-2026/"
     }
   ],
   "diputados_news": [
     {
-      "title": "Diputados del del Partido de Buen Gobierno intensifica fiscalización en salud, educación y prevención ante El Niño costero",
+      "title": "Transportistas de carga pesada exponen demandas ante autoridades en mesa de trabajo convocada por diputada Auristela Obando",
       "source": "Portal del Congreso",
       "date": "17 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/diputados-del-del-partido-de-buen-gobierno-intensifica-fiscalizacion-en-salud-educacion-y-prevencion-ante-el-nino-costero/"
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/transportistas-de-carga-pesada-exponen-demandas-ante-autoridades-en-mesa-de-trabajo-convocada-por-diputada-auristela-obando/"
+    },
+    {
+      "title": "Diputados del Partido de Buen Gobierno intensifica fiscalización en salud, educación y prevención ante El Niño costero",
+      "source": "Portal del Congreso",
+      "date": "17 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/diputados-del-partido-de-buen-gobierno-intensifica-fiscalizacion-en-salud-educacion-y-prevencion-ante-el-nino-costero/"
     },
     {
       "title": "Diputados de FP recogen demandas ciudadanas e impulsan iniciativas para el desarrollo de las regiones",
       "source": "Portal del Congreso",
       "date": "17 Dic 2026",
       "url": "https://comunicaciones.congreso.gob.pe/noticias/diputados-de-fp-recogen-demandas-ciudadanas-e-impulsan-iniciativas-para-el-desarrollo-de-las-regiones/"
-    },
-    {
-      "title": "Reto Otero y embajadora de México abren nueva etapa de cooperación parlamentaria entre ambos países",
-      "source": "Portal del Congreso",
-      "date": "17 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/reto-otero-y-embajadora-de-mexico-abren-nueva-etapa-de-cooperacion-parlamentaria-entre-ambos-paises/"
-    },
-    {
-      "title": "Diputados de Renovación Popular fiscalizan obras y recogen demandas durante la Semana de Representación",
-      "source": "Portal del Congreso",
-      "date": "17 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/diputados-de-renovacion-popular-fiscalizan-obras-y-recogen-demandas-durante-la-semana-de-representacion/"
-    },
-    {
-      "title": "Jóvenes de todo el país asumen el reto de representar al Perú desde el Parlamento Joven 2026",
-      "source": "Portal del Congreso",
-      "date": "17 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/jovenes-de-todo-el-pais-asumen-el-reto-de-representar-al-peru-desde-el-parlamento-joven-2026/"
-    },
-    {
-      "title": "Reto Otero a los jóvenes: «El Perú necesita políticos que piensen en el bien común»",
-      "source": "Portal del Congreso",
-      "date": "17 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/reto-otero-a-los-jovenes-el-peru-necesita-politicos-que-piensen-en-el-bien-comun/"
     }
   ],
   "events_override": {
@@ -3025,6 +3019,14 @@
         "d": "16/12/2026",
         "tipo": "Noticia Oficial",
         "url": "https://comunicaciones.congreso.gob.pe/noticias/presidente-del-congreso-encabeza-ceremonia-mujeres-de-vanguardia-por-el-dia-internacional-de-la-mujer-emprendedora/",
+        "pts": 2
+      },
+      {
+        "t": "📰",
+        "a": "Mención en noticia oficial: Miguel Torres reafirma compromiso del Congreso con el fortalecimiento de la salud pública",
+        "d": "17/12/2026",
+        "tipo": "Noticia Oficial",
+        "url": "https://comunicaciones.congreso.gob.pe/noticias/miguel-torres-reafirma-compromiso-del-congreso-con-el-fortalecimiento-de-la-salud-publica/",
         "pts": 2
       }
     ],
@@ -10553,6 +10555,20 @@
         "grupo": "Ahora Nación",
         "autores": "(P)Delgado Zegarra, Jaime Ricardo (Ahora Nación)",
         "expediente": "00297-2026-2031-S",
+        "subtipo": "MOCIÓN DE SALUDO"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 346 (MOCIÓN DE SALUDO): EXPRESAR SU MÁS CÁLIDO SALUDO Y ESPECIAL RECONOCIMIENTO AL COLEGIO QUÍMICO FARMACÉUTICO DEL PERÚ, CON MOTIVO DE LA CONME...",
+        "d": "17/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/S/2026/346",
+        "pts": 3,
+        "sumilla": "EXPRESAR SU MÁS CÁLIDO SALUDO Y ESPECIAL RECONOCIMIENTO AL COLEGIO QUÍMICO FARMACÉUTICO DEL PERÚ, CON MOTIVO DE LA CONMEMORACIÓN DE SU 62° ANIVERSARIO DE CREACIÓN INSTITUCIONAL, ESTE 18 DE DICIEMBRE DE 2026, RESALTANDO SU DESTACADA TRAYECTORIA Y VALIOSO APORTE A LA SALUD Y AL BIENESTAR DE TODOS LOS PERUANOS",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Ahora Nación",
+        "autores": "(P)Delgado Zegarra, Jaime Ricardo (Ahora Nación)",
+        "expediente": "00346-2026-2031-S",
         "subtipo": "MOCIÓN DE SALUDO"
       }
     ],
@@ -29834,6 +29850,14 @@
         "autores": "(P)Obando Morgan, Auristela Ana (Fuerza Popular)",
         "expediente": "01320-2026-2031-CD",
         "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📰",
+        "a": "Mención en noticia oficial: Transportistas de carga pesada exponen demandas ante autoridades en mesa de trabajo convocada por diputada Auristela Obando",
+        "d": "17/12/2026",
+        "tipo": "Noticia Oficial",
+        "url": "https://comunicaciones.congreso.gob.pe/noticias/transportistas-de-carga-pesada-exponen-demandas-ante-autoridades-en-mesa-de-trabajo-convocada-por-diputada-auristela-obando/",
+        "pts": 2
       }
     ],
     "Jaime Américo Abensur Pinasco": [
