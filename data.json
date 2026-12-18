@@ -1597,6 +1597,18 @@
   },
   "senado_news": [
     {
+      "title": "Senadores de Juntos por el Perú continuaron con la atención de las demandas de pobladores en diversos puntos del país",
+      "source": "Portal del Congreso",
+      "date": "18 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/senadores-de-juntos-por-el-peru-continuaron-con-la-atencion-de-las-demandas-de-pobladores-en-diversos-puntos-del-pais/"
+    },
+    {
+      "title": "Presidente del Congreso espera que se dé a la población un mensaje claro y de firmeza por caso de Heber López",
+      "source": "Portal del Congreso",
+      "date": "18 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/presidente-del-congreso-espera-que-se-de-a-la-poblacion-un-mensaje-claro-y-de-firmeza-por-caso-de-heber-lopez/"
+    },
+    {
       "title": "Miguel Torres reafirma compromiso del Congreso con el fortalecimiento de la salud pública",
       "source": "Portal del Congreso",
       "date": "17 Dic 2026",
@@ -1625,21 +1637,21 @@
       "source": "Portal del Congreso",
       "date": "17 Dic 2026",
       "url": "https://comunicaciones.congreso.gob.pe/noticias/senadores-de-ahora-nacion-piden-fortalecer-los-servicios-de-salud-y-advierten-riesgo-de-contaminacion-de-agua-y-alimentos/"
-    },
-    {
-      "title": "Senadores del Partido del Buen Gobierno impulsan mejoras en salud, reconocen labor educativa y promueven liderazgo femenino",
-      "source": "Portal del Congreso",
-      "date": "17 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/senadores-del-partido-del-buen-gobierno-impulsan-mejoras-en-salud-reconocen-labor-educativa-y-promueven-liderazgo-femenino/"
-    },
-    {
-      "title": "Senadores de JPP continúan en diálogo con la sociedad civil durante la semana de representación",
-      "source": "Portal del Congreso",
-      "date": "17 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/senadores-de-jpp-continuan-en-dialogo-con-la-sociedad-civil-durante-la-semana-de-representacion/"
     }
   ],
   "diputados_news": [
+    {
+      "title": "Presidente Oscar Reto planteó a la PCM sumar tecnología privada para fortalecer al Senamhi y afrontar El Niño",
+      "source": "Portal del Congreso",
+      "date": "18 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/presidente-oscar-reto-planteo-a-la-pcm-sumar-tecnologia-privada-para-fortalecer-al-senamhi-y-afrontar-el-nino/"
+    },
+    {
+      "title": "Presidente del Congreso espera que se dé a la población un mensaje claro y de firmeza por caso de Heber López",
+      "source": "Portal del Congreso",
+      "date": "18 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/presidente-del-congreso-espera-que-se-de-a-la-poblacion-un-mensaje-claro-y-de-firmeza-por-caso-de-heber-lopez/"
+    },
     {
       "title": "Transportistas de carga pesada exponen demandas ante autoridades en mesa de trabajo convocada por diputada Auristela Obando",
       "source": "Portal del Congreso",
@@ -1651,12 +1663,6 @@
       "source": "Portal del Congreso",
       "date": "17 Dic 2026",
       "url": "https://comunicaciones.congreso.gob.pe/noticias/diputados-del-partido-de-buen-gobierno-intensifica-fiscalizacion-en-salud-educacion-y-prevencion-ante-el-nino-costero/"
-    },
-    {
-      "title": "Diputados de FP recogen demandas ciudadanas e impulsan iniciativas para el desarrollo de las regiones",
-      "source": "Portal del Congreso",
-      "date": "17 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/diputados-de-fp-recogen-demandas-ciudadanas-e-impulsan-iniciativas-para-el-desarrollo-de-las-regiones/"
     }
   ],
   "events_override": {
@@ -2195,6 +2201,14 @@
         "d": "17/12/2026",
         "tipo": "Noticia Oficial",
         "url": "https://comunicaciones.congreso.gob.pe/noticias/reto-otero-y-embajadora-de-mexico-abren-nueva-etapa-de-cooperacion-parlamentaria-entre-ambos-paises/",
+        "pts": 2
+      },
+      {
+        "t": "📰",
+        "a": "Mención en noticia oficial: Presidente Oscar Reto planteó a la PCM sumar tecnología privada para fortalecer al Senamhi y afrontar El Niño",
+        "d": "18/12/2026",
+        "tipo": "Noticia Oficial",
+        "url": "https://comunicaciones.congreso.gob.pe/noticias/presidente-oscar-reto-planteo-a-la-pcm-sumar-tecnologia-privada-para-fortalecer-al-senamhi-y-afrontar-el-nino/",
         "pts": 2
       }
     ],
@@ -3028,6 +3042,14 @@
         "tipo": "Noticia Oficial",
         "url": "https://comunicaciones.congreso.gob.pe/noticias/miguel-torres-reafirma-compromiso-del-congreso-con-el-fortalecimiento-de-la-salud-publica/",
         "pts": 2
+      },
+      {
+        "t": "📰",
+        "a": "Mención en noticia oficial: Presidente del Congreso espera que se dé a la población un mensaje claro y de firmeza por caso de Heber López",
+        "d": "18/12/2026",
+        "tipo": "Noticia Oficial",
+        "url": "https://comunicaciones.congreso.gob.pe/noticias/presidente-del-congreso-espera-que-se-de-a-la-poblacion-un-mensaje-claro-y-de-firmeza-por-caso-de-heber-lopez/",
+        "pts": 2
       }
     ],
     "Mady Verónica Yonz Núñez": [
@@ -3634,6 +3656,20 @@
         "autores": "(P)Buitrón Martínez, Freshman (Ahora Nación); Arminta Valencia, Marleny Bibiana (Ahora Nación); Colchado Huamani, Harvey Julio (Ahora Nación); Holguín Loaiza, César Augusto (Ahora Nación); Huilca Flores, Indira Isabel (Ahora Nación); Manrique Olivera, Bernardino Jair (Ahora Nación); Marcelo Salazar, José Miguel (Ahora Nación); Meneses Crispin, Ángel Renato (Ahora Nación); Muedas Balbiese, César Augusto (Ahora Nación)",
         "expediente": "01441-2026-2031-CD",
         "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1456 (Mociones de Saludo): EXPRESAR EL MÁS CORDIAL SALUDO, RECONOCIMIENTO Y FELICITACIÓN AL COLEGIO QUÍMICO FARMACÉUTICO DEL PERÚ, CON MOTIVO DE CO...",
+        "d": "18/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1456",
+        "pts": 3,
+        "sumilla": "EXPRESAR EL MÁS CORDIAL SALUDO, RECONOCIMIENTO Y FELICITACIÓN AL COLEGIO QUÍMICO FARMACÉUTICO DEL PERÚ, CON MOTIVO DE CONMEMORARSE EL 62.º ANIVERSARIO DE SU CREACIÓN INSTITUCIONAL, EL 18 DE DICIEMBRE DE 2026, RECONOCIENDO SU TRAYECTORIA Y PERMANENTE CONTRIBUCIÓN AL DESARROLLO DE LA PROFESIÓN QUÍMICO FARMACÉUTICA Y AL FORTALECIMIENTO DEL SISTEMA DE SALUD NACIONAL.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Ahora Nación",
+        "autores": "(P)Arminta Valencia, Marleny Bibiana (Ahora Nación)",
+        "expediente": "01456-2026-2031-CD",
+        "subtipo": "Mociones de Saludo"
       }
     ],
     "Bernardino Jair Manrique Olivera": [
@@ -6575,6 +6611,20 @@
         "autores": "(P)Camargo Porta, Raúl Jesús (Partido Cívico Obras)",
         "expediente": "01390-2026-2031-CD",
         "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1449 (Conformación de Comisiones Especiales): CONSTITUIR LA COMISIÓN ESPECIAL MULTIPARTIDARIA PARA EL MONITOREO DE ABASTECIMIENTO PERMANENTE DE AGUA DE CALIDAD PARA C...",
+        "d": "18/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1449",
+        "pts": 3,
+        "sumilla": "CONSTITUIR LA COMISIÓN ESPECIAL MULTIPARTIDARIA PARA EL MONITOREO DE ABASTECIMIENTO PERMANENTE DE AGUA DE CALIDAD PARA CONSUMO HUMANO, DE ALCANCE NACIONAL Y CARÁCTER TEMPORAL, ENCARGADA DEL ESTUDIO Y SEGUIMIENTO DE LAS ACCIONES DEL ESTADO PARA ASEGURAR LA CONTINUIDAD DEL SUMINISTRO Y EL CUMPLIMIENTO DE LOS REQUISITOS SANITARIOS DEL AGUA QUE RECIBE LA POBLACIÓN.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Multipartidario",
+        "autores": "(P)Ambrosio Domínguez, Yuli Liliana (Juntos por el Perú); (P)Zunini Yerren, Ernesto Alonzo (Juntos por el Perú); (P)Camargo Porta, Raúl Jesús (Partido Cívico Obras)",
+        "expediente": "01449-2026-2031-CD",
+        "subtipo": "Conformación de Comisiones Especiales"
       }
     ],
     "Arturo César Eusebio Padilla": [
@@ -7215,6 +7265,14 @@
         "d": "17/12/2026",
         "tipo": "Noticia Oficial",
         "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-etica-preve-votar-este-viernes-el-informe-final-del-caso-del-diputado-heber-lopez/",
+        "pts": 2
+      },
+      {
+        "t": "📰",
+        "a": "Mención en noticia oficial: Presidente del Congreso espera que se dé a la población un mensaje claro y de firmeza por caso de Heber López",
+        "d": "18/12/2026",
+        "tipo": "Noticia Oficial",
+        "url": "https://comunicaciones.congreso.gob.pe/noticias/presidente-del-congreso-espera-que-se-de-a-la-poblacion-un-mensaje-claro-y-de-firmeza-por-caso-de-heber-lopez/",
         "pts": 2
       }
     ],
@@ -16984,6 +17042,20 @@
         "autores": "(P)Zunini Yerren, Ernesto Alonzo (Juntos por el Perú)",
         "expediente": "01408-2026-2031-CD",
         "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1449 (Conformación de Comisiones Especiales): CONSTITUIR LA COMISIÓN ESPECIAL MULTIPARTIDARIA PARA EL MONITOREO DE ABASTECIMIENTO PERMANENTE DE AGUA DE CALIDAD PARA C...",
+        "d": "18/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1449",
+        "pts": 3,
+        "sumilla": "CONSTITUIR LA COMISIÓN ESPECIAL MULTIPARTIDARIA PARA EL MONITOREO DE ABASTECIMIENTO PERMANENTE DE AGUA DE CALIDAD PARA CONSUMO HUMANO, DE ALCANCE NACIONAL Y CARÁCTER TEMPORAL, ENCARGADA DEL ESTUDIO Y SEGUIMIENTO DE LAS ACCIONES DEL ESTADO PARA ASEGURAR LA CONTINUIDAD DEL SUMINISTRO Y EL CUMPLIMIENTO DE LOS REQUISITOS SANITARIOS DEL AGUA QUE RECIBE LA POBLACIÓN.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Multipartidario",
+        "autores": "(P)Ambrosio Domínguez, Yuli Liliana (Juntos por el Perú); (P)Zunini Yerren, Ernesto Alonzo (Juntos por el Perú); (P)Camargo Porta, Raúl Jesús (Partido Cívico Obras)",
+        "expediente": "01449-2026-2031-CD",
+        "subtipo": "Conformación de Comisiones Especiales"
       }
     ],
     "Jessica Roxana Guevara Ramírez": [
@@ -31587,6 +31659,104 @@
         "grupo": "Fuerza Popular",
         "autores": "(P)Infantes Castañeda, Mery Eliana (Fuerza Popular)",
         "expediente": "01446-2026-2031-CD",
+        "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1458 (Mociones de Saludo): EXPRESAR SU MÁS CORDIAL Y EMOTIVO SALUDO AL DISTRITO DE YAMBRASBAMBA, PROVINCIA DE BONGARÁ, DEPARTAMENTO DE AMAZONAS, CO...",
+        "d": "18/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1458",
+        "pts": 3,
+        "sumilla": "EXPRESAR SU MÁS CORDIAL Y EMOTIVO SALUDO AL DISTRITO DE YAMBRASBAMBA, PROVINCIA DE BONGARÁ, DEPARTAMENTO DE AMAZONAS, CON OCASIÓN DE CONMEMORARSE EL 26 DE DICIEMBRE DE 2026, SU 156° ANIVERSARIO DE CREACIÓN POLÍTICA, DESTACANDO SU TRAYECTORIA HISTÓRICA, RIQUEZA NATURAL, IDENTIDAD CULTURAL Y CONTRIBUCIÓN AL DESARROLLO DE LA PROVINCIA DE BONGARÁ Y DE LA REGIÓN AMAZONAS.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Fuerza Popular",
+        "autores": "(P)Infantes Castañeda, Mery Eliana (Fuerza Popular)",
+        "expediente": "01458-2026-2031-CD",
+        "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1457 (Mociones de Saludo): EXPRESAR SU MÁS CORDIAL Y EMOTIVO SALUDO AL DISTRITO DE COPALLÍN, PROVINCIA DE BAGUA, DEPARTAMENTO DE AMAZONAS, CON OCAS...",
+        "d": "18/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1457",
+        "pts": 3,
+        "sumilla": "EXPRESAR SU MÁS CORDIAL Y EMOTIVO SALUDO AL DISTRITO DE COPALLÍN, PROVINCIA DE BAGUA, DEPARTAMENTO DE AMAZONAS, CON OCASIÓN DE CONMEMORARSE EL 26 DE DICIEMBRE DE 2026, SU 156° ANIVERSARIO DE CREACIÓN POLÍTICA, RECONOCIENDO SU HISTORIA, IDENTIDAD CULTURAL Y CONTRIBUCIÓN AL DESARROLLO DE LA REGIÓN AMAZONAS.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Fuerza Popular",
+        "autores": "(P)Infantes Castañeda, Mery Eliana (Fuerza Popular)",
+        "expediente": "01457-2026-2031-CD",
+        "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1455 (Mociones de Saludo): EXPRESAR SU MÁS EMOTIVO SALUDO Y FELICITACIÓN AL DISTRITO DE CHURUJA, PROVINCIA DE BONGARÁ, DEPARTAMENTO DE AMAZONAS, AL...",
+        "d": "18/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1455",
+        "pts": 3,
+        "sumilla": "EXPRESAR SU MÁS EMOTIVO SALUDO Y FELICITACIÓN AL DISTRITO DE CHURUJA, PROVINCIA DE BONGARÁ, DEPARTAMENTO DE AMAZONAS, AL CONMEMORARSE EL 82.º ANIVERSARIO DE SU CREACIÓN POLÍTICA, RECONOCIENDO SU HISTORIA, IDENTIDAD Y VALIOSO APORTE AL DESARROLLO DE LA REGIÓN AMAZONAS.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Fuerza Popular",
+        "autores": "(P)Infantes Castañeda, Mery Eliana (Fuerza Popular)",
+        "expediente": "01455-2026-2031-CD",
+        "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1454 (Mociones de Saludo): EXPRESAR SU MÁS CORDIAL Y EMOTIVO SALUDO AL DISTRITO DE JUMBILLA, PROVINCIA DE BONGARÁ, DEPARTAMENTO DE AMAZONAS, CON OC...",
+        "d": "18/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1454",
+        "pts": 3,
+        "sumilla": "EXPRESAR SU MÁS CORDIAL Y EMOTIVO SALUDO AL DISTRITO DE JUMBILLA, PROVINCIA DE BONGARÁ, DEPARTAMENTO DE AMAZONAS, CON OCASIÓN DE CONMEMORARSE EL 26 DE DICIEMBRE DE 2026, SU 156° ANIVERSARIO DE CREACIÓN POLÍTICA, EXPRESANDO UN ESPECIAL RECONOCIMIENTO A SUS AUTORIDADES, PRODUCTORES, AGRICULTORES, INSTITUCIONES EDUCATIVAS, ORGANIZACIONES SOCIALES Y CIUDADANÍA EN GENERAL.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Fuerza Popular",
+        "autores": "(P)Infantes Castañeda, Mery Eliana (Fuerza Popular)",
+        "expediente": "01454-2026-2031-CD",
+        "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1453 (Mociones de Saludo): EXPRESAR SU MÁS CORDIAL Y EMOTIVO SALUDO A LA PROVINCIA DE BONGARÁ, DEPARTAMENTO DE AMAZONAS, AL CONMEMORARSE, EL 26 DE ...",
+        "d": "18/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1453",
+        "pts": 3,
+        "sumilla": "EXPRESAR SU MÁS CORDIAL Y EMOTIVO SALUDO A LA PROVINCIA DE BONGARÁ, DEPARTAMENTO DE AMAZONAS, AL CONMEMORARSE, EL 26 DE DICIEMBRE DE 2026, SU 156° ANIVERSARIO DE CREACIÓN POLÍTICA, RECONOCIENDO SU IMPORTANCIA HISTÓRICA, CULTURAL, TURÍSTICA Y ECONÓMICA PARA EL PAÍS; POR LO QUE, ES NECESARIO QUE EL CONGRESO DE LA REPÚBLICA EXPRESE SU SALUDO INSTITUCIONAL Y RECONOCIMIENTO ESPECIAL EN ESTE NUEVO ANIVERSARIO.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Fuerza Popular",
+        "autores": "(P)Infantes Castañeda, Mery Eliana (Fuerza Popular)",
+        "expediente": "01453-2026-2031-CD",
+        "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1452 (Mociones de Saludo): EXPRESAR SU MÁS CORDIAL SALUDO Y FELICITACIÓN AL DISTRITO DE SAN CRISTÓBAL, PROVINCIA DE LUYA, DEPARTAMENTO DE AMAZONAS,...",
+        "d": "18/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1452",
+        "pts": 3,
+        "sumilla": "EXPRESAR SU MÁS CORDIAL SALUDO Y FELICITACIÓN AL DISTRITO DE SAN CRISTÓBAL, PROVINCIA DE LUYA, DEPARTAMENTO DE AMAZONAS, CON OCASIÓN DE CONMEMORARSE EL 82.º ANIVERSARIO DE SU CREACIÓN POLÍTICA, EL 30 DE DICIEMBRE DE 2026, EN RECONOCIMIENTO A SU TRAYECTORIA HISTÓRICA, IDENTIDAD CULTURAL Y VALIOSA CONTRIBUCIÓN AL DESARROLLO DE LA REGIÓN AMAZONAS.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Fuerza Popular",
+        "autores": "(P)Infantes Castañeda, Mery Eliana (Fuerza Popular)",
+        "expediente": "01452-2026-2031-CD",
+        "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1451 (Mociones de Saludo): EXPRESAR SU MÁS CORDIAL Y EMOTIVO SALUDO AL DISTRITO DE ARAMANGO, PROVINCIA DE BAGUA, DEPARTAMENTO DE AMAZONAS, CON OCAS...",
+        "d": "18/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1451",
+        "pts": 3,
+        "sumilla": "EXPRESAR SU MÁS CORDIAL Y EMOTIVO SALUDO AL DISTRITO DE ARAMANGO, PROVINCIA DE BAGUA, DEPARTAMENTO DE AMAZONAS, CON OCASIÓN DE CONMEMORARSE EL 28 DE DICIEMBRE DE 2026, SU 65° ANIVERSARIO DE CREACIÓN POLÍTICA, DESTACANDO SU TRAYECTORIA HISTÓRICA, RIQUEZA NATURAL, IDENTIDAD CULTURAL Y CONTRIBUCIÓN AL DESARROLLO DE LA PROVINCIA DE BAGUA Y DE LA REGIÓN AMAZONAS.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Fuerza Popular",
+        "autores": "(P)Infantes Castañeda, Mery Eliana (Fuerza Popular)",
+        "expediente": "01451-2026-2031-CD",
         "subtipo": "Mociones de Saludo"
       }
     ],
