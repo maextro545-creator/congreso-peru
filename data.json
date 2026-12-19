@@ -1597,6 +1597,18 @@
   },
   "senado_news": [
     {
+      "title": "Presidente del Congreso participó en la promulgación de la Ley de la Pequeña Minería y Minería Artesanal – MAPE",
+      "source": "Portal del Congreso",
+      "date": "18 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/presidente-del-congreso-participo-en-la-promulgacion-de-la-ley-de-la-pequena-mineria-y-mineria-artesanal-mape/"
+    },
+    {
+      "title": "Comisión de Infraestructura invitará al ministro de Transportes a evaluar la Vía Expresa Santa Rosa",
+      "source": "Portal del Congreso",
+      "date": "18 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-infraestructura-invitara-al-ministro-de-transportes-a-evaluar-la-via-expresa-santa-rosa/"
+    },
+    {
       "title": "Senadores de Ahora Nación cierran semana de representación con labor fiscalizadora en cuatro regiones",
       "source": "Portal del Congreso",
       "date": "18 Dic 2026",
@@ -1607,21 +1619,33 @@
       "source": "Portal del Congreso",
       "date": "18 Dic 2026",
       "url": "https://comunicaciones.congreso.gob.pe/noticias/senadores-del-partido-del-buen-gobierno-atienden-demandas-sobre-mineria-turismo-y-salud-en-regiones/"
-    },
-    {
-      "title": "Senadores de FP enfocados en priorizar acciones contra el fenómeno El Niño y el dengue",
-      "source": "Portal del Congreso",
-      "date": "18 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/senadores-de-fp-enfocados-en-priorizar-acciones-contra-el-fenomeno-el-nino-y-el-dengue/"
-    },
-    {
-      "title": "Presidente del Congreso reafirmó su compromiso con las mypes tras reunirse con dirigentes del Triángulo de Grau",
-      "source": "Portal del Congreso",
-      "date": "18 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/presidente-del-congreso-reafirmo-su-compromiso-con-las-mypes-tras-reunirse-con-dirigentes-del-triangulo-de-grau/"
     }
   ],
   "diputados_news": [
+    {
+      "title": "Diputados de Ahora Nación fiscalizaron hospital paralizado, impulsaron reconocimiento cultural y participaron en actividades de representación",
+      "source": "Portal del Congreso",
+      "date": "18 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/diputados-de-ahora-nacion-fiscalizaron-hospital-paralizado-impulsaron-reconocimiento-cultural-y-participaron-en-actividades-de-representacion/"
+    },
+    {
+      "title": "Diputada Giannina Avendaño convocó a la ATU y a la Defensoría del Pueblo para abordar las deficiencias del Metropolitano",
+      "source": "Portal del Congreso",
+      "date": "18 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/diputada-giannina-avendano-convoco-a-la-atu-y-a-la-defensoria-del-pueblo-para-abordar-las-deficiencias-del-metropolitano/"
+    },
+    {
+      "title": "Convocan al Pleno para este lunes 21 por informe de Ética sobre caso de Heber López",
+      "source": "Portal del Congreso",
+      "date": "18 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/convocan-al-pleno-para-este-lunes-21-por-informe-de-etica-sobre-caso-de-heber-lopez/"
+    },
+    {
+      "title": "Diputada Gladys Andrade organiza mesa de trabajo para evaluar el impacto del fenómeno El Niño en el sector agrario de Cañete",
+      "source": "Portal del Congreso",
+      "date": "18 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/diputada-gladys-andrade-organiza-mesa-de-trabajo-para-evaluar-el-impacto-del-fenomeno-el-nino-en-el-sector-agrario-de-canete/"
+    },
     {
       "title": "Comisión de Infraestructura invitará al ministro de Transportes a evaluar la Vía Expresa Santa Rosa",
       "source": "Portal del Congreso",
@@ -1639,24 +1663,6 @@
       "source": "Portal del Congreso",
       "date": "18 Dic 2026",
       "url": "https://comunicaciones.congreso.gob.pe/noticias/diputados-de-fp-llevan-acciones-de-fiscalizacion-y-gestion-a-diversas-regiones/"
-    },
-    {
-      "title": "Diputados de Juntos por el Perú impulsan atención de emergencias y recogen demandas de la población en regiones",
-      "source": "Portal del Congreso",
-      "date": "18 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/diputados-de-juntos-por-el-peru-impulsan-atencion-de-emergencias-y-recogen-demandas-de-la-poblacion-en-regiones/"
-    },
-    {
-      "title": "Comisión de Ética aprueba informe final que recomienda suspender por 120 días al diputado Heber López Letona",
-      "source": "Portal del Congreso",
-      "date": "18 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-etica-aprueba-informe-final-que-recomienda-suspender-por-120-dias-al-diputado-heber-lopez-letona/"
-    },
-    {
-      "title": "Presidente Oscar Reto planteó a la PCM sumar tecnología privada para fortalecer al Senamhi y afrontar El Niño",
-      "source": "Portal del Congreso",
-      "date": "18 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/presidente-oscar-reto-planteo-a-la-pcm-sumar-tecnologia-privada-para-fortalecer-al-senamhi-y-afrontar-el-nino/"
     }
   ],
   "events_override": {
@@ -3663,6 +3669,20 @@
         "grupo": "Ahora Nación",
         "autores": "(P)Arminta Valencia, Marleny Bibiana (Ahora Nación)",
         "expediente": "01456-2026-2031-CD",
+        "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1461 (Mociones de Saludo): EXPRESAR EL MÁS FERVIENTE SALUDO Y FELICITACIÓN INSTITUCIONAL AL DIARIO EL PUEBLO DE AREQUIPA, CON MOTIVO DE CONMEMORARS...",
+        "d": "18/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1461",
+        "pts": 3,
+        "sumilla": "EXPRESAR EL MÁS FERVIENTE SALUDO Y FELICITACIÓN INSTITUCIONAL AL DIARIO EL PUEBLO DE AREQUIPA, CON MOTIVO DE CONMEMORARSE EL 122.º ANIVERSARIO DE SU FUNDACIÓN, RECONOCIENDO SU INVALUABLE TRAYECTORIA, SU APORTE AL PERIODISMO NACIONAL Y SU CONTRIBUCIÓN A LA HISTORIA E IDENTIDAD DE LA REGIÓN AREQUIPA.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Ahora Nación",
+        "autores": "(P)Arminta Valencia, Marleny Bibiana (Ahora Nación)",
+        "expediente": "01461-2026-2031-CD",
         "subtipo": "Mociones de Saludo"
       }
     ],
@@ -7275,6 +7295,14 @@
         "d": "18/12/2026",
         "tipo": "Noticia Oficial",
         "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-etica-aprueba-informe-final-que-recomienda-suspender-por-120-dias-al-diputado-heber-lopez-letona/",
+        "pts": 2
+      },
+      {
+        "t": "📰",
+        "a": "Mención en noticia oficial: Convocan al Pleno para este lunes 21 por informe de Ética sobre caso de Heber López",
+        "d": "18/12/2026",
+        "tipo": "Noticia Oficial",
+        "url": "https://comunicaciones.congreso.gob.pe/noticias/convocan-al-pleno-para-este-lunes-21-por-informe-de-etica-sobre-caso-de-heber-lopez/",
         "pts": 2
       }
     ],
@@ -20818,6 +20846,14 @@
         "autores": "(P)Espinoza Huillca, Edwin (Partido del Buen Gobierno); (P)Alayza Maccera, Rossana Herminia (Partido del Buen Gobierno); (P)Benítez Barrionuevo, Jessica (Partido del Buen Gobierno); (P)Castrejon Fernandez, Segundo Juan (Partido del Buen Gobierno); (P)Duarte Patiño de Pezet, Carmen Georgina (Partido del Buen Gobierno); (P)Fernandez Nina, Nery Rodolfo (Partido del Buen Gobierno); (P)Gonzales Polar, Édgar Dember (Partido del Buen Gobierno); (P)Llaque Linares, Nora María (Partido del Buen Gobierno); (P)Prado Vallejos, Lila Marianela (Partido del Buen Gobierno); (P)Aguirre Ramos, Marlon Alberto (Juntos por el Perú); (P)Ambrosio Domínguez, Yuli Liliana (Juntos por el Perú); (P)Avendaño Vilca, Giannina Iris (Juntos por el Perú); (P)Chipana Condori, Graciela (Juntos por el Perú); (P)Fernández González, Svieta Valia (Juntos por el Perú); (P)Flores Valdizan, Marco Antonio (Juntos por el Perú); (P)Guillén Valencia, Héctor (Juntos por el Perú); (P)Holguín Aguirre, James Arturo (Juntos por el Perú); (P)Isla Rojas, Azucena (Juntos por el Perú); (P)Jibaja Ramos, Luis Ángel (Juntos por el Perú); (P)Lavado Valdivia, Marino Teófilo (Juntos por el Perú); (P)Manay Pillaca, Alejandro José (Juntos por el Perú); (P)Palomino Casavilca, Catherin Norma (Juntos por el Perú); (P)Palomino Pacheco, Amalia Emilia (Juntos por el Perú); (P)Paredes Navarro, Yenifer Noelia (Juntos por el Perú); (P)Peña Córdova, Olver (Juntos por el Perú); (P)Pérez Alccahuaman, Jesús (Juntos por el Perú); (P)Pérez Mallqui, Julián Luis (Juntos por el Perú); (P)Poma Huamani, Haydee Celinda (Juntos por el Perú); (P)Soto Ferrari, Luz Mérida (Juntos por el Perú); (P)Tapullima Insapillo, Jacqueline Viviana (Juntos por el Perú); (P)Tito Rojas, César Hugo (Juntos por el Perú); (P)Varas Seguin, Daniel Jefferson (Juntos por el Perú); (P)Villanueva Calderón, Juan Amílcar (Juntos por el Perú); (P)Zunini Yerren, Ernesto Alonzo (Juntos por el Perú); (P)Condori Flores, Remigio (Juntos por el Perú); (P)Cabrera Nieto, Juan César (Partido Cívico Obras); (P)Camargo Porta, Raúl Jesús (Partido Cívico Obras); (P)López Letona, Heber (Partido Cívico Obras); (P)Masco Cáceres, Luis Aurelio (Partido Cívico Obras); (P)Piñán Mamani, Víctor Eduardo (Partido Cívico Obras); (P)Peralta Jorpa, Máximo (Partido Cívico Obras); (P)Colchado Huamani, Harvey Julio (Ahora Nación); (P)Holguín Loaiza, César Augusto (Ahora Nación); (P)Huilca Flores, Indira Isabel (Ahora Nación); (P)Meneses Crispin, Ángel Renato (Ahora Nación); (P)Muedas Balbiese, César Augusto (Ahora Nación); (P)Sonco Villanueva, Helard Bladimir (Ahora Nación)",
         "expediente": "01259-2026-2031-CD",
         "subtipo": "Censura al Consejo de Ministros o a Ministros"
+      },
+      {
+        "t": "📰",
+        "a": "Mención en noticia oficial: Diputada Giannina Avendaño convocó a la ATU y a la Defensoría del Pueblo para abordar las deficiencias del Metropolitano",
+        "d": "18/12/2026",
+        "tipo": "Noticia Oficial",
+        "url": "https://comunicaciones.congreso.gob.pe/noticias/diputada-giannina-avendano-convoco-a-la-atu-y-a-la-defensoria-del-pueblo-para-abordar-las-deficiencias-del-metropolitano/",
+        "pts": 2
       }
     ],
     "Marco Antonio Flores Valdizan": [
