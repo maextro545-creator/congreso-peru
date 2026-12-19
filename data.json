@@ -1597,6 +1597,12 @@
   },
   "senado_news": [
     {
+      "title": "Miguel Torres: «Continuamos trabajando junto al Ejecutivo para prevenir los efectos del fenómeno El Niño»",
+      "source": "Portal del Congreso",
+      "date": "19 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/miguel-torres-continuamos-trabajando-junto-al-ejecutivo-para-prevenir-los-efectos-del-fenomeno-el-nino/"
+    },
+    {
       "title": "Presidente del Congreso participó en la promulgación de la Ley de la Pequeña Minería y Minería Artesanal – MAPE",
       "source": "Portal del Congreso",
       "date": "18 Dic 2026",
@@ -1613,12 +1619,6 @@
       "source": "Portal del Congreso",
       "date": "18 Dic 2026",
       "url": "https://comunicaciones.congreso.gob.pe/noticias/senadores-de-ahora-nacion-cierran-semana-de-representacion-con-labor-fiscalizadora-en-cuatro-regiones/"
-    },
-    {
-      "title": "Senadores del Partido del Buen Gobierno atienden demandas sobre minería, turismo y salud en regiones",
-      "source": "Portal del Congreso",
-      "date": "18 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/senadores-del-partido-del-buen-gobierno-atienden-demandas-sobre-mineria-turismo-y-salud-en-regiones/"
     }
   ],
   "diputados_news": [
@@ -3049,6 +3049,14 @@
         "d": "18/12/2026",
         "tipo": "Noticia Oficial",
         "url": "https://comunicaciones.congreso.gob.pe/noticias/presidente-del-congreso-espera-que-se-de-a-la-poblacion-un-mensaje-claro-y-de-firmeza-por-caso-de-heber-lopez/",
+        "pts": 2
+      },
+      {
+        "t": "📰",
+        "a": "Mención en noticia oficial: Miguel Torres: «Continuamos trabajando junto al Ejecutivo para prevenir los efectos del fenómeno El Niño»",
+        "d": "19/12/2026",
+        "tipo": "Noticia Oficial",
+        "url": "https://comunicaciones.congreso.gob.pe/noticias/miguel-torres-continuamos-trabajando-junto-al-ejecutivo-para-prevenir-los-efectos-del-fenomeno-el-nino/",
         "pts": 2
       }
     ],
