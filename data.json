@@ -1597,6 +1597,18 @@
   },
   "senado_news": [
     {
+      "title": "Comisión Permanente se reunirá este martes 22 para debatir diversos dictámenes",
+      "source": "Portal del Congreso",
+      "date": "21 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-permanente-se-reunira-este-martes-22-para-debatir-diversos-dictamenes/"
+    },
+    {
+      "title": "Miguel Torres destaca promulgación de ley Mape y reactivación de Chavimochic III",
+      "source": "Portal del Congreso",
+      "date": "21 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/miguel-torres-destaca-promulgacion-de-ley-mape-y-reactivacion-de-chavimochic-iii/"
+    },
+    {
       "title": "Miguel Torres: «Continuamos trabajando junto al Ejecutivo para prevenir los efectos del fenómeno El Niño»",
       "source": "Portal del Congreso",
       "date": "19 Dic 2026",
@@ -1607,21 +1619,27 @@
       "source": "Portal del Congreso",
       "date": "18 Dic 2026",
       "url": "https://comunicaciones.congreso.gob.pe/noticias/presidente-del-congreso-participo-en-la-promulgacion-de-la-ley-de-la-pequena-mineria-y-mineria-artesanal-mape/"
-    },
-    {
-      "title": "Comisión de Infraestructura invitará al ministro de Transportes a evaluar la Vía Expresa Santa Rosa",
-      "source": "Portal del Congreso",
-      "date": "18 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-infraestructura-invitara-al-ministro-de-transportes-a-evaluar-la-via-expresa-santa-rosa/"
-    },
-    {
-      "title": "Senadores de Ahora Nación cierran semana de representación con labor fiscalizadora en cuatro regiones",
-      "source": "Portal del Congreso",
-      "date": "18 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/senadores-de-ahora-nacion-cierran-semana-de-representacion-con-labor-fiscalizadora-en-cuatro-regiones/"
     }
   ],
   "diputados_news": [
+    {
+      "title": "Diputado Leo De Paz promovió foro nacional para abordar la problemática de los colegios profesionales",
+      "source": "Portal del Congreso",
+      "date": "21 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/diputado-leo-de-paz-promovio-foro-nacional-para-abordar-la-problematica-de-los-colegios-profesionales/"
+    },
+    {
+      "title": "Pleno de la Cámara de Diputados suspende por 120 días de legislatura a Heber López Letona",
+      "source": "Portal del Congreso",
+      "date": "21 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/pleno-de-la-camara-de-diputados-suspende-por-120-dias-de-legislatura-a-heber-lopez-letona/"
+    },
+    {
+      "title": "Comisión Permanente se reunirá este martes 22 para debatir diversos dictámenes",
+      "source": "Portal del Congreso",
+      "date": "21 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-permanente-se-reunira-este-martes-22-para-debatir-diversos-dictamenes/"
+    },
     {
       "title": "Diputados de Ahora Nación fiscalizaron hospital paralizado, impulsaron reconocimiento cultural y participaron en actividades de representación",
       "source": "Portal del Congreso",
@@ -1645,24 +1663,6 @@
       "source": "Portal del Congreso",
       "date": "18 Dic 2026",
       "url": "https://comunicaciones.congreso.gob.pe/noticias/diputada-gladys-andrade-organiza-mesa-de-trabajo-para-evaluar-el-impacto-del-fenomeno-el-nino-en-el-sector-agrario-de-canete/"
-    },
-    {
-      "title": "Comisión de Infraestructura invitará al ministro de Transportes a evaluar la Vía Expresa Santa Rosa",
-      "source": "Portal del Congreso",
-      "date": "18 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-infraestructura-invitara-al-ministro-de-transportes-a-evaluar-la-via-expresa-santa-rosa/"
-    },
-    {
-      "title": "Diputados de RP culminan semana de representación con acciones de fiscalización y atención a demandas ciudadanas",
-      "source": "Portal del Congreso",
-      "date": "18 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/diputados-de-rp-culminan-semana-de-representacion-con-acciones-de-fiscalizacion-y-atencion-a-demandas-ciudadanas/"
-    },
-    {
-      "title": "Diputados de FP llevan acciones de fiscalización y gestión a diversas regiones",
-      "source": "Portal del Congreso",
-      "date": "18 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/diputados-de-fp-llevan-acciones-de-fiscalizacion-y-gestion-a-diversas-regiones/"
     }
   ],
   "events_override": {
@@ -3057,6 +3057,14 @@
         "d": "19/12/2026",
         "tipo": "Noticia Oficial",
         "url": "https://comunicaciones.congreso.gob.pe/noticias/miguel-torres-continuamos-trabajando-junto-al-ejecutivo-para-prevenir-los-efectos-del-fenomeno-el-nino/",
+        "pts": 2
+      },
+      {
+        "t": "📰",
+        "a": "Mención en noticia oficial: Miguel Torres destaca promulgación de ley Mape y reactivación de Chavimochic III",
+        "d": "21/12/2026",
+        "tipo": "Noticia Oficial",
+        "url": "https://comunicaciones.congreso.gob.pe/noticias/miguel-torres-destaca-promulgacion-de-ley-mape-y-reactivacion-de-chavimochic-iii/",
         "pts": 2
       }
     ],
@@ -7311,6 +7319,14 @@
         "d": "18/12/2026",
         "tipo": "Noticia Oficial",
         "url": "https://comunicaciones.congreso.gob.pe/noticias/convocan-al-pleno-para-este-lunes-21-por-informe-de-etica-sobre-caso-de-heber-lopez/",
+        "pts": 2
+      },
+      {
+        "t": "📰",
+        "a": "Mención en noticia oficial: Pleno de la Cámara de Diputados suspende por 120 días de legislatura a Heber López Letona",
+        "d": "21/12/2026",
+        "tipo": "Noticia Oficial",
+        "url": "https://comunicaciones.congreso.gob.pe/noticias/pleno-de-la-camara-de-diputados-suspende-por-120-dias-de-legislatura-a-heber-lopez-letona/",
         "pts": 2
       }
     ],
@@ -13894,6 +13910,14 @@
         "tipo": "Noticia Oficial",
         "url": "https://comunicaciones.congreso.gob.pe/noticias/diputado-leo-de-paz-reafirma-compromiso-con-los-derechos-y-las-pensiones-dignas-de-los-docentes/",
         "pts": 2
+      },
+      {
+        "t": "📰",
+        "a": "Mención en noticia oficial: Diputado Leo De Paz promovió foro nacional para abordar la problemática de los colegios profesionales",
+        "d": "21/12/2026",
+        "tipo": "Noticia Oficial",
+        "url": "https://comunicaciones.congreso.gob.pe/noticias/diputado-leo-de-paz-promovio-foro-nacional-para-abordar-la-problematica-de-los-colegios-profesionales/",
+        "pts": 2
       }
     ],
     "Azucena Isla Rojas": [
@@ -17094,6 +17118,20 @@
         "autores": "(P)Ambrosio Domínguez, Yuli Liliana (Juntos por el Perú); (P)Zunini Yerren, Ernesto Alonzo (Juntos por el Perú); (P)Camargo Porta, Raúl Jesús (Partido Cívico Obras)",
         "expediente": "01449-2026-2031-CD",
         "subtipo": "Conformación de Comisiones Especiales"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1464 (Pedidos de Declaración de necesidad pública o interes nacional): DECLARAR DE INTERÉS NACIONAL LA CREACIÓN DEL DISTRITO DE PORCÓN BAJO EN LA PROVINCIA Y DEPARTAMENTO DE CAJAMARCA.",
+        "d": "21/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1464",
+        "pts": 3,
+        "sumilla": "DECLARAR DE INTERÉS NACIONAL LA CREACIÓN DEL DISTRITO DE PORCÓN BAJO EN LA PROVINCIA Y DEPARTAMENTO DE CAJAMARCA.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Renovación Popular",
+        "autores": "(P)Gonzales Delgado, Gabriel Robertino (Juntos por el Perú); Guevara Ramírez, Jessica Roxana (Juntos por el Perú); Jibaja Ramos, Luis Ángel (Juntos por el Perú); Paredes Navarro, Yenifer Noelia (Juntos por el Perú); Villanueva Calderón, Juan Amílcar (Juntos por el Perú); Zunini Yerren, Ernesto Alonzo (Juntos por el Perú)",
+        "expediente": "01464-2026-2031-CD",
+        "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
       }
     ],
     "Jessica Roxana Guevara Ramírez": [
@@ -17329,6 +17367,20 @@
         "grupo": "Juntos por el Perú",
         "autores": "(P)Tapullima Insapillo, Jacqueline Viviana (Juntos por el Perú); Fernández González, Svieta Valia (Juntos por el Perú); Guevara Ramírez, Jessica Roxana (Juntos por el Perú); Palomino Casavilca, Catherin Norma (Juntos por el Perú); Palomino Pacheco, Amalia Emilia (Juntos por el Perú); Peña Córdova, Olver (Juntos por el Perú); Poma Huamani, Haydee Celinda (Juntos por el Perú); Zunini Yerren, Ernesto Alonzo (Juntos por el Perú)",
         "expediente": "01412-2026-2031-CD",
+        "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1464 (Pedidos de Declaración de necesidad pública o interes nacional): DECLARAR DE INTERÉS NACIONAL LA CREACIÓN DEL DISTRITO DE PORCÓN BAJO EN LA PROVINCIA Y DEPARTAMENTO DE CAJAMARCA.",
+        "d": "21/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1464",
+        "pts": 3,
+        "sumilla": "DECLARAR DE INTERÉS NACIONAL LA CREACIÓN DEL DISTRITO DE PORCÓN BAJO EN LA PROVINCIA Y DEPARTAMENTO DE CAJAMARCA.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Renovación Popular",
+        "autores": "(P)Gonzales Delgado, Gabriel Robertino (Juntos por el Perú); Guevara Ramírez, Jessica Roxana (Juntos por el Perú); Jibaja Ramos, Luis Ángel (Juntos por el Perú); Paredes Navarro, Yenifer Noelia (Juntos por el Perú); Villanueva Calderón, Juan Amílcar (Juntos por el Perú); Zunini Yerren, Ernesto Alonzo (Juntos por el Perú)",
+        "expediente": "01464-2026-2031-CD",
         "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
       }
     ],
@@ -17910,6 +17962,20 @@
         "autores": "(P)Espinoza Huillca, Edwin (Partido del Buen Gobierno); (P)Alayza Maccera, Rossana Herminia (Partido del Buen Gobierno); (P)Benítez Barrionuevo, Jessica (Partido del Buen Gobierno); (P)Castrejon Fernandez, Segundo Juan (Partido del Buen Gobierno); (P)Duarte Patiño de Pezet, Carmen Georgina (Partido del Buen Gobierno); (P)Fernandez Nina, Nery Rodolfo (Partido del Buen Gobierno); (P)Gonzales Polar, Édgar Dember (Partido del Buen Gobierno); (P)Llaque Linares, Nora María (Partido del Buen Gobierno); (P)Prado Vallejos, Lila Marianela (Partido del Buen Gobierno); (P)Aguirre Ramos, Marlon Alberto (Juntos por el Perú); (P)Ambrosio Domínguez, Yuli Liliana (Juntos por el Perú); (P)Avendaño Vilca, Giannina Iris (Juntos por el Perú); (P)Chipana Condori, Graciela (Juntos por el Perú); (P)Fernández González, Svieta Valia (Juntos por el Perú); (P)Flores Valdizan, Marco Antonio (Juntos por el Perú); (P)Guillén Valencia, Héctor (Juntos por el Perú); (P)Holguín Aguirre, James Arturo (Juntos por el Perú); (P)Isla Rojas, Azucena (Juntos por el Perú); (P)Jibaja Ramos, Luis Ángel (Juntos por el Perú); (P)Lavado Valdivia, Marino Teófilo (Juntos por el Perú); (P)Manay Pillaca, Alejandro José (Juntos por el Perú); (P)Palomino Casavilca, Catherin Norma (Juntos por el Perú); (P)Palomino Pacheco, Amalia Emilia (Juntos por el Perú); (P)Paredes Navarro, Yenifer Noelia (Juntos por el Perú); (P)Peña Córdova, Olver (Juntos por el Perú); (P)Pérez Alccahuaman, Jesús (Juntos por el Perú); (P)Pérez Mallqui, Julián Luis (Juntos por el Perú); (P)Poma Huamani, Haydee Celinda (Juntos por el Perú); (P)Soto Ferrari, Luz Mérida (Juntos por el Perú); (P)Tapullima Insapillo, Jacqueline Viviana (Juntos por el Perú); (P)Tito Rojas, César Hugo (Juntos por el Perú); (P)Varas Seguin, Daniel Jefferson (Juntos por el Perú); (P)Villanueva Calderón, Juan Amílcar (Juntos por el Perú); (P)Zunini Yerren, Ernesto Alonzo (Juntos por el Perú); (P)Condori Flores, Remigio (Juntos por el Perú); (P)Cabrera Nieto, Juan César (Partido Cívico Obras); (P)Camargo Porta, Raúl Jesús (Partido Cívico Obras); (P)López Letona, Heber (Partido Cívico Obras); (P)Masco Cáceres, Luis Aurelio (Partido Cívico Obras); (P)Piñán Mamani, Víctor Eduardo (Partido Cívico Obras); (P)Peralta Jorpa, Máximo (Partido Cívico Obras); (P)Colchado Huamani, Harvey Julio (Ahora Nación); (P)Holguín Loaiza, César Augusto (Ahora Nación); (P)Huilca Flores, Indira Isabel (Ahora Nación); (P)Meneses Crispin, Ángel Renato (Ahora Nación); (P)Muedas Balbiese, César Augusto (Ahora Nación); (P)Sonco Villanueva, Helard Bladimir (Ahora Nación)",
         "expediente": "01259-2026-2031-CD",
         "subtipo": "Censura al Consejo de Ministros o a Ministros"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1464 (Pedidos de Declaración de necesidad pública o interes nacional): DECLARAR DE INTERÉS NACIONAL LA CREACIÓN DEL DISTRITO DE PORCÓN BAJO EN LA PROVINCIA Y DEPARTAMENTO DE CAJAMARCA.",
+        "d": "21/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1464",
+        "pts": 3,
+        "sumilla": "DECLARAR DE INTERÉS NACIONAL LA CREACIÓN DEL DISTRITO DE PORCÓN BAJO EN LA PROVINCIA Y DEPARTAMENTO DE CAJAMARCA.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Renovación Popular",
+        "autores": "(P)Gonzales Delgado, Gabriel Robertino (Juntos por el Perú); Guevara Ramírez, Jessica Roxana (Juntos por el Perú); Jibaja Ramos, Luis Ángel (Juntos por el Perú); Paredes Navarro, Yenifer Noelia (Juntos por el Perú); Villanueva Calderón, Juan Amílcar (Juntos por el Perú); Zunini Yerren, Ernesto Alonzo (Juntos por el Perú)",
+        "expediente": "01464-2026-2031-CD",
+        "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
       }
     ],
     "Rossana Herminia Alayza Maccera": [
@@ -19110,6 +19176,20 @@
         "autores": "(P)Espinoza Huillca, Edwin (Partido del Buen Gobierno); (P)Alayza Maccera, Rossana Herminia (Partido del Buen Gobierno); (P)Benítez Barrionuevo, Jessica (Partido del Buen Gobierno); (P)Castrejon Fernandez, Segundo Juan (Partido del Buen Gobierno); (P)Duarte Patiño de Pezet, Carmen Georgina (Partido del Buen Gobierno); (P)Fernandez Nina, Nery Rodolfo (Partido del Buen Gobierno); (P)Gonzales Polar, Édgar Dember (Partido del Buen Gobierno); (P)Llaque Linares, Nora María (Partido del Buen Gobierno); (P)Prado Vallejos, Lila Marianela (Partido del Buen Gobierno); (P)Aguirre Ramos, Marlon Alberto (Juntos por el Perú); (P)Ambrosio Domínguez, Yuli Liliana (Juntos por el Perú); (P)Avendaño Vilca, Giannina Iris (Juntos por el Perú); (P)Chipana Condori, Graciela (Juntos por el Perú); (P)Fernández González, Svieta Valia (Juntos por el Perú); (P)Flores Valdizan, Marco Antonio (Juntos por el Perú); (P)Guillén Valencia, Héctor (Juntos por el Perú); (P)Holguín Aguirre, James Arturo (Juntos por el Perú); (P)Isla Rojas, Azucena (Juntos por el Perú); (P)Jibaja Ramos, Luis Ángel (Juntos por el Perú); (P)Lavado Valdivia, Marino Teófilo (Juntos por el Perú); (P)Manay Pillaca, Alejandro José (Juntos por el Perú); (P)Palomino Casavilca, Catherin Norma (Juntos por el Perú); (P)Palomino Pacheco, Amalia Emilia (Juntos por el Perú); (P)Paredes Navarro, Yenifer Noelia (Juntos por el Perú); (P)Peña Córdova, Olver (Juntos por el Perú); (P)Pérez Alccahuaman, Jesús (Juntos por el Perú); (P)Pérez Mallqui, Julián Luis (Juntos por el Perú); (P)Poma Huamani, Haydee Celinda (Juntos por el Perú); (P)Soto Ferrari, Luz Mérida (Juntos por el Perú); (P)Tapullima Insapillo, Jacqueline Viviana (Juntos por el Perú); (P)Tito Rojas, César Hugo (Juntos por el Perú); (P)Varas Seguin, Daniel Jefferson (Juntos por el Perú); (P)Villanueva Calderón, Juan Amílcar (Juntos por el Perú); (P)Zunini Yerren, Ernesto Alonzo (Juntos por el Perú); (P)Condori Flores, Remigio (Juntos por el Perú); (P)Cabrera Nieto, Juan César (Partido Cívico Obras); (P)Camargo Porta, Raúl Jesús (Partido Cívico Obras); (P)López Letona, Heber (Partido Cívico Obras); (P)Masco Cáceres, Luis Aurelio (Partido Cívico Obras); (P)Piñán Mamani, Víctor Eduardo (Partido Cívico Obras); (P)Peralta Jorpa, Máximo (Partido Cívico Obras); (P)Colchado Huamani, Harvey Julio (Ahora Nación); (P)Holguín Loaiza, César Augusto (Ahora Nación); (P)Huilca Flores, Indira Isabel (Ahora Nación); (P)Meneses Crispin, Ángel Renato (Ahora Nación); (P)Muedas Balbiese, César Augusto (Ahora Nación); (P)Sonco Villanueva, Helard Bladimir (Ahora Nación)",
         "expediente": "01259-2026-2031-CD",
         "subtipo": "Censura al Consejo de Ministros o a Ministros"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1464 (Pedidos de Declaración de necesidad pública o interes nacional): DECLARAR DE INTERÉS NACIONAL LA CREACIÓN DEL DISTRITO DE PORCÓN BAJO EN LA PROVINCIA Y DEPARTAMENTO DE CAJAMARCA.",
+        "d": "21/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1464",
+        "pts": 3,
+        "sumilla": "DECLARAR DE INTERÉS NACIONAL LA CREACIÓN DEL DISTRITO DE PORCÓN BAJO EN LA PROVINCIA Y DEPARTAMENTO DE CAJAMARCA.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Renovación Popular",
+        "autores": "(P)Gonzales Delgado, Gabriel Robertino (Juntos por el Perú); Guevara Ramírez, Jessica Roxana (Juntos por el Perú); Jibaja Ramos, Luis Ángel (Juntos por el Perú); Paredes Navarro, Yenifer Noelia (Juntos por el Perú); Villanueva Calderón, Juan Amílcar (Juntos por el Perú); Zunini Yerren, Ernesto Alonzo (Juntos por el Perú)",
+        "expediente": "01464-2026-2031-CD",
+        "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
       }
     ],
     "Pilar Sulca Castillo": [
@@ -21342,6 +21422,20 @@
         "autores": "(P)Jibaja Ramos, Luis Ángel (Juntos por el Perú)",
         "expediente": "01400-2026-2031-CD",
         "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1464 (Pedidos de Declaración de necesidad pública o interes nacional): DECLARAR DE INTERÉS NACIONAL LA CREACIÓN DEL DISTRITO DE PORCÓN BAJO EN LA PROVINCIA Y DEPARTAMENTO DE CAJAMARCA.",
+        "d": "21/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1464",
+        "pts": 3,
+        "sumilla": "DECLARAR DE INTERÉS NACIONAL LA CREACIÓN DEL DISTRITO DE PORCÓN BAJO EN LA PROVINCIA Y DEPARTAMENTO DE CAJAMARCA.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Renovación Popular",
+        "autores": "(P)Gonzales Delgado, Gabriel Robertino (Juntos por el Perú); Guevara Ramírez, Jessica Roxana (Juntos por el Perú); Jibaja Ramos, Luis Ángel (Juntos por el Perú); Paredes Navarro, Yenifer Noelia (Juntos por el Perú); Villanueva Calderón, Juan Amílcar (Juntos por el Perú); Zunini Yerren, Ernesto Alonzo (Juntos por el Perú)",
+        "expediente": "01464-2026-2031-CD",
+        "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
       }
     ],
     "Karla Melissa Schaefer Cuculiza": [
@@ -24016,6 +24110,20 @@
         "autores": "(P)Hirache Pizarro, Gloria Charito (Partido del Buen Gobierno)",
         "expediente": "01447-2026-2031-CD",
         "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1467 (Mociones de Saludo): EXPRESAR EL SALUDO INSTITUCIONAL Y LA FELICITACIÓN DE LA CÁMARA DE DIPUTADOS DEL CONGRESO DE LA REPÚBLICA A LA POBLACIÓN...",
+        "d": "21/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1467",
+        "pts": 3,
+        "sumilla": "EXPRESAR EL SALUDO INSTITUCIONAL Y LA FELICITACIÓN DE LA CÁMARA DE DIPUTADOS DEL CONGRESO DE LA REPÚBLICA A LA POBLACIÓN DEL DISTRITO DE CHICHAS, PROVINCIA DE CONDESUYOS, DEPARTAMENTO DE AREQUIPA, CON OCASIÓN DEL CENTÉSIMO SEPTUAGÉSIMO ANIVERSARIO DE SU CREACIÓN POLÍTICA, QUE SE CONMEMORA EL 2 DE ENERO DE 2027, HACIENDO EXTENSIVO ESTE SALUDO A SUS CENTROS POBLADOS, COMUNIDADES Y ORGANIZACIONES.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Partido del Buen Gobierno",
+        "autores": "(P)Hirache Pizarro, Gloria Charito (Partido del Buen Gobierno)",
+        "expediente": "01467-2026-2031-CD",
+        "subtipo": "Mociones de Saludo"
       }
     ],
     "Carmela Paucara Paxi": [
@@ -24686,6 +24794,20 @@
         "tipo": "Noticia Oficial",
         "url": "https://comunicaciones.congreso.gob.pe/noticias/diputado-gabriel-gonzales-presidira-comision-especial-de-fiscalizacion-de-recursos-ante-el-fenomeno-el-nino/",
         "pts": 2
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1464 (Pedidos de Declaración de necesidad pública o interes nacional): DECLARAR DE INTERÉS NACIONAL LA CREACIÓN DEL DISTRITO DE PORCÓN BAJO EN LA PROVINCIA Y DEPARTAMENTO DE CAJAMARCA.",
+        "d": "21/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1464",
+        "pts": 3,
+        "sumilla": "DECLARAR DE INTERÉS NACIONAL LA CREACIÓN DEL DISTRITO DE PORCÓN BAJO EN LA PROVINCIA Y DEPARTAMENTO DE CAJAMARCA.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Renovación Popular",
+        "autores": "(P)Gonzales Delgado, Gabriel Robertino (Juntos por el Perú); Guevara Ramírez, Jessica Roxana (Juntos por el Perú); Jibaja Ramos, Luis Ángel (Juntos por el Perú); Paredes Navarro, Yenifer Noelia (Juntos por el Perú); Villanueva Calderón, Juan Amílcar (Juntos por el Perú); Zunini Yerren, Ernesto Alonzo (Juntos por el Perú)",
+        "expediente": "01464-2026-2031-CD",
+        "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
       }
     ],
     "Martha Lupe Moyano Delgado": [
@@ -32807,6 +32929,20 @@
         "grupo": "Partido Cívico Obras",
         "autores": "(P)Yataco Torrealva, José Ricardo (Partido Cívico Obras)",
         "expediente": "01460-2026-2031-CD",
+        "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1465 (Mociones de Saludo): EXPRESAR SU MÁS CÁLIDO Y FRATERNO SALUDO INSTITUCIONAL A LA PROVINCIA DE PALPA, DEPARTAMENTO DE ICA, AL CONMEMORARSE EST...",
+        "d": "21/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1465",
+        "pts": 3,
+        "sumilla": "EXPRESAR SU MÁS CÁLIDO Y FRATERNO SALUDO INSTITUCIONAL A LA PROVINCIA DE PALPA, DEPARTAMENTO DE ICA, AL CONMEMORARSE ESTE 27 DE DICIEMBRE DE 2026 SU 63.º ANIVERSARIO DE CREACIÓN POLÍTICA, HACIENDO VOTOS POR SU CONTINUO DESARROLLO ECONÓMICO, SOCIAL Y CULTURAL.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Partido Cívico Obras",
+        "autores": "(P)Yataco Torrealva, José Ricardo (Partido Cívico Obras)",
+        "expediente": "01465-2026-2031-CD",
         "subtipo": "Mociones de Saludo"
       }
     ],
