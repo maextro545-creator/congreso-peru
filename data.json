@@ -1597,6 +1597,12 @@
   },
   "senado_news": [
     {
+      "title": "Senador José Castillo Terrones organiza mesa de trabajo para abordar el acceso a servicios públicos en San Juan de Lurigancho",
+      "source": "Portal del Congreso",
+      "date": "21 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/senador-jose-castillo-terrones-organiza-mesa-de-trabajo-para-abordar-el-acceso-a-servicios-publicos-en-san-juan-de-lurigancho/"
+    },
+    {
       "title": "Comisión Permanente se reunirá este martes 22 para debatir diversos dictámenes",
       "source": "Portal del Congreso",
       "date": "21 Dic 2026",
@@ -1613,15 +1619,15 @@
       "source": "Portal del Congreso",
       "date": "19 Dic 2026",
       "url": "https://comunicaciones.congreso.gob.pe/noticias/miguel-torres-continuamos-trabajando-junto-al-ejecutivo-para-prevenir-los-efectos-del-fenomeno-el-nino/"
-    },
-    {
-      "title": "Presidente del Congreso participó en la promulgación de la Ley de la Pequeña Minería y Minería Artesanal – MAPE",
-      "source": "Portal del Congreso",
-      "date": "18 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/presidente-del-congreso-participo-en-la-promulgacion-de-la-ley-de-la-pequena-mineria-y-mineria-artesanal-mape/"
     }
   ],
   "diputados_news": [
+    {
+      "title": "Analizan barreras para el acceso y la cobertura legal de la reconstrucción mamaria en el país",
+      "source": "Portal del Congreso",
+      "date": "21 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/analizan-barreras-para-el-acceso-y-la-cobertura-legal-de-la-reconstruccion-mamaria-en-el-pais/"
+    },
     {
       "title": "Diputado Leo De Paz promovió foro nacional para abordar la problemática de los colegios profesionales",
       "source": "Portal del Congreso",
@@ -1657,12 +1663,6 @@
       "source": "Portal del Congreso",
       "date": "18 Dic 2026",
       "url": "https://comunicaciones.congreso.gob.pe/noticias/convocan-al-pleno-para-este-lunes-21-por-informe-de-etica-sobre-caso-de-heber-lopez/"
-    },
-    {
-      "title": "Diputada Gladys Andrade organiza mesa de trabajo para evaluar el impacto del fenómeno El Niño en el sector agrario de Cañete",
-      "source": "Portal del Congreso",
-      "date": "18 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/diputada-gladys-andrade-organiza-mesa-de-trabajo-para-evaluar-el-impacto-del-fenomeno-el-nino-en-el-sector-agrario-de-canete/"
     }
   ],
   "events_override": {
@@ -10308,6 +10308,14 @@
         "autores": "(P)Castillo Terrones, José Mercedes (Juntos por el Perú)",
         "expediente": "00205-2026-2031-S",
         "subtipo": "MOCIÓN DE SALUDO"
+      },
+      {
+        "t": "📰",
+        "a": "Mención en noticia oficial: Senador José Castillo Terrones organiza mesa de trabajo para abordar el acceso a servicios públicos en San Juan de Lurigancho",
+        "d": "21/12/2026",
+        "tipo": "Noticia Oficial",
+        "url": "https://comunicaciones.congreso.gob.pe/noticias/senador-jose-castillo-terrones-organiza-mesa-de-trabajo-para-abordar-el-acceso-a-servicios-publicos-en-san-juan-de-lurigancho/",
+        "pts": 2
       }
     ],
     "Saul Andrés Armacanqui Morales": [
@@ -18704,6 +18712,20 @@
         "autores": "(P)Espinoza Huillca, Edwin (Partido del Buen Gobierno); (P)Alayza Maccera, Rossana Herminia (Partido del Buen Gobierno); (P)Benítez Barrionuevo, Jessica (Partido del Buen Gobierno); (P)Castrejon Fernandez, Segundo Juan (Partido del Buen Gobierno); (P)Duarte Patiño de Pezet, Carmen Georgina (Partido del Buen Gobierno); (P)Fernandez Nina, Nery Rodolfo (Partido del Buen Gobierno); (P)Gonzales Polar, Édgar Dember (Partido del Buen Gobierno); (P)Llaque Linares, Nora María (Partido del Buen Gobierno); (P)Prado Vallejos, Lila Marianela (Partido del Buen Gobierno); (P)Aguirre Ramos, Marlon Alberto (Juntos por el Perú); (P)Ambrosio Domínguez, Yuli Liliana (Juntos por el Perú); (P)Avendaño Vilca, Giannina Iris (Juntos por el Perú); (P)Chipana Condori, Graciela (Juntos por el Perú); (P)Fernández González, Svieta Valia (Juntos por el Perú); (P)Flores Valdizan, Marco Antonio (Juntos por el Perú); (P)Guillén Valencia, Héctor (Juntos por el Perú); (P)Holguín Aguirre, James Arturo (Juntos por el Perú); (P)Isla Rojas, Azucena (Juntos por el Perú); (P)Jibaja Ramos, Luis Ángel (Juntos por el Perú); (P)Lavado Valdivia, Marino Teófilo (Juntos por el Perú); (P)Manay Pillaca, Alejandro José (Juntos por el Perú); (P)Palomino Casavilca, Catherin Norma (Juntos por el Perú); (P)Palomino Pacheco, Amalia Emilia (Juntos por el Perú); (P)Paredes Navarro, Yenifer Noelia (Juntos por el Perú); (P)Peña Córdova, Olver (Juntos por el Perú); (P)Pérez Alccahuaman, Jesús (Juntos por el Perú); (P)Pérez Mallqui, Julián Luis (Juntos por el Perú); (P)Poma Huamani, Haydee Celinda (Juntos por el Perú); (P)Soto Ferrari, Luz Mérida (Juntos por el Perú); (P)Tapullima Insapillo, Jacqueline Viviana (Juntos por el Perú); (P)Tito Rojas, César Hugo (Juntos por el Perú); (P)Varas Seguin, Daniel Jefferson (Juntos por el Perú); (P)Villanueva Calderón, Juan Amílcar (Juntos por el Perú); (P)Zunini Yerren, Ernesto Alonzo (Juntos por el Perú); (P)Condori Flores, Remigio (Juntos por el Perú); (P)Cabrera Nieto, Juan César (Partido Cívico Obras); (P)Camargo Porta, Raúl Jesús (Partido Cívico Obras); (P)López Letona, Heber (Partido Cívico Obras); (P)Masco Cáceres, Luis Aurelio (Partido Cívico Obras); (P)Piñán Mamani, Víctor Eduardo (Partido Cívico Obras); (P)Peralta Jorpa, Máximo (Partido Cívico Obras); (P)Colchado Huamani, Harvey Julio (Ahora Nación); (P)Holguín Loaiza, César Augusto (Ahora Nación); (P)Huilca Flores, Indira Isabel (Ahora Nación); (P)Meneses Crispin, Ángel Renato (Ahora Nación); (P)Muedas Balbiese, César Augusto (Ahora Nación); (P)Sonco Villanueva, Helard Bladimir (Ahora Nación)",
         "expediente": "01259-2026-2031-CD",
         "subtipo": "Censura al Consejo de Ministros o a Ministros"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1469 (Pedidos de Declaración de necesidad pública o interes nacional): EXPRESAR EL RECONOCIMIENTO Y HOMENAJE DE LA CÁMARA DE DIPUTADOS A LOS PROFESIONALES DE OBSTETRICIA DEL PERÚ, CON OCASIÓN...",
+        "d": "21/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1469",
+        "pts": 3,
+        "sumilla": "EXPRESAR EL RECONOCIMIENTO Y HOMENAJE DE LA CÁMARA DE DIPUTADOS A LOS PROFESIONALES DE OBSTETRICIA DEL PERÚ, CON OCASIÓN DEL BICENTENARIO DE LA CREACIÓN DE LA CASA DE MATERNIDAD Y ESCUELA DE PARTOS, CUYO DECRETO FUNDACIONAL DATA EL 10 DE OCTUBRE DE 1826, DESTACANDO SU CONTRIBUCIÓN HISTÓRICA A LA SALUD PÚBLICA Y A LA PROTECCIÓN DE LAS MUJERES Y LOS RECIÉN NACIDOS.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Partido del Buen Gobierno",
+        "autores": "(P)Gonzales Polar, Édgar Dember (Partido del Buen Gobierno); Fernandez Nina, Nery Rodolfo (Partido del Buen Gobierno)",
+        "expediente": "01469-2026-2031-CD",
+        "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
       }
     ],
     "Nora María Llaque Linares": [
@@ -32943,6 +32965,20 @@
         "grupo": "Partido Cívico Obras",
         "autores": "(P)Yataco Torrealva, José Ricardo (Partido Cívico Obras)",
         "expediente": "01465-2026-2031-CD",
+        "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1468 (Mociones de Saludo): EXPRESAR SU MÁS CÁLIDO SALUDO, FELICITACIÓN Y RECONOCIMIENTO AL DISTRITO DE LA TINGUIÑA, PROVINCIA Y DEPARTAMENTO DE ICA...",
+        "d": "21/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1468",
+        "pts": 3,
+        "sumilla": "EXPRESAR SU MÁS CÁLIDO SALUDO, FELICITACIÓN Y RECONOCIMIENTO AL DISTRITO DE LA TINGUIÑA, PROVINCIA Y DEPARTAMENTO DE ICA, CON MOTIVO DE CELEBRARSE EL 28 DE DICIEMBRE DE 2026 SU 65.º ANIVERSARIO DE CREACIÓN POLÍTICA.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Partido Cívico Obras",
+        "autores": "(P)Yataco Torrealva, José Ricardo (Partido Cívico Obras)",
+        "expediente": "01468-2026-2031-CD",
         "subtipo": "Mociones de Saludo"
       }
     ],
