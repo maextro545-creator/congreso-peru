@@ -1597,6 +1597,30 @@
   },
   "senado_news": [
     {
+      "title": "Comisión de Ética del senado amplía plazo para presentar informe de calificación de denuncia contra senadora Ticona",
+      "source": "Portal del Congreso",
+      "date": "22 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-etica-del-senado-amplia-plazo-para-presentar-informe-de-calificacion-de-denuncia-contra-senadora-ticona/"
+    },
+    {
+      "title": "Comisión de Justicia: Cadena perpetua para extorsionadores de transportistas y límites a la prescripción de la acción penal",
+      "source": "Portal del Congreso",
+      "date": "22 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-justicia-cadena-perpetua-para-extorsionadores-de-transportistas-y-limites-a-la-prescripcion-de-la-accion-penal/"
+    },
+    {
+      "title": "Comisión Especial de Apoyo Integral al Niño y Adolescente aprueba plan de trabajo enfocado en riesgos por El Niño",
+      "source": "Portal del Congreso",
+      "date": "22 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-especial-de-apoyo-integral-al-nino-y-adolescente-aprueba-plan-de-trabajo-enfocado-en-riesgos-por-el-nino/"
+    },
+    {
+      "title": "Cuatro dictámenes a favor del desarrollo territorial y el uso responsable de los recursos",
+      "source": "Portal del Congreso",
+      "date": "22 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/cuatro-dictamenes-a-favor-del-desarrollo-territorial-y-el-uso-responsable-de-los-recursos/"
+    },
+    {
       "title": "Garantizan continuidad de la cadena logística y facilitan el cabotaje marítimo en situaciones de emergencia",
       "source": "Portal del Congreso",
       "date": "22 Dic 2026",
@@ -1613,45 +1637,39 @@
       "source": "Portal del Congreso",
       "date": "22 Dic 2026",
       "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-permanente-aprueba-dictamen-que-promueve-la-entrega-voluntaria-de-armas-ilegales/"
-    },
-    {
-      "title": "Aprueban propuesta de ley que autoriza el aumento de la cuota del Perú en el FMI",
-      "source": "Portal del Congreso",
-      "date": "22 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/aprueban-propuesta-de-ley-que-autoriza-el-aumento-de-la-cuota-del-peru-en-el-fmi/"
-    },
-    {
-      "title": "Aprueban dictamen que establece disposición de capacidad fiscal suficiente para atender efectos del FEN",
-      "source": "Portal del Congreso",
-      "date": "22 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/aprueban-dictamen-que-establece-disposicion-de-capacidad-fiscal-suficiente-para-atender-efectos-del-fen/"
-    },
-    {
-      "title": "Comisión Permanente aprueba dictamen que modifica Ley de Impuesto a la Renta",
-      "source": "Portal del Congreso",
-      "date": "22 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-permanente-aprueba-dictamen-que-modifica-ley-de-impuesto-a-la-renta/"
-    },
-    {
-      "title": "Presidente del Congreso aclara: “Senadores y diputados no tienen vacaciones”",
-      "source": "Portal del Congreso",
-      "date": "22 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/presidente-del-congreso-aclara-senadores-y-diputados-no-tienen-vacaciones/"
-    },
-    {
-      "title": "Miguel Torres: “La bicameralidad ya está dando frutos en favor de todo el Perú”",
-      "source": "Portal del Congreso",
-      "date": "22 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/miguel-torres-la-bicameralidad-ya-esta-dando-frutos-en-favor-de-todo-el-peru/"
-    },
-    {
-      "title": "Senador José Castillo Terrones organiza mesa de trabajo para abordar el acceso a servicios públicos en San Juan de Lurigancho",
-      "source": "Portal del Congreso",
-      "date": "21 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/senador-jose-castillo-terrones-organiza-mesa-de-trabajo-para-abordar-el-acceso-a-servicios-publicos-en-san-juan-de-lurigancho/"
     }
   ],
   "diputados_news": [
+    {
+      "title": "Diputada Paola Martínez promovió Concurso Nacional de Oratoria que convocó a 600 participantes de todo el país",
+      "source": "Portal del Congreso",
+      "date": "22 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/diputada-paola-martinez-promovio-concurso-nacional-de-oratoria-que-convoco-a-600-participantes-de-todo-el-pais/"
+    },
+    {
+      "title": "Comisión de Defensa Nacional de la Cámara de Diputados aprobó 9 dictámenes sobre seguridad y orden interno",
+      "source": "Portal del Congreso",
+      "date": "22 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-defensa-nacional-de-la-camara-de-diputados-aprobo-9-dictamenes-sobre-seguridad-y-orden-interno/"
+    },
+    {
+      "title": "Comisión de Justicia: Cadena perpetua para extorsionadores de transportistas y límites a la prescripción de la acción penal",
+      "source": "Portal del Congreso",
+      "date": "22 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-justicia-cadena-perpetua-para-extorsionadores-de-transportistas-y-limites-a-la-prescripcion-de-la-accion-penal/"
+    },
+    {
+      "title": "Diputado Freshman Buitrón exhorta a pescadores a realizar una pesca responsable ante la veda del tiburón zorro pelágico",
+      "source": "Portal del Congreso",
+      "date": "22 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/diputado-freshman-buitron-exhorta-a-pescadores-a-realizar-una-pesca-responsable-ante-la-veda-del-tiburon-zorro-pelagico/"
+    },
+    {
+      "title": "Comisión Especial de Apoyo Integral al Niño y Adolescente aprueba plan de trabajo enfocado en riesgos por El Niño",
+      "source": "Portal del Congreso",
+      "date": "22 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-especial-de-apoyo-integral-al-nino-y-adolescente-aprueba-plan-de-trabajo-enfocado-en-riesgos-por-el-nino/"
+    },
     {
       "title": "Cuatro dictámenes a favor del desarrollo territorial y el uso responsable de los recursos",
       "source": "Portal del Congreso",
@@ -1669,30 +1687,6 @@
       "source": "Portal del Congreso",
       "date": "22 Dic 2026",
       "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-permanente-aprueba-dictamen-que-promueve-la-entrega-voluntaria-de-armas-ilegales/"
-    },
-    {
-      "title": "Aprueban propuesta de ley que autoriza el aumento de la cuota del Perú en el FMI",
-      "source": "Portal del Congreso",
-      "date": "22 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/aprueban-propuesta-de-ley-que-autoriza-el-aumento-de-la-cuota-del-peru-en-el-fmi/"
-    },
-    {
-      "title": "Aprueban dictamen que establece disposición de capacidad fiscal suficiente para atender efectos del FEN",
-      "source": "Portal del Congreso",
-      "date": "22 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/aprueban-dictamen-que-establece-disposicion-de-capacidad-fiscal-suficiente-para-atender-efectos-del-fen/"
-    },
-    {
-      "title": "Comisión Permanente aprueba dictamen que modifica Ley de Impuesto a la Renta",
-      "source": "Portal del Congreso",
-      "date": "22 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-permanente-aprueba-dictamen-que-modifica-ley-de-impuesto-a-la-renta/"
-    },
-    {
-      "title": "Presidente del Congreso aclara: “Senadores y diputados no tienen vacaciones”",
-      "source": "Portal del Congreso",
-      "date": "22 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/presidente-del-congreso-aclara-senadores-y-diputados-no-tienen-vacaciones/"
     }
   ],
   "events_override": {
@@ -13972,6 +13966,48 @@
         "tipo": "Noticia Oficial",
         "url": "https://comunicaciones.congreso.gob.pe/noticias/diputado-leo-de-paz-promovio-foro-nacional-para-abordar-la-problematica-de-los-colegios-profesionales/",
         "pts": 2
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1478 (Mociones de Saludo): EXPRESAR EL SALUDO, LA FELICITACIÓN Y EL RECONOCIMIENTO INSTITUCIONAL DE LA CÁMARA DE DIPUTADOS DEL CONGRESO DE LA REPÚB...",
+        "d": "22/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1478",
+        "pts": 3,
+        "sumilla": "EXPRESAR EL SALUDO, LA FELICITACIÓN Y EL RECONOCIMIENTO INSTITUCIONAL DE LA CÁMARA DE DIPUTADOS DEL CONGRESO DE LA REPÚBLICA AL DISTRITO DE COMAS, PROVINCIA Y DEPARTAMENTO DE LIMA, CON MOTIVO DE CELEBRARSE, EL 12 DE DICIEMBRE DE 2026, EL 65.° ANIVERSARIO DE SU CREACIÓN POLÍTICA.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Renovación Popular",
+        "autores": "(P)De Paz Lancho, Leo Miguel (Renovación Popular)",
+        "expediente": "01478-2026-2031-CD",
+        "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1476 (Mociones de Saludo): EXPRESAR EL SALUDO, LA FELICITACIÓN Y EL RECONOCIMIENTO INSTITUCIONAL DE LA CÁMARA DE DIPUTADOS DEL CONGRESO DE LA REPÚB...",
+        "d": "22/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1476",
+        "pts": 3,
+        "sumilla": "EXPRESAR EL SALUDO, LA FELICITACIÓN Y EL RECONOCIMIENTO INSTITUCIONAL DE LA CÁMARA DE DIPUTADOS DEL CONGRESO DE LA REPÚBLICA AL DISTRITO DE JESÚS MARÍA, PROVINCIA Y DEPARTAMENTO DE LIMA, CON MOTIVO DE CELEBRARSE, EL 13 DE DICIEMBRE DE 2026, EL 63.° ANIVERSARIO DE SU CREACIÓN POLÍTICA.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Renovación Popular",
+        "autores": "(P)De Paz Lancho, Leo Miguel (Renovación Popular)",
+        "expediente": "01476-2026-2031-CD",
+        "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1475 (Mociones de Saludo): EXPRESAR EL SALUDO, LA FELICITACIÓN Y EL RECONOCIMIENTO INSTITUCIONAL DE LA CÁMARA DE DIPUTADOS DEL CONGRESO DE LA REPÚB...",
+        "d": "22/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1475",
+        "pts": 3,
+        "sumilla": "EXPRESAR EL SALUDO, LA FELICITACIÓN Y EL RECONOCIMIENTO INSTITUCIONAL DE LA CÁMARA DE DIPUTADOS DEL CONGRESO DE LA REPÚBLICA AL DISTRITO DE VILLA MARÍA DEL TRIUNFO, PROVINCIA Y DEPARTAMENTO DE LIMA, CON MOTIVO DE CELEBRARSE, EL 28 DE DICIEMBRE DE 2026, EL 65.° ANIVERSARIO DE SU CREACIÓN POLÍTICA.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Renovación Popular",
+        "autores": "(P)De Paz Lancho, Leo Miguel (Renovación Popular)",
+        "expediente": "01475-2026-2031-CD",
+        "subtipo": "Mociones de Saludo"
       }
     ],
     "Azucena Isla Rojas": [
@@ -23610,6 +23646,20 @@
         "autores": "(P)Barbarán Reyes, Rosangella Andrea (Fuerza Popular)",
         "expediente": "01424-2026-2031-CD",
         "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1479 (Pedidos de Declaración de necesidad pública o interes nacional): DECLARAR DE NECESIDAD PÚBLICA E INTERÉS NACIONAL LA PREVENCIÓN DE LA CONTAMINACIÓN Y LA RECUPERACIÓN, CONSERVACIÓN Y PRO...",
+        "d": "22/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1479",
+        "pts": 3,
+        "sumilla": "DECLARAR DE NECESIDAD PÚBLICA E INTERÉS NACIONAL LA PREVENCIÓN DE LA CONTAMINACIÓN Y LA RECUPERACIÓN, CONSERVACIÓN Y PROTECCIÓN DEL RÍO ICA Y DEL CANAL DE DERIVACIÓN LA ACHIRANA, EN LOS TRAMOS UBICADOS EN EL DEPARTAMENTO DE ICA, CON ATENCIÓN A LA CALIDAD DEL AGUA, LOS ECOSISTEMAS VINCULADOS Y LA PROTECCIÓN DE LA SALUD DE LA POBLACIÓN, EN CONCORDANCIA CON LA GESTIÓN INTEGRADA DE LOS RECURSOS HÍDRICOS DE LA CUENCA.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Fuerza Popular",
+        "autores": "(P)Zegarra Sánchez, Carlos Alberto (Fuerza Popular); Alegría García, Luis Arturo (Fuerza Popular); Barbarán Reyes, Rosangella Andrea (Fuerza Popular); Castro Grández, Royser (Fuerza Popular); Salas Rivera, Alexander (Fuerza Popular); Takayama Jiménez, Liliana Milagros (Fuerza Popular); Trujillo Zegarra, Gilmer (Fuerza Popular)",
+        "expediente": "01479-2026-2031-CD",
+        "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
       }
     ],
     "Eduardo Enrique Castillo Rivas": [
@@ -24205,6 +24255,20 @@
         "grupo": "Partido del Buen Gobierno",
         "autores": "(P)Hirache Pizarro, Gloria Charito (Partido del Buen Gobierno)",
         "expediente": "01467-2026-2031-CD",
+        "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1477 (Mociones de Saludo): EXPRESAR EL SALUDO INSTITUCIONAL Y LA FELICITACIÓN DE LA CÁMARA DE DIPUTADOS DEL CONGRESO DE LA REPÚBLICA A LA HERMANDAD...",
+        "d": "22/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1477",
+        "pts": 3,
+        "sumilla": "EXPRESAR EL SALUDO INSTITUCIONAL Y LA FELICITACIÓN DE LA CÁMARA DE DIPUTADOS DEL CONGRESO DE LA REPÚBLICA A LA HERMANDAD DE JESÚS NAZARENO DE TIABAYA, REPRESENTADA POR SU PRESIDENTE, SEÑOR JULIO MANUEL VALDIVIA ABRIL, CON OCASIÓN DEL CENTÉSIMO SEGUNDO ANIVERSARIO DE SU FUNDACIÓN, QUE SE CONMEMORA EL 28 DE DICIEMBRE DE 2026. EXTENDER ESTE SALUDO A SUS INTEGRANTES, AGRUPACIONES COLABORADORAS, FAMILIAS DEVOTAS Y A LA POBLACIÓN DEL DISTRITO DE TIABAYA.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Partido del Buen Gobierno",
+        "autores": "(P)Hirache Pizarro, Gloria Charito (Partido del Buen Gobierno)",
+        "expediente": "01477-2026-2031-CD",
         "subtipo": "Mociones de Saludo"
       }
     ],
@@ -29192,6 +29256,20 @@
         "tipo": "Noticia Oficial",
         "url": "https://comunicaciones.congreso.gob.pe/noticias/cuatro-dictamenes-a-favor-del-desarrollo-territorial-y-el-uso-responsable-de-los-recursos/",
         "pts": 2
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1479 (Pedidos de Declaración de necesidad pública o interes nacional): DECLARAR DE NECESIDAD PÚBLICA E INTERÉS NACIONAL LA PREVENCIÓN DE LA CONTAMINACIÓN Y LA RECUPERACIÓN, CONSERVACIÓN Y PRO...",
+        "d": "22/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1479",
+        "pts": 3,
+        "sumilla": "DECLARAR DE NECESIDAD PÚBLICA E INTERÉS NACIONAL LA PREVENCIÓN DE LA CONTAMINACIÓN Y LA RECUPERACIÓN, CONSERVACIÓN Y PROTECCIÓN DEL RÍO ICA Y DEL CANAL DE DERIVACIÓN LA ACHIRANA, EN LOS TRAMOS UBICADOS EN EL DEPARTAMENTO DE ICA, CON ATENCIÓN A LA CALIDAD DEL AGUA, LOS ECOSISTEMAS VINCULADOS Y LA PROTECCIÓN DE LA SALUD DE LA POBLACIÓN, EN CONCORDANCIA CON LA GESTIÓN INTEGRADA DE LOS RECURSOS HÍDRICOS DE LA CUENCA.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Fuerza Popular",
+        "autores": "(P)Zegarra Sánchez, Carlos Alberto (Fuerza Popular); Alegría García, Luis Arturo (Fuerza Popular); Barbarán Reyes, Rosangella Andrea (Fuerza Popular); Castro Grández, Royser (Fuerza Popular); Salas Rivera, Alexander (Fuerza Popular); Takayama Jiménez, Liliana Milagros (Fuerza Popular); Trujillo Zegarra, Gilmer (Fuerza Popular)",
+        "expediente": "01479-2026-2031-CD",
+        "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
       }
     ],
     "Luis Eliseo Quispe Candia": [
@@ -29425,6 +29503,14 @@
         "d": "21/10/2026",
         "tipo": "Noticia Oficial",
         "url": "https://comunicaciones.congreso.gob.pe/noticias/aprueban-iniciativa-para-fortalecer-la-eficiencia-en-la-gestion-del-riesgo-de-desastres/",
+        "pts": 2
+      },
+      {
+        "t": "📰",
+        "a": "Mención en noticia oficial: Diputada Paola Martínez promovió Concurso Nacional de Oratoria que convocó a 600 participantes de todo el país",
+        "d": "22/12/2026",
+        "tipo": "Noticia Oficial",
+        "url": "https://comunicaciones.congreso.gob.pe/noticias/diputada-paola-martinez-promovio-concurso-nacional-de-oratoria-que-convoco-a-600-participantes-de-todo-el-pais/",
         "pts": 2
       }
     ],
@@ -31074,6 +31160,14 @@
         "tipo": "Noticia Oficial",
         "url": "https://comunicaciones.congreso.gob.pe/noticias/senadora-juana-ticona-superviso-infraestructura-del-colegio-de-alto-rendimiento-de-tacna/",
         "pts": 2
+      },
+      {
+        "t": "📰",
+        "a": "Mención en noticia oficial: Comisión de Ética del senado amplía plazo para presentar informe de calificación de denuncia contra senadora Ticona",
+        "d": "22/12/2026",
+        "tipo": "Noticia Oficial",
+        "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-etica-del-senado-amplia-plazo-para-presentar-informe-de-calificacion-de-denuncia-contra-senadora-ticona/",
+        "pts": 2
       }
     ],
     "Juver Nilson Flores Suarez": [
@@ -32334,6 +32428,20 @@
         "autores": "(P)Salas Rivera, Alexander (Fuerza Popular)",
         "expediente": "01436-2026-2031-CD",
         "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1479 (Pedidos de Declaración de necesidad pública o interes nacional): DECLARAR DE NECESIDAD PÚBLICA E INTERÉS NACIONAL LA PREVENCIÓN DE LA CONTAMINACIÓN Y LA RECUPERACIÓN, CONSERVACIÓN Y PRO...",
+        "d": "22/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1479",
+        "pts": 3,
+        "sumilla": "DECLARAR DE NECESIDAD PÚBLICA E INTERÉS NACIONAL LA PREVENCIÓN DE LA CONTAMINACIÓN Y LA RECUPERACIÓN, CONSERVACIÓN Y PROTECCIÓN DEL RÍO ICA Y DEL CANAL DE DERIVACIÓN LA ACHIRANA, EN LOS TRAMOS UBICADOS EN EL DEPARTAMENTO DE ICA, CON ATENCIÓN A LA CALIDAD DEL AGUA, LOS ECOSISTEMAS VINCULADOS Y LA PROTECCIÓN DE LA SALUD DE LA POBLACIÓN, EN CONCORDANCIA CON LA GESTIÓN INTEGRADA DE LOS RECURSOS HÍDRICOS DE LA CUENCA.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Fuerza Popular",
+        "autores": "(P)Zegarra Sánchez, Carlos Alberto (Fuerza Popular); Alegría García, Luis Arturo (Fuerza Popular); Barbarán Reyes, Rosangella Andrea (Fuerza Popular); Castro Grández, Royser (Fuerza Popular); Salas Rivera, Alexander (Fuerza Popular); Takayama Jiménez, Liliana Milagros (Fuerza Popular); Trujillo Zegarra, Gilmer (Fuerza Popular)",
+        "expediente": "01479-2026-2031-CD",
+        "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
       }
     ],
     "Romina Alejandra Uribe Saenz": [
@@ -32612,6 +32720,20 @@
         "autores": "(P)Zegarra Sánchez, Carlos Alberto (Fuerza Popular)",
         "expediente": "00646-2026-2031-CD",
         "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1479 (Pedidos de Declaración de necesidad pública o interes nacional): DECLARAR DE NECESIDAD PÚBLICA E INTERÉS NACIONAL LA PREVENCIÓN DE LA CONTAMINACIÓN Y LA RECUPERACIÓN, CONSERVACIÓN Y PRO...",
+        "d": "22/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1479",
+        "pts": 3,
+        "sumilla": "DECLARAR DE NECESIDAD PÚBLICA E INTERÉS NACIONAL LA PREVENCIÓN DE LA CONTAMINACIÓN Y LA RECUPERACIÓN, CONSERVACIÓN Y PROTECCIÓN DEL RÍO ICA Y DEL CANAL DE DERIVACIÓN LA ACHIRANA, EN LOS TRAMOS UBICADOS EN EL DEPARTAMENTO DE ICA, CON ATENCIÓN A LA CALIDAD DEL AGUA, LOS ECOSISTEMAS VINCULADOS Y LA PROTECCIÓN DE LA SALUD DE LA POBLACIÓN, EN CONCORDANCIA CON LA GESTIÓN INTEGRADA DE LOS RECURSOS HÍDRICOS DE LA CUENCA.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Fuerza Popular",
+        "autores": "(P)Zegarra Sánchez, Carlos Alberto (Fuerza Popular); Alegría García, Luis Arturo (Fuerza Popular); Barbarán Reyes, Rosangella Andrea (Fuerza Popular); Castro Grández, Royser (Fuerza Popular); Salas Rivera, Alexander (Fuerza Popular); Takayama Jiménez, Liliana Milagros (Fuerza Popular); Trujillo Zegarra, Gilmer (Fuerza Popular)",
+        "expediente": "01479-2026-2031-CD",
+        "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
       }
     ],
     "José Ricardo Yataco Torrealva": [
@@ -34280,6 +34402,20 @@
         "autores": "(P)Trujillo Zegarra, Gilmer (Fuerza Popular)",
         "expediente": "01096-2026-2031-CD",
         "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1479 (Pedidos de Declaración de necesidad pública o interes nacional): DECLARAR DE NECESIDAD PÚBLICA E INTERÉS NACIONAL LA PREVENCIÓN DE LA CONTAMINACIÓN Y LA RECUPERACIÓN, CONSERVACIÓN Y PRO...",
+        "d": "22/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1479",
+        "pts": 3,
+        "sumilla": "DECLARAR DE NECESIDAD PÚBLICA E INTERÉS NACIONAL LA PREVENCIÓN DE LA CONTAMINACIÓN Y LA RECUPERACIÓN, CONSERVACIÓN Y PROTECCIÓN DEL RÍO ICA Y DEL CANAL DE DERIVACIÓN LA ACHIRANA, EN LOS TRAMOS UBICADOS EN EL DEPARTAMENTO DE ICA, CON ATENCIÓN A LA CALIDAD DEL AGUA, LOS ECOSISTEMAS VINCULADOS Y LA PROTECCIÓN DE LA SALUD DE LA POBLACIÓN, EN CONCORDANCIA CON LA GESTIÓN INTEGRADA DE LOS RECURSOS HÍDRICOS DE LA CUENCA.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Fuerza Popular",
+        "autores": "(P)Zegarra Sánchez, Carlos Alberto (Fuerza Popular); Alegría García, Luis Arturo (Fuerza Popular); Barbarán Reyes, Rosangella Andrea (Fuerza Popular); Castro Grández, Royser (Fuerza Popular); Salas Rivera, Alexander (Fuerza Popular); Takayama Jiménez, Liliana Milagros (Fuerza Popular); Trujillo Zegarra, Gilmer (Fuerza Popular)",
+        "expediente": "01479-2026-2031-CD",
+        "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
       }
     ],
     "Yuli Liliana Ambrosio Dominguez": [
