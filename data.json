@@ -1597,72 +1597,102 @@
   },
   "senado_news": [
     {
+      "title": "Garantizan continuidad de la cadena logística y facilitan el cabotaje marítimo en situaciones de emergencia",
+      "source": "Portal del Congreso",
+      "date": "22 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/garantizan-continuidad-de-la-cadena-logistica-y-facilitan-el-cabotaje-maritimo-en-situaciones-de-emergencia/"
+    },
+    {
+      "title": "Propuesta referida a la prescripción de la acción penal pasa a la Comisión de Constitución del Senado",
+      "source": "Portal del Congreso",
+      "date": "22 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/propuesta-referida-a-la-prescripcion-de-la-accion-penal-pasa-a-la-comision-de-constitucion-del-senado/"
+    },
+    {
+      "title": "Comisión Permanente aprueba dictamen que promueve la entrega voluntaria de armas ilegales",
+      "source": "Portal del Congreso",
+      "date": "22 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-permanente-aprueba-dictamen-que-promueve-la-entrega-voluntaria-de-armas-ilegales/"
+    },
+    {
+      "title": "Aprueban propuesta de ley que autoriza el aumento de la cuota del Perú en el FMI",
+      "source": "Portal del Congreso",
+      "date": "22 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/aprueban-propuesta-de-ley-que-autoriza-el-aumento-de-la-cuota-del-peru-en-el-fmi/"
+    },
+    {
+      "title": "Aprueban dictamen que establece disposición de capacidad fiscal suficiente para atender efectos del FEN",
+      "source": "Portal del Congreso",
+      "date": "22 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/aprueban-dictamen-que-establece-disposicion-de-capacidad-fiscal-suficiente-para-atender-efectos-del-fen/"
+    },
+    {
+      "title": "Comisión Permanente aprueba dictamen que modifica Ley de Impuesto a la Renta",
+      "source": "Portal del Congreso",
+      "date": "22 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-permanente-aprueba-dictamen-que-modifica-ley-de-impuesto-a-la-renta/"
+    },
+    {
+      "title": "Presidente del Congreso aclara: “Senadores y diputados no tienen vacaciones”",
+      "source": "Portal del Congreso",
+      "date": "22 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/presidente-del-congreso-aclara-senadores-y-diputados-no-tienen-vacaciones/"
+    },
+    {
+      "title": "Miguel Torres: “La bicameralidad ya está dando frutos en favor de todo el Perú”",
+      "source": "Portal del Congreso",
+      "date": "22 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/miguel-torres-la-bicameralidad-ya-esta-dando-frutos-en-favor-de-todo-el-peru/"
+    },
+    {
       "title": "Senador José Castillo Terrones organiza mesa de trabajo para abordar el acceso a servicios públicos en San Juan de Lurigancho",
       "source": "Portal del Congreso",
       "date": "21 Dic 2026",
       "url": "https://comunicaciones.congreso.gob.pe/noticias/senador-jose-castillo-terrones-organiza-mesa-de-trabajo-para-abordar-el-acceso-a-servicios-publicos-en-san-juan-de-lurigancho/"
-    },
-    {
-      "title": "Comisión Permanente se reunirá este martes 22 para debatir diversos dictámenes",
-      "source": "Portal del Congreso",
-      "date": "21 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-permanente-se-reunira-este-martes-22-para-debatir-diversos-dictamenes/"
-    },
-    {
-      "title": "Miguel Torres destaca promulgación de ley Mape y reactivación de Chavimochic III",
-      "source": "Portal del Congreso",
-      "date": "21 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/miguel-torres-destaca-promulgacion-de-ley-mape-y-reactivacion-de-chavimochic-iii/"
-    },
-    {
-      "title": "Miguel Torres: «Continuamos trabajando junto al Ejecutivo para prevenir los efectos del fenómeno El Niño»",
-      "source": "Portal del Congreso",
-      "date": "19 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/miguel-torres-continuamos-trabajando-junto-al-ejecutivo-para-prevenir-los-efectos-del-fenomeno-el-nino/"
     }
   ],
   "diputados_news": [
     {
-      "title": "Analizan barreras para el acceso y la cobertura legal de la reconstrucción mamaria en el país",
+      "title": "Cuatro dictámenes a favor del desarrollo territorial y el uso responsable de los recursos",
       "source": "Portal del Congreso",
-      "date": "21 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/analizan-barreras-para-el-acceso-y-la-cobertura-legal-de-la-reconstruccion-mamaria-en-el-pais/"
+      "date": "22 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/cuatro-dictamenes-a-favor-del-desarrollo-territorial-y-el-uso-responsable-de-los-recursos/"
     },
     {
-      "title": "Diputado Leo De Paz promovió foro nacional para abordar la problemática de los colegios profesionales",
+      "title": "Garantizan continuidad de la cadena logística y facilitan el cabotaje marítimo en situaciones de emergencia",
       "source": "Portal del Congreso",
-      "date": "21 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/diputado-leo-de-paz-promovio-foro-nacional-para-abordar-la-problematica-de-los-colegios-profesionales/"
+      "date": "22 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/garantizan-continuidad-de-la-cadena-logistica-y-facilitan-el-cabotaje-maritimo-en-situaciones-de-emergencia/"
     },
     {
-      "title": "Pleno de la Cámara de Diputados suspende por 120 días de legislatura a Heber López Letona",
+      "title": "Comisión Permanente aprueba dictamen que promueve la entrega voluntaria de armas ilegales",
       "source": "Portal del Congreso",
-      "date": "21 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/pleno-de-la-camara-de-diputados-suspende-por-120-dias-de-legislatura-a-heber-lopez-letona/"
+      "date": "22 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-permanente-aprueba-dictamen-que-promueve-la-entrega-voluntaria-de-armas-ilegales/"
     },
     {
-      "title": "Comisión Permanente se reunirá este martes 22 para debatir diversos dictámenes",
+      "title": "Aprueban propuesta de ley que autoriza el aumento de la cuota del Perú en el FMI",
       "source": "Portal del Congreso",
-      "date": "21 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-permanente-se-reunira-este-martes-22-para-debatir-diversos-dictamenes/"
+      "date": "22 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/aprueban-propuesta-de-ley-que-autoriza-el-aumento-de-la-cuota-del-peru-en-el-fmi/"
     },
     {
-      "title": "Diputados de Ahora Nación fiscalizaron hospital paralizado, impulsaron reconocimiento cultural y participaron en actividades de representación",
+      "title": "Aprueban dictamen que establece disposición de capacidad fiscal suficiente para atender efectos del FEN",
       "source": "Portal del Congreso",
-      "date": "18 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/diputados-de-ahora-nacion-fiscalizaron-hospital-paralizado-impulsaron-reconocimiento-cultural-y-participaron-en-actividades-de-representacion/"
+      "date": "22 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/aprueban-dictamen-que-establece-disposicion-de-capacidad-fiscal-suficiente-para-atender-efectos-del-fen/"
     },
     {
-      "title": "Diputada Giannina Avendaño convocó a la ATU y a la Defensoría del Pueblo para abordar las deficiencias del Metropolitano",
+      "title": "Comisión Permanente aprueba dictamen que modifica Ley de Impuesto a la Renta",
       "source": "Portal del Congreso",
-      "date": "18 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/diputada-giannina-avendano-convoco-a-la-atu-y-a-la-defensoria-del-pueblo-para-abordar-las-deficiencias-del-metropolitano/"
+      "date": "22 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-permanente-aprueba-dictamen-que-modifica-ley-de-impuesto-a-la-renta/"
     },
     {
-      "title": "Convocan al Pleno para este lunes 21 por informe de Ética sobre caso de Heber López",
+      "title": "Presidente del Congreso aclara: “Senadores y diputados no tienen vacaciones”",
       "source": "Portal del Congreso",
-      "date": "18 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/convocan-al-pleno-para-este-lunes-21-por-informe-de-etica-sobre-caso-de-heber-lopez/"
+      "date": "22 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/presidente-del-congreso-aclara-senadores-y-diputados-no-tienen-vacaciones/"
     }
   ],
   "events_override": {
@@ -3065,6 +3095,22 @@
         "d": "21/12/2026",
         "tipo": "Noticia Oficial",
         "url": "https://comunicaciones.congreso.gob.pe/noticias/miguel-torres-destaca-promulgacion-de-ley-mape-y-reactivacion-de-chavimochic-iii/",
+        "pts": 2
+      },
+      {
+        "t": "📰",
+        "a": "Mención en noticia oficial: Presidente del Congreso aclara: “Senadores y diputados no tienen vacaciones”",
+        "d": "22/12/2026",
+        "tipo": "Noticia Oficial",
+        "url": "https://comunicaciones.congreso.gob.pe/noticias/presidente-del-congreso-aclara-senadores-y-diputados-no-tienen-vacaciones/",
+        "pts": 2
+      },
+      {
+        "t": "📰",
+        "a": "Mención en noticia oficial: Miguel Torres: “La bicameralidad ya está dando frutos en favor de todo el Perú”",
+        "d": "22/12/2026",
+        "tipo": "Noticia Oficial",
+        "url": "https://comunicaciones.congreso.gob.pe/noticias/miguel-torres-la-bicameralidad-ya-esta-dando-frutos-en-favor-de-todo-el-peru/",
         "pts": 2
       }
     ],
@@ -18726,6 +18772,20 @@
         "autores": "(P)Gonzales Polar, Édgar Dember (Partido del Buen Gobierno); Fernandez Nina, Nery Rodolfo (Partido del Buen Gobierno)",
         "expediente": "01469-2026-2031-CD",
         "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1469 (Mociones de Saludo): EXPRESAR EL RECONOCIMIENTO Y HOMENAJE DE LA CÁMARA DE DIPUTADOS A LOS PROFESIONALES DE OBSTETRICIA DEL PERÚ, CON OCASIÓN...",
+        "d": "21/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1469",
+        "pts": 3,
+        "sumilla": "EXPRESAR EL RECONOCIMIENTO Y HOMENAJE DE LA CÁMARA DE DIPUTADOS A LOS PROFESIONALES DE OBSTETRICIA DEL PERÚ, CON OCASIÓN DEL BICENTENARIO DE LA CREACIÓN DE LA CASA DE MATERNIDAD Y ESCUELA DE PARTOS, CUYO DECRETO FUNDACIONAL DATA EL 10 DE OCTUBRE DE 1826, DESTACANDO SU CONTRIBUCIÓN HISTÓRICA A LA SALUD PÚBLICA Y A LA PROTECCIÓN DE LAS MUJERES Y LOS RECIÉN NACIDOS.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Partido del Buen Gobierno",
+        "autores": "(P)Gonzales Polar, Édgar Dember (Partido del Buen Gobierno); Fernandez Nina, Nery Rodolfo (Partido del Buen Gobierno)",
+        "expediente": "01469-2026-2031-CD",
+        "subtipo": "Mociones de Saludo"
       }
     ],
     "Nora María Llaque Linares": [
@@ -29124,6 +29184,14 @@
         "autores": "(P)Paucara Paxi, Carmela (Fuerza Popular); Alegría García, Luis Arturo (Fuerza Popular)",
         "expediente": "01413-2026-2031-CD",
         "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
+      },
+      {
+        "t": "📰",
+        "a": "Mención en noticia oficial: Cuatro dictámenes a favor del desarrollo territorial y el uso responsable de los recursos",
+        "d": "22/12/2026",
+        "tipo": "Noticia Oficial",
+        "url": "https://comunicaciones.congreso.gob.pe/noticias/cuatro-dictamenes-a-favor-del-desarrollo-territorial-y-el-uso-responsable-de-los-recursos/",
+        "pts": 2
       }
     ],
     "Luis Eliseo Quispe Candia": [
