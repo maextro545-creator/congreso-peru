@@ -1597,6 +1597,12 @@
   },
   "senado_news": [
     {
+      "title": "Comisión de Modernización de la Gestión del Estado y Contraloría aprobó 18 dictámenes",
+      "source": "Portal del Congreso",
+      "date": "23 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-modernizacion-de-la-gestion-del-estado-y-contraloria-aprobo-18-dictamenes/"
+    },
+    {
       "title": "Comisión de Ética del senado amplía plazo para presentar informe de calificación de denuncia contra senadora Ticona",
       "source": "Portal del Congreso",
       "date": "22 Dic 2026",
@@ -1625,21 +1631,21 @@
       "source": "Portal del Congreso",
       "date": "22 Dic 2026",
       "url": "https://comunicaciones.congreso.gob.pe/noticias/garantizan-continuidad-de-la-cadena-logistica-y-facilitan-el-cabotaje-maritimo-en-situaciones-de-emergencia/"
-    },
-    {
-      "title": "Propuesta referida a la prescripción de la acción penal pasa a la Comisión de Constitución del Senado",
-      "source": "Portal del Congreso",
-      "date": "22 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/propuesta-referida-a-la-prescripcion-de-la-accion-penal-pasa-a-la-comision-de-constitucion-del-senado/"
-    },
-    {
-      "title": "Comisión Permanente aprueba dictamen que promueve la entrega voluntaria de armas ilegales",
-      "source": "Portal del Congreso",
-      "date": "22 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-permanente-aprueba-dictamen-que-promueve-la-entrega-voluntaria-de-armas-ilegales/"
     }
   ],
   "diputados_news": [
+    {
+      "title": "Comisión de Inclusión Social impulsa iniciativas para proteger la niñez, mujeres víctimas de violencia y personas con discapacidad",
+      "source": "Portal del Congreso",
+      "date": "23 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-inclusion-social-impulsa-iniciativas-para-proteger-la-ninez-mujeres-victimas-de-violencia-y-personas-con-discapacidad/"
+    },
+    {
+      "title": "Comisión de Modernización de la Gestión del Estado y Contraloría aprobó 18 dictámenes",
+      "source": "Portal del Congreso",
+      "date": "23 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-modernizacion-de-la-gestion-del-estado-y-contraloria-aprobo-18-dictamenes/"
+    },
     {
       "title": "Diputada Paola Martínez promovió Concurso Nacional de Oratoria que convocó a 600 participantes de todo el país",
       "source": "Portal del Congreso",
@@ -1681,12 +1687,6 @@
       "source": "Portal del Congreso",
       "date": "22 Dic 2026",
       "url": "https://comunicaciones.congreso.gob.pe/noticias/garantizan-continuidad-de-la-cadena-logistica-y-facilitan-el-cabotaje-maritimo-en-situaciones-de-emergencia/"
-    },
-    {
-      "title": "Comisión Permanente aprueba dictamen que promueve la entrega voluntaria de armas ilegales",
-      "source": "Portal del Congreso",
-      "date": "22 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-permanente-aprueba-dictamen-que-promueve-la-entrega-voluntaria-de-armas-ilegales/"
     }
   ],
   "events_override": {
@@ -27152,6 +27152,20 @@
         "autores": "(P)Prado Vallejos, Lila Marianela (Partido del Buen Gobierno)",
         "expediente": "01326-2026-2031-CD",
         "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1480 (Mociones de Saludo): EXPRESAR SU CORDIAL SALUDO, FELICITACIÓN Y RECONOCIMIENTO AL DISTRITO DE LA TINGUIÑA, PROVINCIA Y REGIÓN ICA, CON MOTIVO...",
+        "d": "23/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1480",
+        "pts": 3,
+        "sumilla": "EXPRESAR SU CORDIAL SALUDO, FELICITACIÓN Y RECONOCIMIENTO AL DISTRITO DE LA TINGUIÑA, PROVINCIA Y REGIÓN ICA, CON MOTIVO DE CONMEMORARSE EL 28 DE DICIEMBRE DE 2026, SU 65.º ANIVERSARIO DE CREACIÓN POLÍTICA, DESTACANDO SU HISTORIA, IDENTIDAD Y VALIOSO APORTE AL DESARROLLO PROVINCIAL Y REGIONAL.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Partido del Buen Gobierno",
+        "autores": "(P)Prado Vallejos, Lila Marianela (Partido del Buen Gobierno)",
+        "expediente": "01480-2026-2031-CD",
+        "subtipo": "Mociones de Saludo"
       }
     ],
     "Nora Bonifaz Carmona": [
@@ -29512,6 +29526,14 @@
         "tipo": "Noticia Oficial",
         "url": "https://comunicaciones.congreso.gob.pe/noticias/diputada-paola-martinez-promovio-concurso-nacional-de-oratoria-que-convoco-a-600-participantes-de-todo-el-pais/",
         "pts": 2
+      },
+      {
+        "t": "📰",
+        "a": "Mención en noticia oficial: Comisión de Modernización de la Gestión del Estado y Contraloría aprobó 18 dictámenes",
+        "d": "23/12/2026",
+        "tipo": "Noticia Oficial",
+        "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-modernizacion-de-la-gestion-del-estado-y-contraloria-aprobo-18-dictamenes/",
+        "pts": 2
       }
     ],
     "Angel Bruno Bobadilla Galindo": [
@@ -30605,6 +30627,14 @@
         "d": "14/12/2026",
         "tipo": "Noticia Oficial",
         "url": "https://comunicaciones.congreso.gob.pe/noticias/presidente-del-senado-fiscaliza-centro-de-salud-de-huascata-para-impulsar-su-modernizacion-en-beneficio-de-miles-de-familias/",
+        "pts": 2
+      },
+      {
+        "t": "📰",
+        "a": "Mención en noticia oficial: Comisión de Inclusión Social impulsa iniciativas para proteger la niñez, mujeres víctimas de violencia y personas con discapacidad",
+        "d": "23/12/2026",
+        "tipo": "Noticia Oficial",
+        "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-inclusion-social-impulsa-iniciativas-para-proteger-la-ninez-mujeres-victimas-de-violencia-y-personas-con-discapacidad/",
         "pts": 2
       }
     ],
