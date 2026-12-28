@@ -1597,6 +1597,12 @@
   },
   "senado_news": [
     {
+      "title": "Miguel Torres demanda prudencia y colaboración a la ciudadanía para enfrentar impactos de El Niño",
+      "source": "Portal del Congreso",
+      "date": "28 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/miguel-torres-demanda-prudencia-y-colaboracion-a-la-ciudadania-para-enfrentar-impactos-de-el-nino/"
+    },
+    {
       "title": "Dictámenes para impulsar la compra estatal de productos hidrobiológicos y fortalecer la seguridad alimentaria",
       "source": "Portal del Congreso",
       "date": "23 Dic 2026",
@@ -1681,12 +1687,6 @@
       "source": "Portal del Congreso",
       "date": "22 Dic 2026",
       "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-justicia-cadena-perpetua-para-extorsionadores-de-transportistas-y-limites-a-la-prescripcion-de-la-accion-penal/"
-    },
-    {
-      "title": "Diputado Freshman Buitrón exhorta a pescadores a realizar una pesca responsable ante la veda del tiburón zorro pelágico",
-      "source": "Portal del Congreso",
-      "date": "22 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/diputado-freshman-buitron-exhorta-a-pescadores-a-realizar-una-pesca-responsable-ante-la-veda-del-tiburon-zorro-pelagico/"
     }
   ],
   "events_override": {
@@ -3105,6 +3105,14 @@
         "d": "22/12/2026",
         "tipo": "Noticia Oficial",
         "url": "https://comunicaciones.congreso.gob.pe/noticias/miguel-torres-la-bicameralidad-ya-esta-dando-frutos-en-favor-de-todo-el-peru/",
+        "pts": 2
+      },
+      {
+        "t": "📰",
+        "a": "Mención en noticia oficial: Miguel Torres demanda prudencia y colaboración a la ciudadanía para enfrentar impactos de El Niño",
+        "d": "28/12/2026",
+        "tipo": "Noticia Oficial",
+        "url": "https://comunicaciones.congreso.gob.pe/noticias/miguel-torres-demanda-prudencia-y-colaboracion-a-la-ciudadania-para-enfrentar-impactos-de-el-nino/",
         "pts": 2
       }
     ],
@@ -10456,6 +10464,20 @@
         "autores": "(P)Armacanqui Morales, Saúl Andrés (Juntos por el Perú)",
         "expediente": "00234-2026-2031-S",
         "subtipo": "Pedido de invitación al Consejo de Ministros o a los ministros en forma individual para informar"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 360 (Pedido de invitación al Consejo de Ministros o a los ministros en forma individual para informar): INVITAR A LUIS WILLIAMS DYER FERNÁNDEZ, EN SU CALIDAD DE MINISTRO DE SALUD, A CONCURRIR ANTE EL PLENO DEL SENADO DE LA R...",
+        "d": "28/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/S/2026/360",
+        "pts": 3,
+        "sumilla": "INVITAR A LUIS WILLIAMS DYER FERNÁNDEZ, EN SU CALIDAD DE MINISTRO DE SALUD, A CONCURRIR ANTE EL PLENO DEL SENADO DE LA REPÚBLICA, CON LA FINALIDAD DE QUE INFORME SOBRE LA SITUACIÓN HOSPITALARIA Y CONTINUIDAD DE LA ATENCIÓN, EL ACCESO A MEDICAMENTOS Y TRATAMIENTOS, LA REORGANIZACIÓN Y RECTORÍA DEL SISTEMA DE SALUD, LA EMERGENCIA SANITARIA Y FENÓMENO EL NIÑO 2026-2027 Y EL PRESUPUESTO, CONTRATACIONES Y RENDICIÓN DE CUENTAS",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Multipartidario",
+        "autores": "(P)Vásquez Chuquilín, Mirtha Esther (Ahora Nación); (P)Luque Ibarra, Ruth (Ahora Nación); (P)Delgado Zegarra, Jaime Ricardo (Ahora Nación); (P)López Chau Nava, Pablo Alfonso (Ahora Nación); (P)Ticona Cohaíla, Juana Guisella (Partido Cívico Obras); (P)Figallo Rivadeneyra, Flavio Felipe (Partido del Buen Gobierno); (P)Iturregui Byrne, Patricia Milagros (Partido del Buen Gobierno); (P)Matute Charún, Susana Flor de María (Partido del Buen Gobierno); (P)Bonifaz Carmona, Nora (Partido del Buen Gobierno); (P)Caballero León, Carlos David (Partido del Buen Gobierno); (P)Maraví Olarte, Iber Antenor (Juntos por el Perú); (P)Quito Sarmiento, Bernardo Jaime (Juntos por el Perú); (P)Morales Ramírez, Edyson Humberto (Juntos por el Perú); (P)Ccahuana Aymachoque, Hugo Isaac (Juntos por el Perú); (P)Cutipa Ccama, Víctor Raúl (Juntos por el Perú); (P)Armacanqui Morales, Saúl Andrés (Juntos por el Perú); (P)Chipana Chipana, Jose Moises (Juntos por el Perú); (P)Ampuero Meza, Katherine Milagros (Renovación Popular)",
+        "expediente": "00360-2026-2031-S",
+        "subtipo": "Pedido de invitación al Consejo de Ministros o a los ministros en forma individual para informar"
       }
     ],
     "Víctor Raúl Cutipa Ccama": [
@@ -10542,6 +10564,20 @@
         "autores": "(P)Cutipa Ccama, Víctor Raúl (Juntos por el Perú)",
         "expediente": "00255-2026-2031-S",
         "subtipo": "MOCIÓN DE SALUDO"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 360 (Pedido de invitación al Consejo de Ministros o a los ministros en forma individual para informar): INVITAR A LUIS WILLIAMS DYER FERNÁNDEZ, EN SU CALIDAD DE MINISTRO DE SALUD, A CONCURRIR ANTE EL PLENO DEL SENADO DE LA R...",
+        "d": "28/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/S/2026/360",
+        "pts": 3,
+        "sumilla": "INVITAR A LUIS WILLIAMS DYER FERNÁNDEZ, EN SU CALIDAD DE MINISTRO DE SALUD, A CONCURRIR ANTE EL PLENO DEL SENADO DE LA REPÚBLICA, CON LA FINALIDAD DE QUE INFORME SOBRE LA SITUACIÓN HOSPITALARIA Y CONTINUIDAD DE LA ATENCIÓN, EL ACCESO A MEDICAMENTOS Y TRATAMIENTOS, LA REORGANIZACIÓN Y RECTORÍA DEL SISTEMA DE SALUD, LA EMERGENCIA SANITARIA Y FENÓMENO EL NIÑO 2026-2027 Y EL PRESUPUESTO, CONTRATACIONES Y RENDICIÓN DE CUENTAS",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Multipartidario",
+        "autores": "(P)Vásquez Chuquilín, Mirtha Esther (Ahora Nación); (P)Luque Ibarra, Ruth (Ahora Nación); (P)Delgado Zegarra, Jaime Ricardo (Ahora Nación); (P)López Chau Nava, Pablo Alfonso (Ahora Nación); (P)Ticona Cohaíla, Juana Guisella (Partido Cívico Obras); (P)Figallo Rivadeneyra, Flavio Felipe (Partido del Buen Gobierno); (P)Iturregui Byrne, Patricia Milagros (Partido del Buen Gobierno); (P)Matute Charún, Susana Flor de María (Partido del Buen Gobierno); (P)Bonifaz Carmona, Nora (Partido del Buen Gobierno); (P)Caballero León, Carlos David (Partido del Buen Gobierno); (P)Maraví Olarte, Iber Antenor (Juntos por el Perú); (P)Quito Sarmiento, Bernardo Jaime (Juntos por el Perú); (P)Morales Ramírez, Edyson Humberto (Juntos por el Perú); (P)Ccahuana Aymachoque, Hugo Isaac (Juntos por el Perú); (P)Cutipa Ccama, Víctor Raúl (Juntos por el Perú); (P)Armacanqui Morales, Saúl Andrés (Juntos por el Perú); (P)Chipana Chipana, Jose Moises (Juntos por el Perú); (P)Ampuero Meza, Katherine Milagros (Renovación Popular)",
+        "expediente": "00360-2026-2031-S",
+        "subtipo": "Pedido de invitación al Consejo de Ministros o a los ministros en forma individual para informar"
       }
     ],
     "Bernardo Jaime Quito Sarmiento": [
@@ -10650,6 +10686,20 @@
         "autores": "(P)Quito Sarmiento, Bernardo Jaime (Juntos por el Perú)",
         "expediente": "00256-2026-2031-S",
         "subtipo": "MOCIÓN DE SALUDO"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 360 (Pedido de invitación al Consejo de Ministros o a los ministros en forma individual para informar): INVITAR A LUIS WILLIAMS DYER FERNÁNDEZ, EN SU CALIDAD DE MINISTRO DE SALUD, A CONCURRIR ANTE EL PLENO DEL SENADO DE LA R...",
+        "d": "28/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/S/2026/360",
+        "pts": 3,
+        "sumilla": "INVITAR A LUIS WILLIAMS DYER FERNÁNDEZ, EN SU CALIDAD DE MINISTRO DE SALUD, A CONCURRIR ANTE EL PLENO DEL SENADO DE LA REPÚBLICA, CON LA FINALIDAD DE QUE INFORME SOBRE LA SITUACIÓN HOSPITALARIA Y CONTINUIDAD DE LA ATENCIÓN, EL ACCESO A MEDICAMENTOS Y TRATAMIENTOS, LA REORGANIZACIÓN Y RECTORÍA DEL SISTEMA DE SALUD, LA EMERGENCIA SANITARIA Y FENÓMENO EL NIÑO 2026-2027 Y EL PRESUPUESTO, CONTRATACIONES Y RENDICIÓN DE CUENTAS",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Multipartidario",
+        "autores": "(P)Vásquez Chuquilín, Mirtha Esther (Ahora Nación); (P)Luque Ibarra, Ruth (Ahora Nación); (P)Delgado Zegarra, Jaime Ricardo (Ahora Nación); (P)López Chau Nava, Pablo Alfonso (Ahora Nación); (P)Ticona Cohaíla, Juana Guisella (Partido Cívico Obras); (P)Figallo Rivadeneyra, Flavio Felipe (Partido del Buen Gobierno); (P)Iturregui Byrne, Patricia Milagros (Partido del Buen Gobierno); (P)Matute Charún, Susana Flor de María (Partido del Buen Gobierno); (P)Bonifaz Carmona, Nora (Partido del Buen Gobierno); (P)Caballero León, Carlos David (Partido del Buen Gobierno); (P)Maraví Olarte, Iber Antenor (Juntos por el Perú); (P)Quito Sarmiento, Bernardo Jaime (Juntos por el Perú); (P)Morales Ramírez, Edyson Humberto (Juntos por el Perú); (P)Ccahuana Aymachoque, Hugo Isaac (Juntos por el Perú); (P)Cutipa Ccama, Víctor Raúl (Juntos por el Perú); (P)Armacanqui Morales, Saúl Andrés (Juntos por el Perú); (P)Chipana Chipana, Jose Moises (Juntos por el Perú); (P)Ampuero Meza, Katherine Milagros (Renovación Popular)",
+        "expediente": "00360-2026-2031-S",
+        "subtipo": "Pedido de invitación al Consejo de Ministros o a los ministros en forma individual para informar"
       }
     ],
     "Jaime Ricardo Delgado Zegarra": [
@@ -10730,6 +10780,20 @@
         "autores": "(P)Delgado Zegarra, Jaime Ricardo (Ahora Nación)",
         "expediente": "00346-2026-2031-S",
         "subtipo": "MOCIÓN DE SALUDO"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 360 (Pedido de invitación al Consejo de Ministros o a los ministros en forma individual para informar): INVITAR A LUIS WILLIAMS DYER FERNÁNDEZ, EN SU CALIDAD DE MINISTRO DE SALUD, A CONCURRIR ANTE EL PLENO DEL SENADO DE LA R...",
+        "d": "28/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/S/2026/360",
+        "pts": 3,
+        "sumilla": "INVITAR A LUIS WILLIAMS DYER FERNÁNDEZ, EN SU CALIDAD DE MINISTRO DE SALUD, A CONCURRIR ANTE EL PLENO DEL SENADO DE LA REPÚBLICA, CON LA FINALIDAD DE QUE INFORME SOBRE LA SITUACIÓN HOSPITALARIA Y CONTINUIDAD DE LA ATENCIÓN, EL ACCESO A MEDICAMENTOS Y TRATAMIENTOS, LA REORGANIZACIÓN Y RECTORÍA DEL SISTEMA DE SALUD, LA EMERGENCIA SANITARIA Y FENÓMENO EL NIÑO 2026-2027 Y EL PRESUPUESTO, CONTRATACIONES Y RENDICIÓN DE CUENTAS",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Multipartidario",
+        "autores": "(P)Vásquez Chuquilín, Mirtha Esther (Ahora Nación); (P)Luque Ibarra, Ruth (Ahora Nación); (P)Delgado Zegarra, Jaime Ricardo (Ahora Nación); (P)López Chau Nava, Pablo Alfonso (Ahora Nación); (P)Ticona Cohaíla, Juana Guisella (Partido Cívico Obras); (P)Figallo Rivadeneyra, Flavio Felipe (Partido del Buen Gobierno); (P)Iturregui Byrne, Patricia Milagros (Partido del Buen Gobierno); (P)Matute Charún, Susana Flor de María (Partido del Buen Gobierno); (P)Bonifaz Carmona, Nora (Partido del Buen Gobierno); (P)Caballero León, Carlos David (Partido del Buen Gobierno); (P)Maraví Olarte, Iber Antenor (Juntos por el Perú); (P)Quito Sarmiento, Bernardo Jaime (Juntos por el Perú); (P)Morales Ramírez, Edyson Humberto (Juntos por el Perú); (P)Ccahuana Aymachoque, Hugo Isaac (Juntos por el Perú); (P)Cutipa Ccama, Víctor Raúl (Juntos por el Perú); (P)Armacanqui Morales, Saúl Andrés (Juntos por el Perú); (P)Chipana Chipana, Jose Moises (Juntos por el Perú); (P)Ampuero Meza, Katherine Milagros (Renovación Popular)",
+        "expediente": "00360-2026-2031-S",
+        "subtipo": "Pedido de invitación al Consejo de Ministros o a los ministros en forma individual para informar"
       }
     ],
     "Pablo Alfonso López Chau Nava": [
@@ -10880,6 +10944,20 @@
         "tipo": "Noticia Oficial",
         "url": "https://comunicaciones.congreso.gob.pe/noticias/evaluan-medidas-de-ordenamiento-territorial-contra-la-perdida-de-bosques-amazonicos/",
         "pts": 2
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 360 (Pedido de invitación al Consejo de Ministros o a los ministros en forma individual para informar): INVITAR A LUIS WILLIAMS DYER FERNÁNDEZ, EN SU CALIDAD DE MINISTRO DE SALUD, A CONCURRIR ANTE EL PLENO DEL SENADO DE LA R...",
+        "d": "28/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/S/2026/360",
+        "pts": 3,
+        "sumilla": "INVITAR A LUIS WILLIAMS DYER FERNÁNDEZ, EN SU CALIDAD DE MINISTRO DE SALUD, A CONCURRIR ANTE EL PLENO DEL SENADO DE LA REPÚBLICA, CON LA FINALIDAD DE QUE INFORME SOBRE LA SITUACIÓN HOSPITALARIA Y CONTINUIDAD DE LA ATENCIÓN, EL ACCESO A MEDICAMENTOS Y TRATAMIENTOS, LA REORGANIZACIÓN Y RECTORÍA DEL SISTEMA DE SALUD, LA EMERGENCIA SANITARIA Y FENÓMENO EL NIÑO 2026-2027 Y EL PRESUPUESTO, CONTRATACIONES Y RENDICIÓN DE CUENTAS",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Multipartidario",
+        "autores": "(P)Vásquez Chuquilín, Mirtha Esther (Ahora Nación); (P)Luque Ibarra, Ruth (Ahora Nación); (P)Delgado Zegarra, Jaime Ricardo (Ahora Nación); (P)López Chau Nava, Pablo Alfonso (Ahora Nación); (P)Ticona Cohaíla, Juana Guisella (Partido Cívico Obras); (P)Figallo Rivadeneyra, Flavio Felipe (Partido del Buen Gobierno); (P)Iturregui Byrne, Patricia Milagros (Partido del Buen Gobierno); (P)Matute Charún, Susana Flor de María (Partido del Buen Gobierno); (P)Bonifaz Carmona, Nora (Partido del Buen Gobierno); (P)Caballero León, Carlos David (Partido del Buen Gobierno); (P)Maraví Olarte, Iber Antenor (Juntos por el Perú); (P)Quito Sarmiento, Bernardo Jaime (Juntos por el Perú); (P)Morales Ramírez, Edyson Humberto (Juntos por el Perú); (P)Ccahuana Aymachoque, Hugo Isaac (Juntos por el Perú); (P)Cutipa Ccama, Víctor Raúl (Juntos por el Perú); (P)Armacanqui Morales, Saúl Andrés (Juntos por el Perú); (P)Chipana Chipana, Jose Moises (Juntos por el Perú); (P)Ampuero Meza, Katherine Milagros (Renovación Popular)",
+        "expediente": "00360-2026-2031-S",
+        "subtipo": "Pedido de invitación al Consejo de Ministros o a los ministros en forma individual para informar"
       }
     ],
     "Ruth Luque Ibarra": [
@@ -11006,6 +11084,20 @@
         "tipo": "Noticia Oficial",
         "url": "https://comunicaciones.congreso.gob.pe/noticias/promueven-apoyo-a-pacientes-con-enfermedades-raras-y-recogen-demandas-de-la-poblacion-en-arequipa/",
         "pts": 2
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 360 (Pedido de invitación al Consejo de Ministros o a los ministros en forma individual para informar): INVITAR A LUIS WILLIAMS DYER FERNÁNDEZ, EN SU CALIDAD DE MINISTRO DE SALUD, A CONCURRIR ANTE EL PLENO DEL SENADO DE LA R...",
+        "d": "28/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/S/2026/360",
+        "pts": 3,
+        "sumilla": "INVITAR A LUIS WILLIAMS DYER FERNÁNDEZ, EN SU CALIDAD DE MINISTRO DE SALUD, A CONCURRIR ANTE EL PLENO DEL SENADO DE LA REPÚBLICA, CON LA FINALIDAD DE QUE INFORME SOBRE LA SITUACIÓN HOSPITALARIA Y CONTINUIDAD DE LA ATENCIÓN, EL ACCESO A MEDICAMENTOS Y TRATAMIENTOS, LA REORGANIZACIÓN Y RECTORÍA DEL SISTEMA DE SALUD, LA EMERGENCIA SANITARIA Y FENÓMENO EL NIÑO 2026-2027 Y EL PRESUPUESTO, CONTRATACIONES Y RENDICIÓN DE CUENTAS",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Multipartidario",
+        "autores": "(P)Vásquez Chuquilín, Mirtha Esther (Ahora Nación); (P)Luque Ibarra, Ruth (Ahora Nación); (P)Delgado Zegarra, Jaime Ricardo (Ahora Nación); (P)López Chau Nava, Pablo Alfonso (Ahora Nación); (P)Ticona Cohaíla, Juana Guisella (Partido Cívico Obras); (P)Figallo Rivadeneyra, Flavio Felipe (Partido del Buen Gobierno); (P)Iturregui Byrne, Patricia Milagros (Partido del Buen Gobierno); (P)Matute Charún, Susana Flor de María (Partido del Buen Gobierno); (P)Bonifaz Carmona, Nora (Partido del Buen Gobierno); (P)Caballero León, Carlos David (Partido del Buen Gobierno); (P)Maraví Olarte, Iber Antenor (Juntos por el Perú); (P)Quito Sarmiento, Bernardo Jaime (Juntos por el Perú); (P)Morales Ramírez, Edyson Humberto (Juntos por el Perú); (P)Ccahuana Aymachoque, Hugo Isaac (Juntos por el Perú); (P)Cutipa Ccama, Víctor Raúl (Juntos por el Perú); (P)Armacanqui Morales, Saúl Andrés (Juntos por el Perú); (P)Chipana Chipana, Jose Moises (Juntos por el Perú); (P)Ampuero Meza, Katherine Milagros (Renovación Popular)",
+        "expediente": "00360-2026-2031-S",
+        "subtipo": "Pedido de invitación al Consejo de Ministros o a los ministros en forma individual para informar"
       }
     ],
     "Joaquín Yauri Tunque": [
@@ -24270,6 +24362,48 @@
         "autores": "(P)Hirache Pizarro, Gloria Charito (Partido del Buen Gobierno)",
         "expediente": "01477-2026-2031-CD",
         "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1483 (Mociones de Saludo): EXPRESAR EL CORDIAL SALUDO INSTITUCIONAL DE LA CÁMARA DE DIPUTADOS DEL CONGRESO DE LA REPÚBLICA, A LA POBLACIÓN DEL DIST...",
+        "d": "28/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1483",
+        "pts": 3,
+        "sumilla": "EXPRESAR EL CORDIAL SALUDO INSTITUCIONAL DE LA CÁMARA DE DIPUTADOS DEL CONGRESO DE LA REPÚBLICA, A LA POBLACIÓN DEL DISTRITO DE SANTA RITA DE SIGUAS, PROVINCIA Y DEPARTAMENTO DE AREQUIPA, CON MOTIVO DEL OCTOGÉSIMO SEGUNDO ANIVERSARIO DE SU CREACIÓN POLÍTICA, QUE SE CONMEMORA EL 30 DE DICIEMBRE DE 2026, HACIENDO EXTENSIVO ESTE SALUDO A SUS AUTORIDADES, INSTITUCIONES, ORGANIZACIONES Y FAMILIAS.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Partido del Buen Gobierno",
+        "autores": "(P)Hirache Pizarro, Gloria Charito (Partido del Buen Gobierno)",
+        "expediente": "01483-2026-2031-CD",
+        "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1482 (Mociones de Saludo): EXPRESAR EL CORDIAL SALUDO INSTITUCIONAL DE LA CÁMARA DE DIPUTADOS DEL CONGRESO DE LA REPÚBLICA AL DISTRITO DE VÍTOR, PR...",
+        "d": "28/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1482",
+        "pts": 3,
+        "sumilla": "EXPRESAR EL CORDIAL SALUDO INSTITUCIONAL DE LA CÁMARA DE DIPUTADOS DEL CONGRESO DE LA REPÚBLICA AL DISTRITO DE VÍTOR, PROVINCIA Y DEPARTAMENTO DE AREQUIPA, CON MOTIVO DEL CENTÉSIMO SEPTUAGÉSIMO ANIVERSARIO DE CREACIÓN POLÍTICA, QUE SE CONMEMORA EL 2 DE ENERO DE 2027, HACIENDO EXTENSIVO ESTE SALUDO A SUS AUTORIDADES, INSTITUCIONES, ORGANIZACIONES Y FAMILIAS.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Partido del Buen Gobierno",
+        "autores": "(P)Hirache Pizarro, Gloria Charito (Partido del Buen Gobierno)",
+        "expediente": "01482-2026-2031-CD",
+        "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1481 (Mociones de Saludo): EXPRESAR EL SALUDO INSTITUCIONAL Y LA FELICITACIÓN DE LA CÁMARA DE DIPUTADOS DEL CONGRESO DE LA REPÚBLICA A LA POBLACIÓN...",
+        "d": "28/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1481",
+        "pts": 3,
+        "sumilla": "EXPRESAR EL SALUDO INSTITUCIONAL Y LA FELICITACIÓN DE LA CÁMARA DE DIPUTADOS DEL CONGRESO DE LA REPÚBLICA A LA POBLACIÓN DEL DISTRITO DE OCOÑA, PROVINCIA DE CAMANÁ, DEPARTAMENTO DE AREQUIPA, CON OCASIÓN DEL CENTÉSIMO SEPTUAGÉSIMO ANIVERSARIO DE SU CREACIÓN POLÍTICA, QUE SE CONMEMORA EL 2 DE ENERO DE 2027, HACIENDO EXTENSIVO ESTE SALUDO A SUS AUTORIDADES, CENTROS POBLADOS, COMUNIDADES Y ORGANIZACIONES.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Partido del Buen Gobierno",
+        "autores": "(P)Hirache Pizarro, Gloria Charito (Partido del Buen Gobierno)",
+        "expediente": "01481-2026-2031-CD",
+        "subtipo": "Mociones de Saludo"
       }
     ],
     "Carmela Paucara Paxi": [
@@ -26414,6 +26548,20 @@
         "autores": "(P)Ccahuana Aymachoque, Hugo Isaac (Juntos por el Perú)",
         "expediente": "00265-2026-2031-S",
         "subtipo": "MOCIÓN DE SALUDO"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 360 (Pedido de invitación al Consejo de Ministros o a los ministros en forma individual para informar): INVITAR A LUIS WILLIAMS DYER FERNÁNDEZ, EN SU CALIDAD DE MINISTRO DE SALUD, A CONCURRIR ANTE EL PLENO DEL SENADO DE LA R...",
+        "d": "28/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/S/2026/360",
+        "pts": 3,
+        "sumilla": "INVITAR A LUIS WILLIAMS DYER FERNÁNDEZ, EN SU CALIDAD DE MINISTRO DE SALUD, A CONCURRIR ANTE EL PLENO DEL SENADO DE LA REPÚBLICA, CON LA FINALIDAD DE QUE INFORME SOBRE LA SITUACIÓN HOSPITALARIA Y CONTINUIDAD DE LA ATENCIÓN, EL ACCESO A MEDICAMENTOS Y TRATAMIENTOS, LA REORGANIZACIÓN Y RECTORÍA DEL SISTEMA DE SALUD, LA EMERGENCIA SANITARIA Y FENÓMENO EL NIÑO 2026-2027 Y EL PRESUPUESTO, CONTRATACIONES Y RENDICIÓN DE CUENTAS",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Multipartidario",
+        "autores": "(P)Vásquez Chuquilín, Mirtha Esther (Ahora Nación); (P)Luque Ibarra, Ruth (Ahora Nación); (P)Delgado Zegarra, Jaime Ricardo (Ahora Nación); (P)López Chau Nava, Pablo Alfonso (Ahora Nación); (P)Ticona Cohaíla, Juana Guisella (Partido Cívico Obras); (P)Figallo Rivadeneyra, Flavio Felipe (Partido del Buen Gobierno); (P)Iturregui Byrne, Patricia Milagros (Partido del Buen Gobierno); (P)Matute Charún, Susana Flor de María (Partido del Buen Gobierno); (P)Bonifaz Carmona, Nora (Partido del Buen Gobierno); (P)Caballero León, Carlos David (Partido del Buen Gobierno); (P)Maraví Olarte, Iber Antenor (Juntos por el Perú); (P)Quito Sarmiento, Bernardo Jaime (Juntos por el Perú); (P)Morales Ramírez, Edyson Humberto (Juntos por el Perú); (P)Ccahuana Aymachoque, Hugo Isaac (Juntos por el Perú); (P)Cutipa Ccama, Víctor Raúl (Juntos por el Perú); (P)Armacanqui Morales, Saúl Andrés (Juntos por el Perú); (P)Chipana Chipana, Jose Moises (Juntos por el Perú); (P)Ampuero Meza, Katherine Milagros (Renovación Popular)",
+        "expediente": "00360-2026-2031-S",
+        "subtipo": "Pedido de invitación al Consejo de Ministros o a los ministros en forma individual para informar"
       }
     ],
     "Henry Antonio Albañil Carmona": [
@@ -26700,6 +26848,20 @@
         "tipo": "Noticia Oficial",
         "url": "https://comunicaciones.congreso.gob.pe/noticias/presidente-del-tc-expone-sobre-proyecto-que-modifica-el-dl-1373-referido-a-la-extincion-de-dominio/",
         "pts": 2
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 360 (Pedido de invitación al Consejo de Ministros o a los ministros en forma individual para informar): INVITAR A LUIS WILLIAMS DYER FERNÁNDEZ, EN SU CALIDAD DE MINISTRO DE SALUD, A CONCURRIR ANTE EL PLENO DEL SENADO DE LA R...",
+        "d": "28/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/S/2026/360",
+        "pts": 3,
+        "sumilla": "INVITAR A LUIS WILLIAMS DYER FERNÁNDEZ, EN SU CALIDAD DE MINISTRO DE SALUD, A CONCURRIR ANTE EL PLENO DEL SENADO DE LA REPÚBLICA, CON LA FINALIDAD DE QUE INFORME SOBRE LA SITUACIÓN HOSPITALARIA Y CONTINUIDAD DE LA ATENCIÓN, EL ACCESO A MEDICAMENTOS Y TRATAMIENTOS, LA REORGANIZACIÓN Y RECTORÍA DEL SISTEMA DE SALUD, LA EMERGENCIA SANITARIA Y FENÓMENO EL NIÑO 2026-2027 Y EL PRESUPUESTO, CONTRATACIONES Y RENDICIÓN DE CUENTAS",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Multipartidario",
+        "autores": "(P)Vásquez Chuquilín, Mirtha Esther (Ahora Nación); (P)Luque Ibarra, Ruth (Ahora Nación); (P)Delgado Zegarra, Jaime Ricardo (Ahora Nación); (P)López Chau Nava, Pablo Alfonso (Ahora Nación); (P)Ticona Cohaíla, Juana Guisella (Partido Cívico Obras); (P)Figallo Rivadeneyra, Flavio Felipe (Partido del Buen Gobierno); (P)Iturregui Byrne, Patricia Milagros (Partido del Buen Gobierno); (P)Matute Charún, Susana Flor de María (Partido del Buen Gobierno); (P)Bonifaz Carmona, Nora (Partido del Buen Gobierno); (P)Caballero León, Carlos David (Partido del Buen Gobierno); (P)Maraví Olarte, Iber Antenor (Juntos por el Perú); (P)Quito Sarmiento, Bernardo Jaime (Juntos por el Perú); (P)Morales Ramírez, Edyson Humberto (Juntos por el Perú); (P)Ccahuana Aymachoque, Hugo Isaac (Juntos por el Perú); (P)Cutipa Ccama, Víctor Raúl (Juntos por el Perú); (P)Armacanqui Morales, Saúl Andrés (Juntos por el Perú); (P)Chipana Chipana, Jose Moises (Juntos por el Perú); (P)Ampuero Meza, Katherine Milagros (Renovación Popular)",
+        "expediente": "00360-2026-2031-S",
+        "subtipo": "Pedido de invitación al Consejo de Ministros o a los ministros en forma individual para informar"
       }
     ],
     "Susana Flor de María Matute Charun": [
@@ -27238,6 +27400,20 @@
         "autores": "(P)Bonifaz Carmona, Nora (Partido del Buen Gobierno)",
         "expediente": "00292-2026-2031-S",
         "subtipo": "MOCIÓN DE SALUDO"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 360 (Pedido de invitación al Consejo de Ministros o a los ministros en forma individual para informar): INVITAR A LUIS WILLIAMS DYER FERNÁNDEZ, EN SU CALIDAD DE MINISTRO DE SALUD, A CONCURRIR ANTE EL PLENO DEL SENADO DE LA R...",
+        "d": "28/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/S/2026/360",
+        "pts": 3,
+        "sumilla": "INVITAR A LUIS WILLIAMS DYER FERNÁNDEZ, EN SU CALIDAD DE MINISTRO DE SALUD, A CONCURRIR ANTE EL PLENO DEL SENADO DE LA REPÚBLICA, CON LA FINALIDAD DE QUE INFORME SOBRE LA SITUACIÓN HOSPITALARIA Y CONTINUIDAD DE LA ATENCIÓN, EL ACCESO A MEDICAMENTOS Y TRATAMIENTOS, LA REORGANIZACIÓN Y RECTORÍA DEL SISTEMA DE SALUD, LA EMERGENCIA SANITARIA Y FENÓMENO EL NIÑO 2026-2027 Y EL PRESUPUESTO, CONTRATACIONES Y RENDICIÓN DE CUENTAS",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Multipartidario",
+        "autores": "(P)Vásquez Chuquilín, Mirtha Esther (Ahora Nación); (P)Luque Ibarra, Ruth (Ahora Nación); (P)Delgado Zegarra, Jaime Ricardo (Ahora Nación); (P)López Chau Nava, Pablo Alfonso (Ahora Nación); (P)Ticona Cohaíla, Juana Guisella (Partido Cívico Obras); (P)Figallo Rivadeneyra, Flavio Felipe (Partido del Buen Gobierno); (P)Iturregui Byrne, Patricia Milagros (Partido del Buen Gobierno); (P)Matute Charún, Susana Flor de María (Partido del Buen Gobierno); (P)Bonifaz Carmona, Nora (Partido del Buen Gobierno); (P)Caballero León, Carlos David (Partido del Buen Gobierno); (P)Maraví Olarte, Iber Antenor (Juntos por el Perú); (P)Quito Sarmiento, Bernardo Jaime (Juntos por el Perú); (P)Morales Ramírez, Edyson Humberto (Juntos por el Perú); (P)Ccahuana Aymachoque, Hugo Isaac (Juntos por el Perú); (P)Cutipa Ccama, Víctor Raúl (Juntos por el Perú); (P)Armacanqui Morales, Saúl Andrés (Juntos por el Perú); (P)Chipana Chipana, Jose Moises (Juntos por el Perú); (P)Ampuero Meza, Katherine Milagros (Renovación Popular)",
+        "expediente": "00360-2026-2031-S",
+        "subtipo": "Pedido de invitación al Consejo de Ministros o a los ministros en forma individual para informar"
       }
     ],
     "Carlos David Caballero León": [
@@ -27296,6 +27472,20 @@
         "autores": "(P)Caballero León, Carlos David (Partido del Buen Gobierno)",
         "expediente": "00335-2026-2031-S",
         "subtipo": "MOCIÓN DE SALUDO"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 360 (Pedido de invitación al Consejo de Ministros o a los ministros en forma individual para informar): INVITAR A LUIS WILLIAMS DYER FERNÁNDEZ, EN SU CALIDAD DE MINISTRO DE SALUD, A CONCURRIR ANTE EL PLENO DEL SENADO DE LA R...",
+        "d": "28/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/S/2026/360",
+        "pts": 3,
+        "sumilla": "INVITAR A LUIS WILLIAMS DYER FERNÁNDEZ, EN SU CALIDAD DE MINISTRO DE SALUD, A CONCURRIR ANTE EL PLENO DEL SENADO DE LA REPÚBLICA, CON LA FINALIDAD DE QUE INFORME SOBRE LA SITUACIÓN HOSPITALARIA Y CONTINUIDAD DE LA ATENCIÓN, EL ACCESO A MEDICAMENTOS Y TRATAMIENTOS, LA REORGANIZACIÓN Y RECTORÍA DEL SISTEMA DE SALUD, LA EMERGENCIA SANITARIA Y FENÓMENO EL NIÑO 2026-2027 Y EL PRESUPUESTO, CONTRATACIONES Y RENDICIÓN DE CUENTAS",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Multipartidario",
+        "autores": "(P)Vásquez Chuquilín, Mirtha Esther (Ahora Nación); (P)Luque Ibarra, Ruth (Ahora Nación); (P)Delgado Zegarra, Jaime Ricardo (Ahora Nación); (P)López Chau Nava, Pablo Alfonso (Ahora Nación); (P)Ticona Cohaíla, Juana Guisella (Partido Cívico Obras); (P)Figallo Rivadeneyra, Flavio Felipe (Partido del Buen Gobierno); (P)Iturregui Byrne, Patricia Milagros (Partido del Buen Gobierno); (P)Matute Charún, Susana Flor de María (Partido del Buen Gobierno); (P)Bonifaz Carmona, Nora (Partido del Buen Gobierno); (P)Caballero León, Carlos David (Partido del Buen Gobierno); (P)Maraví Olarte, Iber Antenor (Juntos por el Perú); (P)Quito Sarmiento, Bernardo Jaime (Juntos por el Perú); (P)Morales Ramírez, Edyson Humberto (Juntos por el Perú); (P)Ccahuana Aymachoque, Hugo Isaac (Juntos por el Perú); (P)Cutipa Ccama, Víctor Raúl (Juntos por el Perú); (P)Armacanqui Morales, Saúl Andrés (Juntos por el Perú); (P)Chipana Chipana, Jose Moises (Juntos por el Perú); (P)Ampuero Meza, Katherine Milagros (Renovación Popular)",
+        "expediente": "00360-2026-2031-S",
+        "subtipo": "Pedido de invitación al Consejo de Ministros o a los ministros en forma individual para informar"
       }
     ],
     "Flavio Felipe Figallo Rivadeneyra": [
@@ -27390,6 +27580,20 @@
         "autores": "(P)Figallo Rivadeneyra, Flavio Felipe (Partido del Buen Gobierno)",
         "expediente": "00158-2026-2031-S",
         "subtipo": "MOCIÓN DE SALUDO"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 360 (Pedido de invitación al Consejo de Ministros o a los ministros en forma individual para informar): INVITAR A LUIS WILLIAMS DYER FERNÁNDEZ, EN SU CALIDAD DE MINISTRO DE SALUD, A CONCURRIR ANTE EL PLENO DEL SENADO DE LA R...",
+        "d": "28/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/S/2026/360",
+        "pts": 3,
+        "sumilla": "INVITAR A LUIS WILLIAMS DYER FERNÁNDEZ, EN SU CALIDAD DE MINISTRO DE SALUD, A CONCURRIR ANTE EL PLENO DEL SENADO DE LA REPÚBLICA, CON LA FINALIDAD DE QUE INFORME SOBRE LA SITUACIÓN HOSPITALARIA Y CONTINUIDAD DE LA ATENCIÓN, EL ACCESO A MEDICAMENTOS Y TRATAMIENTOS, LA REORGANIZACIÓN Y RECTORÍA DEL SISTEMA DE SALUD, LA EMERGENCIA SANITARIA Y FENÓMENO EL NIÑO 2026-2027 Y EL PRESUPUESTO, CONTRATACIONES Y RENDICIÓN DE CUENTAS",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Multipartidario",
+        "autores": "(P)Vásquez Chuquilín, Mirtha Esther (Ahora Nación); (P)Luque Ibarra, Ruth (Ahora Nación); (P)Delgado Zegarra, Jaime Ricardo (Ahora Nación); (P)López Chau Nava, Pablo Alfonso (Ahora Nación); (P)Ticona Cohaíla, Juana Guisella (Partido Cívico Obras); (P)Figallo Rivadeneyra, Flavio Felipe (Partido del Buen Gobierno); (P)Iturregui Byrne, Patricia Milagros (Partido del Buen Gobierno); (P)Matute Charún, Susana Flor de María (Partido del Buen Gobierno); (P)Bonifaz Carmona, Nora (Partido del Buen Gobierno); (P)Caballero León, Carlos David (Partido del Buen Gobierno); (P)Maraví Olarte, Iber Antenor (Juntos por el Perú); (P)Quito Sarmiento, Bernardo Jaime (Juntos por el Perú); (P)Morales Ramírez, Edyson Humberto (Juntos por el Perú); (P)Ccahuana Aymachoque, Hugo Isaac (Juntos por el Perú); (P)Cutipa Ccama, Víctor Raúl (Juntos por el Perú); (P)Armacanqui Morales, Saúl Andrés (Juntos por el Perú); (P)Chipana Chipana, Jose Moises (Juntos por el Perú); (P)Ampuero Meza, Katherine Milagros (Renovación Popular)",
+        "expediente": "00360-2026-2031-S",
+        "subtipo": "Pedido de invitación al Consejo de Ministros o a los ministros en forma individual para informar"
       }
     ],
     "Patricia Milagros Iturregui Byrne": [
@@ -27414,6 +27618,20 @@
         "tipo": "Noticia Oficial",
         "url": "https://comunicaciones.congreso.gob.pe/noticias/evaluan-medidas-de-ordenamiento-territorial-contra-la-perdida-de-bosques-amazonicos/",
         "pts": 2
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 360 (Pedido de invitación al Consejo de Ministros o a los ministros en forma individual para informar): INVITAR A LUIS WILLIAMS DYER FERNÁNDEZ, EN SU CALIDAD DE MINISTRO DE SALUD, A CONCURRIR ANTE EL PLENO DEL SENADO DE LA R...",
+        "d": "28/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/S/2026/360",
+        "pts": 3,
+        "sumilla": "INVITAR A LUIS WILLIAMS DYER FERNÁNDEZ, EN SU CALIDAD DE MINISTRO DE SALUD, A CONCURRIR ANTE EL PLENO DEL SENADO DE LA REPÚBLICA, CON LA FINALIDAD DE QUE INFORME SOBRE LA SITUACIÓN HOSPITALARIA Y CONTINUIDAD DE LA ATENCIÓN, EL ACCESO A MEDICAMENTOS Y TRATAMIENTOS, LA REORGANIZACIÓN Y RECTORÍA DEL SISTEMA DE SALUD, LA EMERGENCIA SANITARIA Y FENÓMENO EL NIÑO 2026-2027 Y EL PRESUPUESTO, CONTRATACIONES Y RENDICIÓN DE CUENTAS",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Multipartidario",
+        "autores": "(P)Vásquez Chuquilín, Mirtha Esther (Ahora Nación); (P)Luque Ibarra, Ruth (Ahora Nación); (P)Delgado Zegarra, Jaime Ricardo (Ahora Nación); (P)López Chau Nava, Pablo Alfonso (Ahora Nación); (P)Ticona Cohaíla, Juana Guisella (Partido Cívico Obras); (P)Figallo Rivadeneyra, Flavio Felipe (Partido del Buen Gobierno); (P)Iturregui Byrne, Patricia Milagros (Partido del Buen Gobierno); (P)Matute Charún, Susana Flor de María (Partido del Buen Gobierno); (P)Bonifaz Carmona, Nora (Partido del Buen Gobierno); (P)Caballero León, Carlos David (Partido del Buen Gobierno); (P)Maraví Olarte, Iber Antenor (Juntos por el Perú); (P)Quito Sarmiento, Bernardo Jaime (Juntos por el Perú); (P)Morales Ramírez, Edyson Humberto (Juntos por el Perú); (P)Ccahuana Aymachoque, Hugo Isaac (Juntos por el Perú); (P)Cutipa Ccama, Víctor Raúl (Juntos por el Perú); (P)Armacanqui Morales, Saúl Andrés (Juntos por el Perú); (P)Chipana Chipana, Jose Moises (Juntos por el Perú); (P)Ampuero Meza, Katherine Milagros (Renovación Popular)",
+        "expediente": "00360-2026-2031-S",
+        "subtipo": "Pedido de invitación al Consejo de Ministros o a los ministros en forma individual para informar"
       }
     ],
     "Serafín Andrés Luján": [
@@ -29024,6 +29242,20 @@
         "autores": "(P)Chipana Chipana, Jose Moises (Juntos por el Perú)",
         "expediente": "00324-2026-2031-S",
         "subtipo": "MOCIÓN DE SALUDO"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 360 (Pedido de invitación al Consejo de Ministros o a los ministros en forma individual para informar): INVITAR A LUIS WILLIAMS DYER FERNÁNDEZ, EN SU CALIDAD DE MINISTRO DE SALUD, A CONCURRIR ANTE EL PLENO DEL SENADO DE LA R...",
+        "d": "28/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/S/2026/360",
+        "pts": 3,
+        "sumilla": "INVITAR A LUIS WILLIAMS DYER FERNÁNDEZ, EN SU CALIDAD DE MINISTRO DE SALUD, A CONCURRIR ANTE EL PLENO DEL SENADO DE LA REPÚBLICA, CON LA FINALIDAD DE QUE INFORME SOBRE LA SITUACIÓN HOSPITALARIA Y CONTINUIDAD DE LA ATENCIÓN, EL ACCESO A MEDICAMENTOS Y TRATAMIENTOS, LA REORGANIZACIÓN Y RECTORÍA DEL SISTEMA DE SALUD, LA EMERGENCIA SANITARIA Y FENÓMENO EL NIÑO 2026-2027 Y EL PRESUPUESTO, CONTRATACIONES Y RENDICIÓN DE CUENTAS",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Multipartidario",
+        "autores": "(P)Vásquez Chuquilín, Mirtha Esther (Ahora Nación); (P)Luque Ibarra, Ruth (Ahora Nación); (P)Delgado Zegarra, Jaime Ricardo (Ahora Nación); (P)López Chau Nava, Pablo Alfonso (Ahora Nación); (P)Ticona Cohaíla, Juana Guisella (Partido Cívico Obras); (P)Figallo Rivadeneyra, Flavio Felipe (Partido del Buen Gobierno); (P)Iturregui Byrne, Patricia Milagros (Partido del Buen Gobierno); (P)Matute Charún, Susana Flor de María (Partido del Buen Gobierno); (P)Bonifaz Carmona, Nora (Partido del Buen Gobierno); (P)Caballero León, Carlos David (Partido del Buen Gobierno); (P)Maraví Olarte, Iber Antenor (Juntos por el Perú); (P)Quito Sarmiento, Bernardo Jaime (Juntos por el Perú); (P)Morales Ramírez, Edyson Humberto (Juntos por el Perú); (P)Ccahuana Aymachoque, Hugo Isaac (Juntos por el Perú); (P)Cutipa Ccama, Víctor Raúl (Juntos por el Perú); (P)Armacanqui Morales, Saúl Andrés (Juntos por el Perú); (P)Chipana Chipana, Jose Moises (Juntos por el Perú); (P)Ampuero Meza, Katherine Milagros (Renovación Popular)",
+        "expediente": "00360-2026-2031-S",
+        "subtipo": "Pedido de invitación al Consejo de Ministros o a los ministros en forma individual para informar"
       }
     ],
     "Ana Luisa Yuffra Lugo": [
@@ -34048,6 +34280,20 @@
         "autores": "(P)Verano Saravia, Wilfredo (Juntos por el Perú); Andrés Luján, Serafín (Juntos por el Perú); Armacanqui Morales, Saúl Andrés (Juntos por el Perú); Castillo Terrones, José Mercedes (Juntos por el Perú); Chipana Chipana, Jose Moises (Juntos por el Perú); Cutipa Ccama, Víctor Raúl (Juntos por el Perú); Maraví Olarte, Iber Antenor (Juntos por el Perú); Morales Ramírez, Edyson Humberto (Juntos por el Perú); Quito Sarmiento, Bernardo Jaime (Juntos por el Perú); Ramos Huillcas, Andrés Avelino (Juntos por el Perú)",
         "expediente": "00186-2026-2031-S",
         "subtipo": "DE INTERÉS NACIONAL"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 360 (Pedido de invitación al Consejo de Ministros o a los ministros en forma individual para informar): INVITAR A LUIS WILLIAMS DYER FERNÁNDEZ, EN SU CALIDAD DE MINISTRO DE SALUD, A CONCURRIR ANTE EL PLENO DEL SENADO DE LA R...",
+        "d": "28/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/S/2026/360",
+        "pts": 3,
+        "sumilla": "INVITAR A LUIS WILLIAMS DYER FERNÁNDEZ, EN SU CALIDAD DE MINISTRO DE SALUD, A CONCURRIR ANTE EL PLENO DEL SENADO DE LA REPÚBLICA, CON LA FINALIDAD DE QUE INFORME SOBRE LA SITUACIÓN HOSPITALARIA Y CONTINUIDAD DE LA ATENCIÓN, EL ACCESO A MEDICAMENTOS Y TRATAMIENTOS, LA REORGANIZACIÓN Y RECTORÍA DEL SISTEMA DE SALUD, LA EMERGENCIA SANITARIA Y FENÓMENO EL NIÑO 2026-2027 Y EL PRESUPUESTO, CONTRATACIONES Y RENDICIÓN DE CUENTAS",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Multipartidario",
+        "autores": "(P)Vásquez Chuquilín, Mirtha Esther (Ahora Nación); (P)Luque Ibarra, Ruth (Ahora Nación); (P)Delgado Zegarra, Jaime Ricardo (Ahora Nación); (P)López Chau Nava, Pablo Alfonso (Ahora Nación); (P)Ticona Cohaíla, Juana Guisella (Partido Cívico Obras); (P)Figallo Rivadeneyra, Flavio Felipe (Partido del Buen Gobierno); (P)Iturregui Byrne, Patricia Milagros (Partido del Buen Gobierno); (P)Matute Charún, Susana Flor de María (Partido del Buen Gobierno); (P)Bonifaz Carmona, Nora (Partido del Buen Gobierno); (P)Caballero León, Carlos David (Partido del Buen Gobierno); (P)Maraví Olarte, Iber Antenor (Juntos por el Perú); (P)Quito Sarmiento, Bernardo Jaime (Juntos por el Perú); (P)Morales Ramírez, Edyson Humberto (Juntos por el Perú); (P)Ccahuana Aymachoque, Hugo Isaac (Juntos por el Perú); (P)Cutipa Ccama, Víctor Raúl (Juntos por el Perú); (P)Armacanqui Morales, Saúl Andrés (Juntos por el Perú); (P)Chipana Chipana, Jose Moises (Juntos por el Perú); (P)Ampuero Meza, Katherine Milagros (Renovación Popular)",
+        "expediente": "00360-2026-2031-S",
+        "subtipo": "Pedido de invitación al Consejo de Ministros o a los ministros en forma individual para informar"
       }
     ],
     "Nilza Merly Chacón Trujillo": [
