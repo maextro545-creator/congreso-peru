@@ -1597,49 +1597,17 @@
   },
   "senado_news": [
     {
+      "title": "Congreso de la República fortalece su compromiso social y se inscribe oficialmente en el Registro Nacional de Voluntariado",
+      "source": "Portal del Congreso",
+      "date": "28 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/congreso-de-la-republica-fortalece-su-compromiso-social-y-se-inscribe-oficialmente-en-el-registro-nacional-de-voluntariado/"
+    },
+    {
       "title": "Miguel Torres demanda prudencia y colaboración a la ciudadanía para enfrentar impactos de El Niño",
       "source": "Portal del Congreso",
       "date": "28 Dic 2026",
       "url": "https://comunicaciones.congreso.gob.pe/noticias/miguel-torres-demanda-prudencia-y-colaboracion-a-la-ciudadania-para-enfrentar-impactos-de-el-nino/"
     },
-    {
-      "title": "Dictámenes para impulsar la compra estatal de productos hidrobiológicos y fortalecer la seguridad alimentaria",
-      "source": "Portal del Congreso",
-      "date": "23 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/dictamenes-para-impulsar-la-compra-estatal-de-productos-hidrobiologicos-y-fortalecer-la-seguridad-alimentaria/"
-    },
-    {
-      "title": "Comisión de Defensa del Consumidor: Tres dictámenes para proteger los derechos de consumidores y usuarios",
-      "source": "Portal del Congreso",
-      "date": "23 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-defensa-del-consumidor-tres-dictamenes-para-proteger-los-derechos-de-consumidores-y-usuarios/"
-    },
-    {
-      "title": "Comisión de Inclusión Social impulsa iniciativas para proteger la niñez, mujeres víctimas de violencia y personas con discapacidad",
-      "source": "Portal del Congreso",
-      "date": "23 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-inclusion-social-impulsa-iniciativas-para-proteger-la-ninez-mujeres-victimas-de-violencia-y-personas-con-discapacidad/"
-    },
-    {
-      "title": "Comisión de Modernización de la Gestión del Estado y Contraloría aprobó 18 dictámenes",
-      "source": "Portal del Congreso",
-      "date": "23 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-modernizacion-de-la-gestion-del-estado-y-contraloria-aprobo-18-dictamenes/"
-    },
-    {
-      "title": "Comisión de Ética del senado amplía plazo para presentar informe de calificación de denuncia contra senadora Ticona",
-      "source": "Portal del Congreso",
-      "date": "22 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-etica-del-senado-amplia-plazo-para-presentar-informe-de-calificacion-de-denuncia-contra-senadora-ticona/"
-    },
-    {
-      "title": "Comisión de Justicia: Cadena perpetua para extorsionadores de transportistas y límites a la prescripción de la acción penal",
-      "source": "Portal del Congreso",
-      "date": "22 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-justicia-cadena-perpetua-para-extorsionadores-de-transportistas-y-limites-a-la-prescripcion-de-la-accion-penal/"
-    }
-  ],
-  "diputados_news": [
     {
       "title": "Comisión de Educación culmina legislatura con dos leyes publicadas y 10 dictámenes",
       "source": "Portal del Congreso",
@@ -1671,22 +1639,60 @@
       "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-modernizacion-de-la-gestion-del-estado-y-contraloria-aprobo-18-dictamenes/"
     },
     {
-      "title": "Diputada Paola Martínez promovió Concurso Nacional de Oratoria que convocó a 600 participantes de todo el país",
+      "title": "Comisión de Ética del senado amplía plazo para presentar informe de calificación de denuncia contra senadora Ticona",
       "source": "Portal del Congreso",
       "date": "22 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/diputada-paola-martinez-promovio-concurso-nacional-de-oratoria-que-convoco-a-600-participantes-de-todo-el-pais/"
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-etica-del-senado-amplia-plazo-para-presentar-informe-de-calificacion-de-denuncia-contra-senadora-ticona/"
+    }
+  ],
+  "diputados_news": [
+    {
+      "title": "Primera vicepresidenta Anali Marquez resalta el rol de las rondas campesinas en el país",
+      "source": "Portal del Congreso",
+      "date": "28 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/primera-vicepresidenta-anali-marquez-resalta-el-rol-de-las-rondas-campesinas-en-el-pais/"
     },
     {
-      "title": "Comisión de Defensa Nacional de la Cámara de Diputados aprobó 9 dictámenes sobre seguridad y orden interno",
+      "title": "Legislan en protección de la población expuesta a metales pesados y para mejorar la atención sanitaria",
       "source": "Portal del Congreso",
-      "date": "22 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-defensa-nacional-de-la-camara-de-diputados-aprobo-9-dictamenes-sobre-seguridad-y-orden-interno/"
+      "date": "28 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/legisla-en-proteccion-de-la-poblacion-expuesta-a-metales-pesados-y-para-mejorar-la-atencion-sanitaria/"
     },
     {
-      "title": "Comisión de Justicia: Cadena perpetua para extorsionadores de transportistas y límites a la prescripción de la acción penal",
+      "title": "Congreso de la República fortalece su compromiso social y se inscribe oficialmente en el Registro Nacional de Voluntariado",
       "source": "Portal del Congreso",
-      "date": "22 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-justicia-cadena-perpetua-para-extorsionadores-de-transportistas-y-limites-a-la-prescripcion-de-la-accion-penal/"
+      "date": "28 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/congreso-de-la-republica-fortalece-su-compromiso-social-y-se-inscribe-oficialmente-en-el-registro-nacional-de-voluntariado/"
+    },
+    {
+      "title": "Comisión de Educación culmina legislatura con dos leyes publicadas y 10 dictámenes",
+      "source": "Portal del Congreso",
+      "date": "23 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-educacion-culmina-legislatura-con-dos-leyes-publicadas-y-10-dictamenes/"
+    },
+    {
+      "title": "Dictámenes para impulsar la compra estatal de productos hidrobiológicos y fortalecer la seguridad alimentaria",
+      "source": "Portal del Congreso",
+      "date": "23 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/dictamenes-para-impulsar-la-compra-estatal-de-productos-hidrobiologicos-y-fortalecer-la-seguridad-alimentaria/"
+    },
+    {
+      "title": "Comisión de Defensa del Consumidor: Tres dictámenes para proteger los derechos de consumidores y usuarios",
+      "source": "Portal del Congreso",
+      "date": "23 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-defensa-del-consumidor-tres-dictamenes-para-proteger-los-derechos-de-consumidores-y-usuarios/"
+    },
+    {
+      "title": "Comisión de Inclusión Social impulsa iniciativas para proteger la niñez, mujeres víctimas de violencia y personas con discapacidad",
+      "source": "Portal del Congreso",
+      "date": "23 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-inclusion-social-impulsa-iniciativas-para-proteger-la-ninez-mujeres-victimas-de-violencia-y-personas-con-discapacidad/"
+    },
+    {
+      "title": "Comisión de Modernización de la Gestión del Estado y Contraloría aprobó 18 dictámenes",
+      "source": "Portal del Congreso",
+      "date": "23 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-modernizacion-de-la-gestion-del-estado-y-contraloria-aprobo-18-dictamenes/"
     }
   ],
   "events_override": {
@@ -10364,6 +10370,20 @@
         "tipo": "Noticia Oficial",
         "url": "https://comunicaciones.congreso.gob.pe/noticias/senador-jose-castillo-terrones-organiza-mesa-de-trabajo-para-abordar-el-acceso-a-servicios-publicos-en-san-juan-de-lurigancho/",
         "pts": 2
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 362 (MOCIÓN DE SALUDO): EXPRESAR SU SALUDO Y FELICITACIÓN A LAS RONDAS CAMPESINAS DEL PERÚ, AL CONMEMORARSE EL 29 DE DICIEMBRE DE 2026 SU QUINCU...",
+        "d": "28/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/S/2026/362",
+        "pts": 3,
+        "sumilla": "EXPRESAR SU SALUDO Y FELICITACIÓN A LAS RONDAS CAMPESINAS DEL PERÚ, AL CONMEMORARSE EL 29 DE DICIEMBRE DE 2026 SU QUINCUAGÉSIMO ANIVERSARIO (BODAS DE ORO) DE FUNDACIÓN Y DESTACADA VIDA INSTITUCIONAL, RECONOCIENDO SU INVALUABLE LABOR AL SERVICIO DE LA SEGURIDAD CIUDADANA, LA JUSTICIA COMUNAL, EL DESARROLLO Y LA PAZ SOCIAL DE NUESTROS PUEBLOS",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Juntos por el Perú",
+        "autores": "(P)Castillo Terrones, José Mercedes (Juntos por el Perú)",
+        "expediente": "00362-2026-2031-S",
+        "subtipo": "MOCIÓN DE SALUDO"
       }
     ],
     "Saul Andrés Armacanqui Morales": [
@@ -13083,6 +13103,20 @@
         "grupo": "Renovación Popular",
         "autores": "(P)Rocha Gallegos, Roxana María (Renovación Popular)",
         "expediente": "01448-2026-2031-CD",
+        "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1487 (Pedidos de Declaración de necesidad pública o interes nacional): DECLARAR DE NECESIDAD PÚBLICA E INTERÉS NACIONAL LA ADOPCIÓN DE MEDIDAS EXTRAORDINARIAS, INTEGRALES Y ARTICULADAS DE PRE...",
+        "d": "28/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1487",
+        "pts": 3,
+        "sumilla": "DECLARAR DE NECESIDAD PÚBLICA E INTERÉS NACIONAL LA ADOPCIÓN DE MEDIDAS EXTRAORDINARIAS, INTEGRALES Y ARTICULADAS DE PREVENCIÓN, PREPARACIÓN, RESPUESTA Y REHABILITACIÓN FRENTE A LOS EFECTOS DEL FENÓMENO EL NIÑO 2026-2027 EN EL TERRITORIO NACIONAL, PRIORIZANDO LAS ZONAS DE MAYOR EXPOSICIÓN Y VULNERABILIDAD, PARTICULARMENTE LAS REGIONES DE TUMBES, PIURA, LAMBAYEQUE, LA LIBERTAD Y CAJAMARCA, SIN PERJUICIO DE LA ATENCIÓN DE OTRAS REGIONES QUE PRESENTEN ESCENARIOS DE RIESGO ELEVADO.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Renovación Popular",
+        "autores": "(P)Chang Apuy, Félix See Hung (Renovación Popular); Rocha Gallegos, Roxana María (Renovación Popular)",
+        "expediente": "01487-2026-2031-CD",
         "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
       }
     ],
@@ -17314,6 +17348,20 @@
         "autores": "(P)Gonzales Delgado, Gabriel Robertino (Juntos por el Perú); Guevara Ramírez, Jessica Roxana (Juntos por el Perú); Jibaja Ramos, Luis Ángel (Juntos por el Perú); Paredes Navarro, Yenifer Noelia (Juntos por el Perú); Villanueva Calderón, Juan Amílcar (Juntos por el Perú); Zunini Yerren, Ernesto Alonzo (Juntos por el Perú)",
         "expediente": "01464-2026-2031-CD",
         "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1484 (Pedidos de Declaración de necesidad pública o interes nacional): DECLARAR DE INTERÉS NACIONAL EL FORTALECIMIENTO, LA PROTECCIÓN, LA MODERNIZACIÓN Y LA PUESTA EN VALOR DEL MUSEO EDUCATIV...",
+        "d": "28/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1484",
+        "pts": 3,
+        "sumilla": "DECLARAR DE INTERÉS NACIONAL EL FORTALECIMIENTO, LA PROTECCIÓN, LA MODERNIZACIÓN Y LA PUESTA EN VALOR DEL MUSEO EDUCATIVO DE FRONTERA «HERMÓGENES MEJÍA SOLF», UBICADO EN EL DISTRITO Y PROVINCIA DE JAÉN, DEPARTAMENTO DE CAJAMARCA, CON PROYECCIÓN A CONSOLIDARSE COMO ESPACIO MUSEÍSTICO DE REFERENCIA REGIONAL E INTERDEPARTAMENTAL PARA LA INVESTIGACIÓN, CONSERVACIÓN, INTERPRETACIÓN, EXHIBICIÓN Y DIFUSIÓN DEL PATRIMONIO ARQUEOLÓGICO, ANTROPOLÓGICO E HISTÓRICO DEL NORORIENTE PERUANO.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Juntos por el Perú",
+        "autores": "(P)Jibaja Ramos, Luis Ángel (Juntos por el Perú); Zunini Yerren, Ernesto Alonzo (Juntos por el Perú)",
+        "expediente": "01484-2026-2031-CD",
+        "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
       }
     ],
     "Jessica Roxana Guevara Ramírez": [
@@ -19399,6 +19447,20 @@
         "grupo": "Renovación Popular",
         "autores": "(P)Gonzales Delgado, Gabriel Robertino (Juntos por el Perú); Guevara Ramírez, Jessica Roxana (Juntos por el Perú); Jibaja Ramos, Luis Ángel (Juntos por el Perú); Paredes Navarro, Yenifer Noelia (Juntos por el Perú); Villanueva Calderón, Juan Amílcar (Juntos por el Perú); Zunini Yerren, Ernesto Alonzo (Juntos por el Perú)",
         "expediente": "01464-2026-2031-CD",
+        "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1489 (Pedidos de Declaración de necesidad pública o interes nacional): DECLARAR DE NECESIDAD PÚBLICA Y DE INTERÉS NACIONAL LA SALVAGUARDA, PROTECCIÓN, PROMOCIÓN, DIFUSIÓN Y TRANSMISIÓN INTERG...",
+        "d": "28/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1489",
+        "pts": 3,
+        "sumilla": "DECLARAR DE NECESIDAD PÚBLICA Y DE INTERÉS NACIONAL LA SALVAGUARDA, PROTECCIÓN, PROMOCIÓN, DIFUSIÓN Y TRANSMISIÓN INTERGENERACIONAL DE LA DANZA DE LAS TIJERAS, MEDIANTE LA IMPLEMENTACIÓN PROGRESIVA DE ESPACIOS CULTURALES PERMANENTES Y LA PROMOCIÓN DE CONDICIONES DIGNAS Y OPORTUNIDADES DE PARTICIPACIÓN REMUNERADA PARA SUS PORTADORES, CON ÉNFASIS EN AYACUCHO, APURÍMAC, HUANCAVELICA, AREQUIPA Y LIMA METROPOLITANA.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Juntos por el Perú",
+        "autores": "(P)Paredes Navarro, Yenifer Noelia (Juntos por el Perú)",
+        "expediente": "01489-2026-2031-CD",
         "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
       }
     ],
@@ -21646,6 +21708,20 @@
         "autores": "(P)Gonzales Delgado, Gabriel Robertino (Juntos por el Perú); Guevara Ramírez, Jessica Roxana (Juntos por el Perú); Jibaja Ramos, Luis Ángel (Juntos por el Perú); Paredes Navarro, Yenifer Noelia (Juntos por el Perú); Villanueva Calderón, Juan Amílcar (Juntos por el Perú); Zunini Yerren, Ernesto Alonzo (Juntos por el Perú)",
         "expediente": "01464-2026-2031-CD",
         "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1484 (Pedidos de Declaración de necesidad pública o interes nacional): DECLARAR DE INTERÉS NACIONAL EL FORTALECIMIENTO, LA PROTECCIÓN, LA MODERNIZACIÓN Y LA PUESTA EN VALOR DEL MUSEO EDUCATIV...",
+        "d": "28/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1484",
+        "pts": 3,
+        "sumilla": "DECLARAR DE INTERÉS NACIONAL EL FORTALECIMIENTO, LA PROTECCIÓN, LA MODERNIZACIÓN Y LA PUESTA EN VALOR DEL MUSEO EDUCATIVO DE FRONTERA «HERMÓGENES MEJÍA SOLF», UBICADO EN EL DISTRITO Y PROVINCIA DE JAÉN, DEPARTAMENTO DE CAJAMARCA, CON PROYECCIÓN A CONSOLIDARSE COMO ESPACIO MUSEÍSTICO DE REFERENCIA REGIONAL E INTERDEPARTAMENTAL PARA LA INVESTIGACIÓN, CONSERVACIÓN, INTERPRETACIÓN, EXHIBICIÓN Y DIFUSIÓN DEL PATRIMONIO ARQUEOLÓGICO, ANTROPOLÓGICO E HISTÓRICO DEL NORORIENTE PERUANO.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Juntos por el Perú",
+        "autores": "(P)Jibaja Ramos, Luis Ángel (Juntos por el Perú); Zunini Yerren, Ernesto Alonzo (Juntos por el Perú)",
+        "expediente": "01484-2026-2031-CD",
+        "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
       }
     ],
     "Karla Melissa Schaefer Cuculiza": [
@@ -22228,6 +22304,20 @@
         "autores": "(P)Chang Apuy, Félix See Hung (Renovación Popular)",
         "expediente": "01384-2026-2031-CD",
         "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1487 (Pedidos de Declaración de necesidad pública o interes nacional): DECLARAR DE NECESIDAD PÚBLICA E INTERÉS NACIONAL LA ADOPCIÓN DE MEDIDAS EXTRAORDINARIAS, INTEGRALES Y ARTICULADAS DE PRE...",
+        "d": "28/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1487",
+        "pts": 3,
+        "sumilla": "DECLARAR DE NECESIDAD PÚBLICA E INTERÉS NACIONAL LA ADOPCIÓN DE MEDIDAS EXTRAORDINARIAS, INTEGRALES Y ARTICULADAS DE PREVENCIÓN, PREPARACIÓN, RESPUESTA Y REHABILITACIÓN FRENTE A LOS EFECTOS DEL FENÓMENO EL NIÑO 2026-2027 EN EL TERRITORIO NACIONAL, PRIORIZANDO LAS ZONAS DE MAYOR EXPOSICIÓN Y VULNERABILIDAD, PARTICULARMENTE LAS REGIONES DE TUMBES, PIURA, LAMBAYEQUE, LA LIBERTAD Y CAJAMARCA, SIN PERJUICIO DE LA ATENCIÓN DE OTRAS REGIONES QUE PRESENTEN ESCENARIOS DE RIESGO ELEVADO.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Renovación Popular",
+        "autores": "(P)Chang Apuy, Félix See Hung (Renovación Popular); Rocha Gallegos, Roxana María (Renovación Popular)",
+        "expediente": "01487-2026-2031-CD",
+        "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
       }
     ],
     "Marlon Alberto Aguirre Ramos": [
@@ -24938,6 +25028,20 @@
         "autores": "(P)Paucara Paxi, Carmela (Fuerza Popular); Alegría García, Luis Arturo (Fuerza Popular)",
         "expediente": "01413-2026-2031-CD",
         "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1488 (Mociones de Saludo): EXPRESAR EL SALUDO INSTITUCIONAL Y FELICITACIÓN A LA POBLACIÓN Y AUTORIDADES DEL DISTRITO DE LA UNIÓN, PROVINCIA Y DEPAR...",
+        "d": "28/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1488",
+        "pts": 3,
+        "sumilla": "EXPRESAR EL SALUDO INSTITUCIONAL Y FELICITACIÓN A LA POBLACIÓN Y AUTORIDADES DEL DISTRITO DE LA UNIÓN, PROVINCIA Y DEPARTAMENTO DE PIURA, CON MOTIVO DE CONMEMORARSE EL 99.º ANIVERSARIO DE SU CREACIÓN POLÍTICA.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Fuerza Popular",
+        "autores": "(P)Paucara Paxi, Carmela (Fuerza Popular)",
+        "expediente": "01488-2026-2031-CD",
+        "subtipo": "Mociones de Saludo"
       }
     ],
     "Gabriel Robertino Gonzales Delgado": [
@@ -29524,6 +29628,34 @@
         "autores": "(P)Zegarra Sánchez, Carlos Alberto (Fuerza Popular); Alegría García, Luis Arturo (Fuerza Popular); Barbarán Reyes, Rosangella Andrea (Fuerza Popular); Castro Grández, Royser (Fuerza Popular); Salas Rivera, Alexander (Fuerza Popular); Takayama Jiménez, Liliana Milagros (Fuerza Popular); Trujillo Zegarra, Gilmer (Fuerza Popular)",
         "expediente": "01479-2026-2031-CD",
         "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1486 (Pedidos de Declaración de necesidad pública o interes nacional): EXHORTAR AL PODER EJECUTIVO A TRAVÉS DE LA PRESIDENCIA DEL CONSEJO DE MINISTROS Y EL MINISTERIO DE RELACIONES EXTERIORES...",
+        "d": "28/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1486",
+        "pts": 3,
+        "sumilla": "EXHORTAR AL PODER EJECUTIVO A TRAVÉS DE LA PRESIDENCIA DEL CONSEJO DE MINISTROS Y EL MINISTERIO DE RELACIONES EXTERIORES A QUE, EN EL MARCO DE SUS COMPETENCIAS, ADOPTEN CON CARÁCTER PRIORITARIO LAS ACCIONES ADMINISTRATIVAS NECESARIAS PARA CONTINUAR EL PROCEDIMIENTO DE DEMARCACIÓN Y ORGANIZACIÓN TERRITORIAL ORIENTADO A LA CREACIÓN DEL DISTRITO DE BELLAVISTA CALLARÚ, EN LA PROVINCIA DE MARISCAL RAMÓN CASTILLA, DEPARTAMENTO DE LORETO, CONFORME AL TRATAMIENTO PRIORITARIO Y ESPECIAL QUE EL ARTÍCULO 13 DE LA LEY N.º 27795 OTORGA A LAS ZONAS DE FRONTERA.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Fuerza Popular",
+        "autores": "(P)Vidaurre Floridas, César Manuel (Fuerza Popular); Alegría García, Luis Arturo (Fuerza Popular)",
+        "expediente": "01486-2026-2031-CD",
+        "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1485 (Pedidos de Declaración de necesidad pública o interes nacional): DECLARAR DE INTERÉS NACIONAL LA EFECTIVA IMPLEMENTACIÓN DE LA PARTICIPACIÓN DE LA MUNICIPALIDAD DISTRITAL DE PUNCHANA, P...",
+        "d": "28/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1485",
+        "pts": 3,
+        "sumilla": "DECLARAR DE INTERÉS NACIONAL LA EFECTIVA IMPLEMENTACIÓN DE LA PARTICIPACIÓN DE LA MUNICIPALIDAD DISTRITAL DE PUNCHANA, PROVINCIA DE MAYNAS, DEPARTAMENTO DE LORETO, EN LOS MECANISMOS DE PROGRAMACIÓN, PRIORIZACIÓN Y FINANCIAMIENTO DE INVERSIONES DEL FIDEICOMISO CONSTITUIDO EN EL MARCO DE LA LEY30897, LEY DE PROMOCIÓN DE LA INVERSIÓN Y DESARROLLO DEL DEPARTAMENTO DE LORETO, DESTINADO AL PLAN DE CIERRE DE BRECHAS DE LA POBLACIÓN DEL ÁMBITO PETROLERO DE LORETO, MODIFICADO MEDIANTE EL DECRETO SUPREMO N° 109-2025-PCM PARA INCORPORAR AL DISTRITO DE PUNCHANA.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Fuerza Popular",
+        "autores": "(P)Vidaurre Floridas, César Manuel (Fuerza Popular); Alegría García, Luis Arturo (Fuerza Popular)",
+        "expediente": "01485-2026-2031-CD",
+        "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
       }
     ],
     "Luis Eliseo Quispe Candia": [
@@ -32898,6 +33030,34 @@
         "autores": "(P)Vidaurre Floridas, César Manuel (Fuerza Popular)",
         "expediente": "01211-2026-2031-CD",
         "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1486 (Pedidos de Declaración de necesidad pública o interes nacional): EXHORTAR AL PODER EJECUTIVO A TRAVÉS DE LA PRESIDENCIA DEL CONSEJO DE MINISTROS Y EL MINISTERIO DE RELACIONES EXTERIORES...",
+        "d": "28/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1486",
+        "pts": 3,
+        "sumilla": "EXHORTAR AL PODER EJECUTIVO A TRAVÉS DE LA PRESIDENCIA DEL CONSEJO DE MINISTROS Y EL MINISTERIO DE RELACIONES EXTERIORES A QUE, EN EL MARCO DE SUS COMPETENCIAS, ADOPTEN CON CARÁCTER PRIORITARIO LAS ACCIONES ADMINISTRATIVAS NECESARIAS PARA CONTINUAR EL PROCEDIMIENTO DE DEMARCACIÓN Y ORGANIZACIÓN TERRITORIAL ORIENTADO A LA CREACIÓN DEL DISTRITO DE BELLAVISTA CALLARÚ, EN LA PROVINCIA DE MARISCAL RAMÓN CASTILLA, DEPARTAMENTO DE LORETO, CONFORME AL TRATAMIENTO PRIORITARIO Y ESPECIAL QUE EL ARTÍCULO 13 DE LA LEY N.º 27795 OTORGA A LAS ZONAS DE FRONTERA.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Fuerza Popular",
+        "autores": "(P)Vidaurre Floridas, César Manuel (Fuerza Popular); Alegría García, Luis Arturo (Fuerza Popular)",
+        "expediente": "01486-2026-2031-CD",
+        "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1485 (Pedidos de Declaración de necesidad pública o interes nacional): DECLARAR DE INTERÉS NACIONAL LA EFECTIVA IMPLEMENTACIÓN DE LA PARTICIPACIÓN DE LA MUNICIPALIDAD DISTRITAL DE PUNCHANA, P...",
+        "d": "28/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1485",
+        "pts": 3,
+        "sumilla": "DECLARAR DE INTERÉS NACIONAL LA EFECTIVA IMPLEMENTACIÓN DE LA PARTICIPACIÓN DE LA MUNICIPALIDAD DISTRITAL DE PUNCHANA, PROVINCIA DE MAYNAS, DEPARTAMENTO DE LORETO, EN LOS MECANISMOS DE PROGRAMACIÓN, PRIORIZACIÓN Y FINANCIAMIENTO DE INVERSIONES DEL FIDEICOMISO CONSTITUIDO EN EL MARCO DE LA LEY30897, LEY DE PROMOCIÓN DE LA INVERSIÓN Y DESARROLLO DEL DEPARTAMENTO DE LORETO, DESTINADO AL PLAN DE CIERRE DE BRECHAS DE LA POBLACIÓN DEL ÁMBITO PETROLERO DE LORETO, MODIFICADO MEDIANTE EL DECRETO SUPREMO N° 109-2025-PCM PARA INCORPORAR AL DISTRITO DE PUNCHANA.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Fuerza Popular",
+        "autores": "(P)Vidaurre Floridas, César Manuel (Fuerza Popular); Alegría García, Luis Arturo (Fuerza Popular)",
+        "expediente": "01485-2026-2031-CD",
+        "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
       }
     ],
     "Carlos Alberto Zegarra Sánchez": [
@@ -33810,6 +33970,20 @@
         "autores": "(P)Ticlla Rafael, Segundo Senovio (Fuerza Popular)",
         "expediente": "01385-2026-2031-CD",
         "subtipo": "Mociones de Saludo"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1490 (Mociones de Saludo): EXPRESAR SU MÁS PROFUNDO Y EMOCIONADO SALUDO, GRATITUD Y RECONOCIMIENTO A LOS SEÑORES FUNDADORES VIVOS DE LAS RONDAS CAM...",
+        "d": "28/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1490",
+        "pts": 3,
+        "sumilla": "EXPRESAR SU MÁS PROFUNDO Y EMOCIONADO SALUDO, GRATITUD Y RECONOCIMIENTO A LOS SEÑORES FUNDADORES VIVOS DE LAS RONDAS CAMPESINAS, FORJADORES DELAHISTÓRICAGESTADECUYUMALCA, PROVINCIADE CHOTA, CAJAMARCA, Y EJEMPLOS DEENTREGA Y VALENTÍA PARA TODO EL PERÚ.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Fuerza Popular",
+        "autores": "(P)Ticlla Rafael, Segundo Senovio (Fuerza Popular)",
+        "expediente": "01490-2026-2031-CD",
+        "subtipo": "Mociones de Saludo"
       }
     ],
     "Aldo Antonio Bravo Quispe": [
@@ -34519,6 +34693,14 @@
         "d": "27/10/2026",
         "tipo": "Noticia Oficial",
         "url": "https://comunicaciones.congreso.gob.pe/noticias/diputada-anali-marquez-impulsa-mesa-tecnica-para-evaluar-los-derechos-de-las-trabajadoras-del-hogar/",
+        "pts": 2
+      },
+      {
+        "t": "📰",
+        "a": "Mención en noticia oficial: Primera vicepresidenta Anali Marquez resalta el rol de las rondas campesinas en el país",
+        "d": "28/12/2026",
+        "tipo": "Noticia Oficial",
+        "url": "https://comunicaciones.congreso.gob.pe/noticias/primera-vicepresidenta-anali-marquez-resalta-el-rol-de-las-rondas-campesinas-en-el-pais/",
         "pts": 2
       }
     ],
