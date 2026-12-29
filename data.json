@@ -1597,6 +1597,30 @@
   },
   "senado_news": [
     {
+      "title": "Presidente del Congreso se reunió con AHORA Perú para impulsar la recuperación del turismo",
+      "source": "Portal del Congreso",
+      "date": "29 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/presidente-del-congreso-se-reunio-con-ahora-peru-para-impulsar-la-recuperacion-del-turismo/"
+    },
+    {
+      "title": "Constitución Política del Perú cumple 33 años desde su promulgación",
+      "source": "Portal del Congreso",
+      "date": "29 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/constitucion-politica-del-peru-cumple-33-anos-desde-su-promulgacion/"
+    },
+    {
+      "title": "Congreso iza el pabellón nacional a media asta por fallecimiento de Luis Alva Castro",
+      "source": "Portal del Congreso",
+      "date": "29 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/congreso-iza-el-pabellon-nacional-a-media-asta-por-fallecimiento-de-luis-alva-castro/"
+    },
+    {
+      "title": "Ley de cabotaje marítimo y propuestas sobre seguridad vial marcan balance de la primera legislatura",
+      "source": "Portal del Congreso",
+      "date": "29 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/ley-de-cabotaje-maritimo-y-propuestas-sobre-seguridad-vial-marcan-balance-de-la-primera-legislatura/"
+    },
+    {
       "title": "Tercer vicepresidente del Senado, Edgar Mancha, supervisa situación de hospitales paralizados",
       "source": "Portal del Congreso",
       "date": "29 Dic 2026",
@@ -1619,33 +1643,27 @@
       "source": "Portal del Congreso",
       "date": "29 Dic 2026",
       "url": "https://comunicaciones.congreso.gob.pe/noticias/presidente-del-congreso-encabezo-emotiva-ceremonia-de-ascenso-pnp-de-la-promocion-2027/"
-    },
-    {
-      "title": "Legislan en protección de la población expuesta a metales pesados y para mejorar los servicios de salud",
-      "source": "Portal del Congreso",
-      "date": "28 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/legislan-en-proteccion-de-la-poblacion-expuesta-a-metales-pesados-y-para-mejorar-los-servicios-de-salud/"
-    },
-    {
-      "title": "Congreso de la República fortalece su compromiso social y se inscribe oficialmente en el Registro Nacional de Voluntariado",
-      "source": "Portal del Congreso",
-      "date": "28 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/congreso-de-la-republica-fortalece-su-compromiso-social-y-se-inscribe-oficialmente-en-el-registro-nacional-de-voluntariado/"
-    },
-    {
-      "title": "Miguel Torres demanda prudencia y colaboración a la ciudadanía para enfrentar impactos de El Niño",
-      "source": "Portal del Congreso",
-      "date": "28 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/miguel-torres-demanda-prudencia-y-colaboracion-a-la-ciudadania-para-enfrentar-impactos-de-el-nino/"
-    },
-    {
-      "title": "Comisión de Educación culmina legislatura con dos leyes publicadas y 10 dictámenes",
-      "source": "Portal del Congreso",
-      "date": "23 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-educacion-culmina-legislatura-con-dos-leyes-publicadas-y-10-dictamenes/"
     }
   ],
   "diputados_news": [
+    {
+      "title": "Comisión de Economía impulsó promulgación de tres leyes y aprobó 17 dictámenes durante primera legislatura",
+      "source": "Portal del Congreso",
+      "date": "29 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-economia-impulso-promulgacion-de-tres-leyes-y-aprobo-17-dictamenes-durante-primera-legislatura/"
+    },
+    {
+      "title": "Constitución Política del Perú cumple 33 años desde su promulgación",
+      "source": "Portal del Congreso",
+      "date": "29 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/constitucion-politica-del-peru-cumple-33-anos-desde-su-promulgacion/"
+    },
+    {
+      "title": "Congreso iza el pabellón nacional a media asta por fallecimiento de Luis Alva Castro",
+      "source": "Portal del Congreso",
+      "date": "29 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/congreso-iza-el-pabellon-nacional-a-media-asta-por-fallecimiento-de-luis-alva-castro/"
+    },
     {
       "title": "Ley de cabotaje marítimo y propuestas sobre seguridad vial marcan balance de la primera legislatura",
       "source": "Portal del Congreso",
@@ -1675,24 +1693,6 @@
       "source": "Portal del Congreso",
       "date": "28 Dic 2026",
       "url": "https://comunicaciones.congreso.gob.pe/noticias/primera-vicepresidenta-anali-marquez-resalta-el-rol-de-las-rondas-campesinas-en-el-pais/"
-    },
-    {
-      "title": "Legislan en protección de la población expuesta a metales pesados y para mejorar los servicios de salud",
-      "source": "Portal del Congreso",
-      "date": "28 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/legislan-en-proteccion-de-la-poblacion-expuesta-a-metales-pesados-y-para-mejorar-los-servicios-de-salud/"
-    },
-    {
-      "title": "Congreso de la República fortalece su compromiso social y se inscribe oficialmente en el Registro Nacional de Voluntariado",
-      "source": "Portal del Congreso",
-      "date": "28 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/congreso-de-la-republica-fortalece-su-compromiso-social-y-se-inscribe-oficialmente-en-el-registro-nacional-de-voluntariado/"
-    },
-    {
-      "title": "Comisión de Educación culmina legislatura con dos leyes publicadas y 10 dictámenes",
-      "source": "Portal del Congreso",
-      "date": "23 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-educacion-culmina-legislatura-con-dos-leyes-publicadas-y-10-dictamenes/"
     }
   ],
   "events_override": {
@@ -3119,6 +3119,14 @@
         "d": "28/12/2026",
         "tipo": "Noticia Oficial",
         "url": "https://comunicaciones.congreso.gob.pe/noticias/miguel-torres-demanda-prudencia-y-colaboracion-a-la-ciudadania-para-enfrentar-impactos-de-el-nino/",
+        "pts": 2
+      },
+      {
+        "t": "📰",
+        "a": "Mención en noticia oficial: Presidente del Congreso se reunió con AHORA Perú para impulsar la recuperación del turismo",
+        "d": "29/12/2026",
+        "tipo": "Noticia Oficial",
+        "url": "https://comunicaciones.congreso.gob.pe/noticias/presidente-del-congreso-se-reunio-con-ahora-peru-para-impulsar-la-recuperacion-del-turismo/",
         "pts": 2
       }
     ],
