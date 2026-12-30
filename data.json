@@ -1603,6 +1603,12 @@
       "url": "https://comunicaciones.congreso.gob.pe/noticias/presidente-del-congreso-se-reunio-con-ahora-peru-para-impulsar-la-recuperacion-del-turismo/"
     },
     {
+      "title": "Comisión de Economía impulsó promulgación de tres leyes y aprobó 17 dictámenes durante primera legislatura",
+      "source": "Portal del Congreso",
+      "date": "29 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-economia-impulso-promulgacion-de-tres-leyes-y-aprobo-17-dictamenes-durante-primera-legislatura/"
+    },
+    {
       "title": "Constitución Política del Perú cumple 33 años desde su promulgación",
       "source": "Portal del Congreso",
       "date": "29 Dic 2026",
@@ -1647,6 +1653,12 @@
   ],
   "diputados_news": [
     {
+      "title": "Comisión de Constitución aprobó dictámenes sobre facultades legislativas, atención consular y encargo presidencial",
+      "source": "Portal del Congreso",
+      "date": "29 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-constitucion-aprobo-dictamenes-sobre-facultades-legislativas-atencion-consular-y-encargo-presidencial/"
+    },
+    {
       "title": "Comisión de Economía impulsó promulgación de tres leyes y aprobó 17 dictámenes durante primera legislatura",
       "source": "Portal del Congreso",
       "date": "29 Dic 2026",
@@ -1687,12 +1699,6 @@
       "source": "Portal del Congreso",
       "date": "29 Dic 2026",
       "url": "https://comunicaciones.congreso.gob.pe/noticias/presidente-del-congreso-encabezo-emotiva-ceremonia-de-ascenso-pnp-de-la-promocion-2027/"
-    },
-    {
-      "title": "Primera vicepresidenta Anali Marquez resalta el rol de las rondas campesinas en el país",
-      "source": "Portal del Congreso",
-      "date": "28 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/primera-vicepresidenta-anali-marquez-resalta-el-rol-de-las-rondas-campesinas-en-el-pais/"
     }
   ],
   "events_override": {
@@ -21221,6 +21227,14 @@
         "d": "18/12/2026",
         "tipo": "Noticia Oficial",
         "url": "https://comunicaciones.congreso.gob.pe/noticias/diputada-giannina-avendano-convoco-a-la-atu-y-a-la-defensoria-del-pueblo-para-abordar-las-deficiencias-del-metropolitano/",
+        "pts": 2
+      },
+      {
+        "t": "📰",
+        "a": "Mención en noticia oficial: Comisión de Constitución aprobó dictámenes sobre facultades legislativas, atención consular y encargo presidencial",
+        "d": "29/12/2026",
+        "tipo": "Noticia Oficial",
+        "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-constitucion-aprobo-dictamenes-sobre-facultades-legislativas-atencion-consular-y-encargo-presidencial/",
         "pts": 2
       }
     ],
