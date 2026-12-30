@@ -1643,20 +1643,26 @@
       "source": "Portal del Congreso",
       "date": "29 Dic 2026",
       "url": "https://comunicaciones.congreso.gob.pe/noticias/presidente-reto-es-incorporado-formalmente-como-invitado-especial-del-consejo-nacional-de-justicia-especializado-en-flagrancia-delictiva/"
-    },
-    {
-      "title": "Presidente del Congreso encabezó emotiva ceremonia de ascenso PNP de la promoción 2027",
-      "source": "Portal del Congreso",
-      "date": "29 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/presidente-del-congreso-encabezo-emotiva-ceremonia-de-ascenso-pnp-de-la-promocion-2027/"
     }
   ],
   "diputados_news": [
+    {
+      "title": "Priorizan la agricultura familiar, la seguridad hídrica y el financiamiento agrario",
+      "source": "Portal del Congreso",
+      "date": "30 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/priorizan-la-agricultura-familiar-la-seguridad-hidrica-y-el-financiamiento-agrario/"
+    },
     {
       "title": "Comisión de Constitución aprobó dictámenes sobre facultades legislativas, atención consular y encargo presidencial",
       "source": "Portal del Congreso",
       "date": "29 Dic 2026",
       "url": "https://comunicaciones.congreso.gob.pe/noticias/comision-de-constitucion-aprobo-dictamenes-sobre-facultades-legislativas-atencion-consular-y-encargo-presidencial/"
+    },
+    {
+      "title": "Presidente del Congreso se reunió con AHORA Perú para impulsar la recuperación del turismo",
+      "source": "Portal del Congreso",
+      "date": "29 Dic 2026",
+      "url": "https://comunicaciones.congreso.gob.pe/noticias/presidente-del-congreso-se-reunio-con-ahora-peru-para-impulsar-la-recuperacion-del-turismo/"
     },
     {
       "title": "Comisión de Economía impulsó promulgación de tres leyes y aprobó 17 dictámenes durante primera legislatura",
@@ -1693,12 +1699,6 @@
       "source": "Portal del Congreso",
       "date": "29 Dic 2026",
       "url": "https://comunicaciones.congreso.gob.pe/noticias/presidente-reto-es-incorporado-formalmente-como-invitado-especial-del-consejo-nacional-de-justicia-especializado-en-flagrancia-delictiva/"
-    },
-    {
-      "title": "Presidente del Congreso encabezó emotiva ceremonia de ascenso PNP de la promoción 2027",
-      "source": "Portal del Congreso",
-      "date": "29 Dic 2026",
-      "url": "https://comunicaciones.congreso.gob.pe/noticias/presidente-del-congreso-encabezo-emotiva-ceremonia-de-ascenso-pnp-de-la-promocion-2027/"
     }
   ],
   "events_override": {
@@ -5993,6 +5993,14 @@
         "autores": "(P)Valqui Calderón, Demetrio Flavio (Partido Cívico Obras); Alvarón De la Cruz, Édgar Adrián (Partido Cívico Obras); Cabrera Nieto, Juan César (Partido Cívico Obras); Camargo Porta, Raúl Jesús (Partido Cívico Obras); Eusebio Padilla, Arturo César (Partido Cívico Obras)",
         "expediente": "01350-2026-2031-CD",
         "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
+      },
+      {
+        "t": "📰",
+        "a": "Mención en noticia oficial: Priorizan la agricultura familiar, la seguridad hídrica y el financiamiento agrario",
+        "d": "30/12/2026",
+        "tipo": "Noticia Oficial",
+        "url": "https://comunicaciones.congreso.gob.pe/noticias/priorizan-la-agricultura-familiar-la-seguridad-hidrica-y-el-financiamiento-agrario/",
+        "pts": 2
       }
     ],
     "Juan César Cabrera Nieto": [
@@ -17376,6 +17384,20 @@
         "autores": "(P)Jibaja Ramos, Luis Ángel (Juntos por el Perú); Zunini Yerren, Ernesto Alonzo (Juntos por el Perú)",
         "expediente": "01484-2026-2031-CD",
         "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1464 (Pedidos de Declaración de necesidad pública o interes nacional): DECLARAR DE INTERÉS NACIONAL LA CREACIÓN DEL DISTRITO DE PORCÓN BAJO, EN LA PROVINCIA Y DEPARTAMENTO DE CAJAMARCA.",
+        "d": "21/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1464",
+        "pts": 3,
+        "sumilla": "DECLARAR DE INTERÉS NACIONAL LA CREACIÓN DEL DISTRITO DE PORCÓN BAJO, EN LA PROVINCIA Y DEPARTAMENTO DE CAJAMARCA.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Renovación Popular",
+        "autores": "(P)Gonzales Delgado, Gabriel Robertino (Juntos por el Perú); Guevara Ramírez, Jessica Roxana (Juntos por el Perú); Jibaja Ramos, Luis Ángel (Juntos por el Perú); Paredes Navarro, Yenifer Noelia (Juntos por el Perú); Villanueva Calderón, Juan Amílcar (Juntos por el Perú); Zunini Yerren, Ernesto Alonzo (Juntos por el Perú)",
+        "expediente": "01464-2026-2031-CD",
+        "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
       }
     ],
     "Jessica Roxana Guevara Ramírez": [
@@ -17621,6 +17643,20 @@
         "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1464",
         "pts": 3,
         "sumilla": "DECLARAR DE INTERÉS NACIONAL LA CREACIÓN DEL DISTRITO DE PORCÓN BAJO EN LA PROVINCIA Y DEPARTAMENTO DE CAJAMARCA.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Renovación Popular",
+        "autores": "(P)Gonzales Delgado, Gabriel Robertino (Juntos por el Perú); Guevara Ramírez, Jessica Roxana (Juntos por el Perú); Jibaja Ramos, Luis Ángel (Juntos por el Perú); Paredes Navarro, Yenifer Noelia (Juntos por el Perú); Villanueva Calderón, Juan Amílcar (Juntos por el Perú); Zunini Yerren, Ernesto Alonzo (Juntos por el Perú)",
+        "expediente": "01464-2026-2031-CD",
+        "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1464 (Pedidos de Declaración de necesidad pública o interes nacional): DECLARAR DE INTERÉS NACIONAL LA CREACIÓN DEL DISTRITO DE PORCÓN BAJO, EN LA PROVINCIA Y DEPARTAMENTO DE CAJAMARCA.",
+        "d": "21/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1464",
+        "pts": 3,
+        "sumilla": "DECLARAR DE INTERÉS NACIONAL LA CREACIÓN DEL DISTRITO DE PORCÓN BAJO, EN LA PROVINCIA Y DEPARTAMENTO DE CAJAMARCA.",
         "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
         "grupo": "Renovación Popular",
         "autores": "(P)Gonzales Delgado, Gabriel Robertino (Juntos por el Perú); Guevara Ramírez, Jessica Roxana (Juntos por el Perú); Jibaja Ramos, Luis Ángel (Juntos por el Perú); Paredes Navarro, Yenifer Noelia (Juntos por el Perú); Villanueva Calderón, Juan Amílcar (Juntos por el Perú); Zunini Yerren, Ernesto Alonzo (Juntos por el Perú)",
@@ -18215,6 +18251,20 @@
         "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1464",
         "pts": 3,
         "sumilla": "DECLARAR DE INTERÉS NACIONAL LA CREACIÓN DEL DISTRITO DE PORCÓN BAJO EN LA PROVINCIA Y DEPARTAMENTO DE CAJAMARCA.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Renovación Popular",
+        "autores": "(P)Gonzales Delgado, Gabriel Robertino (Juntos por el Perú); Guevara Ramírez, Jessica Roxana (Juntos por el Perú); Jibaja Ramos, Luis Ángel (Juntos por el Perú); Paredes Navarro, Yenifer Noelia (Juntos por el Perú); Villanueva Calderón, Juan Amílcar (Juntos por el Perú); Zunini Yerren, Ernesto Alonzo (Juntos por el Perú)",
+        "expediente": "01464-2026-2031-CD",
+        "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1464 (Pedidos de Declaración de necesidad pública o interes nacional): DECLARAR DE INTERÉS NACIONAL LA CREACIÓN DEL DISTRITO DE PORCÓN BAJO, EN LA PROVINCIA Y DEPARTAMENTO DE CAJAMARCA.",
+        "d": "21/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1464",
+        "pts": 3,
+        "sumilla": "DECLARAR DE INTERÉS NACIONAL LA CREACIÓN DEL DISTRITO DE PORCÓN BAJO, EN LA PROVINCIA Y DEPARTAMENTO DE CAJAMARCA.",
         "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
         "grupo": "Renovación Popular",
         "autores": "(P)Gonzales Delgado, Gabriel Robertino (Juntos por el Perú); Guevara Ramírez, Jessica Roxana (Juntos por el Perú); Jibaja Ramos, Luis Ángel (Juntos por el Perú); Paredes Navarro, Yenifer Noelia (Juntos por el Perú); Villanueva Calderón, Juan Amílcar (Juntos por el Perú); Zunini Yerren, Ernesto Alonzo (Juntos por el Perú)",
@@ -19475,6 +19525,20 @@
         "grupo": "Juntos por el Perú",
         "autores": "(P)Paredes Navarro, Yenifer Noelia (Juntos por el Perú)",
         "expediente": "01489-2026-2031-CD",
+        "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1464 (Pedidos de Declaración de necesidad pública o interes nacional): DECLARAR DE INTERÉS NACIONAL LA CREACIÓN DEL DISTRITO DE PORCÓN BAJO, EN LA PROVINCIA Y DEPARTAMENTO DE CAJAMARCA.",
+        "d": "21/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1464",
+        "pts": 3,
+        "sumilla": "DECLARAR DE INTERÉS NACIONAL LA CREACIÓN DEL DISTRITO DE PORCÓN BAJO, EN LA PROVINCIA Y DEPARTAMENTO DE CAJAMARCA.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Renovación Popular",
+        "autores": "(P)Gonzales Delgado, Gabriel Robertino (Juntos por el Perú); Guevara Ramírez, Jessica Roxana (Juntos por el Perú); Jibaja Ramos, Luis Ángel (Juntos por el Perú); Paredes Navarro, Yenifer Noelia (Juntos por el Perú); Villanueva Calderón, Juan Amílcar (Juntos por el Perú); Zunini Yerren, Ernesto Alonzo (Juntos por el Perú)",
+        "expediente": "01464-2026-2031-CD",
         "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
       }
     ],
@@ -21743,6 +21807,20 @@
         "grupo": "Juntos por el Perú",
         "autores": "(P)Jibaja Ramos, Luis Ángel (Juntos por el Perú); Zunini Yerren, Ernesto Alonzo (Juntos por el Perú)",
         "expediente": "01484-2026-2031-CD",
+        "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1464 (Pedidos de Declaración de necesidad pública o interes nacional): DECLARAR DE INTERÉS NACIONAL LA CREACIÓN DEL DISTRITO DE PORCÓN BAJO, EN LA PROVINCIA Y DEPARTAMENTO DE CAJAMARCA.",
+        "d": "21/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1464",
+        "pts": 3,
+        "sumilla": "DECLARAR DE INTERÉS NACIONAL LA CREACIÓN DEL DISTRITO DE PORCÓN BAJO, EN LA PROVINCIA Y DEPARTAMENTO DE CAJAMARCA.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Renovación Popular",
+        "autores": "(P)Gonzales Delgado, Gabriel Robertino (Juntos por el Perú); Guevara Ramírez, Jessica Roxana (Juntos por el Perú); Jibaja Ramos, Luis Ángel (Juntos por el Perú); Paredes Navarro, Yenifer Noelia (Juntos por el Perú); Villanueva Calderón, Juan Amílcar (Juntos por el Perú); Zunini Yerren, Ernesto Alonzo (Juntos por el Perú)",
+        "expediente": "01464-2026-2031-CD",
         "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
       }
     ],
@@ -25209,6 +25287,20 @@
         "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1464",
         "pts": 3,
         "sumilla": "DECLARAR DE INTERÉS NACIONAL LA CREACIÓN DEL DISTRITO DE PORCÓN BAJO EN LA PROVINCIA Y DEPARTAMENTO DE CAJAMARCA.",
+        "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
+        "grupo": "Renovación Popular",
+        "autores": "(P)Gonzales Delgado, Gabriel Robertino (Juntos por el Perú); Guevara Ramírez, Jessica Roxana (Juntos por el Perú); Jibaja Ramos, Luis Ángel (Juntos por el Perú); Paredes Navarro, Yenifer Noelia (Juntos por el Perú); Villanueva Calderón, Juan Amílcar (Juntos por el Perú); Zunini Yerren, Ernesto Alonzo (Juntos por el Perú)",
+        "expediente": "01464-2026-2031-CD",
+        "subtipo": "Pedidos de Declaración de necesidad pública o interes nacional"
+      },
+      {
+        "t": "📌",
+        "a": "Moción N° 1464 (Pedidos de Declaración de necesidad pública o interes nacional): DECLARAR DE INTERÉS NACIONAL LA CREACIÓN DEL DISTRITO DE PORCÓN BAJO, EN LA PROVINCIA Y DEPARTAMENTO DE CAJAMARCA.",
+        "d": "21/12/2026",
+        "tipo": "Moción de Orden del Día",
+        "url": "https://wb2server.congreso.gob.pe/smociones-portal/#/expediente/D/2026/1464",
+        "pts": 3,
+        "sumilla": "DECLARAR DE INTERÉS NACIONAL LA CREACIÓN DEL DISTRITO DE PORCÓN BAJO, EN LA PROVINCIA Y DEPARTAMENTO DE CAJAMARCA.",
         "estado": "PARA SER VISTA POR LA JUNTA DE PORTAVOCES",
         "grupo": "Renovación Popular",
         "autores": "(P)Gonzales Delgado, Gabriel Robertino (Juntos por el Perú); Guevara Ramírez, Jessica Roxana (Juntos por el Perú); Jibaja Ramos, Luis Ángel (Juntos por el Perú); Paredes Navarro, Yenifer Noelia (Juntos por el Perú); Villanueva Calderón, Juan Amílcar (Juntos por el Perú); Zunini Yerren, Ernesto Alonzo (Juntos por el Perú)",
